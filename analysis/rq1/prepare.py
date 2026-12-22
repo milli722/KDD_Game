@@ -24,15 +24,18 @@ def main():
     for c in features:
         assert set(d[c].dropna().unique()) <= {"yes", "no"}, c
     # m1 有可用的觀看人數，才可分析初期熱度。缺失值不補 0。
+    release = d.loc[d.Avg_viewers_m0.notna(), features + ["Avg_viewers_m0"]]
+    assert len(release) == 855, "發售當月樣本數與主表版本不同"
     a = d.loc[d.Avg_viewers_m1.notna(), features + ["Avg_viewers_m1"]]
     b = d[features + ["listed_months_10"]]
     months = [f"m{i}" for i in range(10)]
     c = d.loc[d.listed_months_10.gt(0), months]
     assert len(a) == 555 and len(b) == 1115 and len(c) == 1044, "主表版本或篩選條件不同"
+    arff(release, out / "RQ1_1_Release_Month_Numeric.arff", ["Avg_viewers_m0"])
     arff(a, out / "RQ1_1_Viewer_Numeric.arff", ["Avg_viewers_m1"])
     arff(b, out / "RQ1_2_Listing_Duration.arff", ["listed_months_10"])
     arff(c, out / "Cluster_Input.arff", months)
-    for name, mask in [("rq1-1", d.Avg_viewers_m1.notna()), ("rq1-2", d.listed_months_10.gt(0))]:
+    for name, mask in [("rq1-1-m0", d.Avg_viewers_m0.notna()), ("rq1-1", d.Avg_viewers_m1.notna()), ("rq1-2", d.listed_months_10.gt(0))]:
         keys = d.loc[mask, ["igdb_id"]].copy()
         keys.insert(0, "row_no", range(1, len(keys) + 1))
         keys.to_csv(out / (name + "_row_key.csv"), index=False)
