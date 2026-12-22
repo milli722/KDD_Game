@@ -1,0 +1,69 @@
+
+
+=== Attribute Selection on all input data ===
+
+Search Method:
+	Attribute ranking.
+
+Attribute Evaluator (supervised, Class (numeric): 57 listed_months_10):
+	Correlation Ranking Filter
+Ranked attributes:
+ 0.301315    18 genres_Sport
+ 0.293445    34 themes_Non_fiction
+ 0.23497     47 game_modes_Multiplayer
+ 0.213098     6 genres_Indie
+ 0.208591     1 genres_Adventure
+ 0.158161    45 game_modes_Co_operative
+ 0.122433    49 game_modes_Split_screen
+ 0.107235    55 player_perspectives_Third_person
+ 0.107046    11 genres_Puzzle
+ 0.103059    15 genres_Role_playing_RPG
+ 0.08174     25 themes_Business
+ 0.080151     3 genres_Card_Board_Game
+ 0.072614    50 player_perspectives_Auditory
+ 0.070533    26 themes_Comedy
+ 0.063466    10 genres_Point_and_click
+ 0.060093    51 player_perspectives_Bird_view_Isometric
+ 0.058163    22 genres_Visual_Novel
+ 0.057223    28 themes_Educational
+ 0.057022    33 themes_Mystery
+ 0.055694     9 genres_Platform
+ 0.054735    43 themes_Warfare
+ 0.053711    31 themes_Horror
+ 0.052414    17 genres_Simulator
+ 0.049813    24 themes_Action
+ 0.047497    53 player_perspectives_Side_view
+ 0.046066     2 genres_Arcade
+ 0.044127     5 genres_Hack_and_slash_Beat_em_up
+ 0.040488    41 themes_Survival
+ 0.040136    23 themes_4X_explore_expand_exploit_and_exterminate
+ 0.035852    20 genres_Tactical
+ 0.035541     4 genres_Fighting
+ 0.030471    56 player_perspectives_Virtual_Reality
+ 0.02921     32 themes_Kids
+ 0.027829    54 player_perspectives_Text
+ 0.026836    37 themes_Romance
+ 0.026366    19 genres_Strategy
+ 0.025542    42 themes_Thriller
+ 0.024993     7 genres_MOBA
+ 0.018594    52 player_perspectives_First_person
+ 0.017908    35 themes_Open_world
+ 0.016753    36 themes_Party
+ 0.016026    16 genres_Shooter
+ 0.015204    14 genres_Real_Time_Strategy_RTS
+ 0.012727    46 game_modes_Massively_Multiplayer_Online_MMO
+ 0.01259     13 genres_Racing
+ 0.01049     48 game_modes_Single_player
+ 0.009088    39 themes_Science_fiction
+ 0.008738    38 themes_Sandbox
+ 0.008039    12 genres_Quiz_Trivia
+ 0.006468    27 themes_Drama
+ 0.005168    30 themes_Historical
+ 0.005168    44 game_modes_Battle_Royale
+ 0.004311    40 themes_Stealth
+ 0.002816    21 genres_Turn_based_strategy_TBS
+ 0.001263     8 genres_Music
+ 0.000642    29 themes_Fantasy
+
+Selected attributes: 18,34,47,6,1,45,49,55,11,15,25,3,50,26,10,51,22,28,33,9,43,31,17,24,53,2,5,41,23,20,4,56,32,54,37,19,42,7,52,35,36,16,14,46,13,48,39,38,12,27,30,44,40,21,8,29 : 56
+

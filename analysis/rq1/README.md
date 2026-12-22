@@ -24,3 +24,5 @@ python prepare.py /path/to/Game_Master.csv ./local_input
 ## 補充排名
 
 [不使用 InfoGain 的 Pearson 與 Spearman 排名](supplementary/README.md)
+
+[Weka Correlation 與 ReliefF 實測結果](weka/README.md)

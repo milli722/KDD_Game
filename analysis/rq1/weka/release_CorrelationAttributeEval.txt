@@ -1,0 +1,69 @@
+
+
+=== Attribute Selection on all input data ===
+
+Search Method:
+	Attribute ranking.
+
+Attribute Evaluator (supervised, Class (numeric): 57 Avg_viewers_m0):
+	Correlation Ranking Filter
+Ranked attributes:
+ 0.1723       6 genres_Indie
+ 0.126299    16 genres_Shooter
+ 0.112288    49 game_modes_Split_screen
+ 0.109797    44 game_modes_Battle_Royale
+ 0.104952    35 themes_Open_world
+ 0.090219    55 player_perspectives_Third_person
+ 0.088962    34 themes_Non_fiction
+ 0.0855      19 genres_Strategy
+ 0.084476    45 game_modes_Co_operative
+ 0.084472    53 player_perspectives_Side_view
+ 0.077902    20 genres_Tactical
+ 0.077705    43 themes_Warfare
+ 0.066775    40 themes_Stealth
+ 0.064561    11 genres_Puzzle
+ 0.060745    47 game_modes_Multiplayer
+ 0.060507    26 themes_Comedy
+ 0.059664    48 game_modes_Single_player
+ 0.059369     9 genres_Platform
+ 0.056807     2 genres_Arcade
+ 0.05462     33 themes_Mystery
+ 0.054085     1 genres_Adventure
+ 0.052291    30 themes_Historical
+ 0.050137    14 genres_Real_Time_Strategy_RTS
+ 0.048422    24 themes_Action
+ 0.048317    39 themes_Science_fiction
+ 0.046474    10 genres_Point_and_click
+ 0.041811    52 player_perspectives_First_person
+ 0.040074    18 genres_Sport
+ 0.035801    13 genres_Racing
+ 0.035611    42 themes_Thriller
+ 0.032218    54 player_perspectives_Text
+ 0.031448     8 genres_Music
+ 0.031158     4 genres_Fighting
+ 0.030398    36 themes_Party
+ 0.029812    23 themes_4X_explore_expand_exploit_and_exterminate
+ 0.027588    56 player_perspectives_Virtual_Reality
+ 0.027003    22 genres_Visual_Novel
+ 0.026589    25 themes_Business
+ 0.025817     5 genres_Hack_and_slash_Beat_em_up
+ 0.025365    28 themes_Educational
+ 0.025217    17 genres_Simulator
+ 0.024111    21 genres_Turn_based_strategy_TBS
+ 0.022289    29 themes_Fantasy
+ 0.022122    37 themes_Romance
+ 0.021776     7 genres_MOBA
+ 0.014278    38 themes_Sandbox
+ 0.012946    12 genres_Quiz_Trivia
+ 0.012295    31 themes_Horror
+ 0.010527    27 themes_Drama
+ 0.007252    41 themes_Survival
+ 0.006469     3 genres_Card_Board_Game
+ 0.00563     46 game_modes_Massively_Multiplayer_Online_MMO
+ 0.003116    51 player_perspectives_Bird_view_Isometric
+ 0.001558    15 genres_Role_playing_RPG
+ 0.001264    50 player_perspectives_Auditory
+ 0.000484    32 themes_Kids
+
+Selected attributes: 6,16,49,44,35,55,34,19,45,53,20,43,40,11,47,26,48,9,2,33,1,30,14,24,39,10,52,18,13,42,54,8,4,36,23,56,22,25,5,28,17,21,29,37,7,38,12,31,27,41,3,46,51,15,50,32 : 56
+

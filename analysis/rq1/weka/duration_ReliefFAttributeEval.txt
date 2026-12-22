@@ -1,0 +1,73 @@
+
+
+=== Attribute Selection on all input data ===
+
+Search Method:
+	Attribute ranking.
+
+Attribute Evaluator (supervised, Class (numeric): 57 listed_months_10):
+	ReliefF Ranking Filter
+	Instances sampled: all
+	Number of nearest neighbours (k): 10
+	Equal influence nearest neighbours
+
+Ranked attributes:
+ 0.043807    45 game_modes_Co_operative
+ 0.030731    49 game_modes_Split_screen
+ 0.030589    34 themes_Non_fiction
+ 0.021668    36 themes_Party
+ 0.019794     3 genres_Card_Board_Game
+ 0.018129    43 themes_Warfare
+ 0.016696    48 game_modes_Single_player
+ 0.015256    20 genres_Tactical
+ 0.014616    55 player_perspectives_Third_person
+ 0.012735    32 themes_Kids
+ 0.01153     25 themes_Business
+ 0.010709     4 genres_Fighting
+ 0.010319    40 themes_Stealth
+ 0.009528    30 themes_Historical
+ 0.009176     7 genres_MOBA
+ 0.008897    46 game_modes_Massively_Multiplayer_Online_MMO
+ 0.008097    51 player_perspectives_Bird_view_Isometric
+ 0.007503    18 genres_Sport
+ 0.006652    50 player_perspectives_Auditory
+ 0.006377    13 genres_Racing
+ 0.005939    39 themes_Science_fiction
+ 0.005737    44 game_modes_Battle_Royale
+ 0.004976    54 player_perspectives_Text
+ 0.004135    56 player_perspectives_Virtual_Reality
+ 0.003873    12 genres_Quiz_Trivia
+ 0.002926    35 themes_Open_world
+ 0.002889    23 themes_4X_explore_expand_exploit_and_exterminate
+ 0.002887    28 themes_Educational
+ 0.002227    38 themes_Sandbox
+ 0.00211     37 themes_Romance
+ 0.001463    29 themes_Fantasy
+ 0.001324    19 genres_Strategy
+ 0.000639    21 genres_Turn_based_strategy_TBS
+ 0.000481    24 themes_Action
+-0.000833    27 themes_Drama
+-0.000855     8 genres_Music
+-0.001053    17 genres_Simulator
+-0.003289    52 player_perspectives_First_person
+-0.003855    47 game_modes_Multiplayer
+-0.004096    14 genres_Real_Time_Strategy_RTS
+-0.005329    42 themes_Thriller
+-0.005955     2 genres_Arcade
+-0.00632     22 genres_Visual_Novel
+-0.007284     1 genres_Adventure
+-0.008228     5 genres_Hack_and_slash_Beat_em_up
+-0.010041    53 player_perspectives_Side_view
+-0.011035    10 genres_Point_and_click
+-0.012022    16 genres_Shooter
+-0.012799     9 genres_Platform
+-0.013015    41 themes_Survival
+-0.013564    26 themes_Comedy
+-0.014416    33 themes_Mystery
+-0.01817     15 genres_Role_playing_RPG
+-0.018759    31 themes_Horror
+-0.028315    11 genres_Puzzle
+-0.034177     6 genres_Indie
+
+Selected attributes: 45,49,34,36,3,43,48,20,55,32,25,4,40,30,7,46,51,18,50,13,39,44,54,56,12,35,23,28,38,37,29,19,21,24,27,8,17,52,47,14,42,2,22,1,5,53,10,16,9,41,26,33,15,31,11,6 : 56
+
