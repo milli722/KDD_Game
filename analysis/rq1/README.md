@@ -20,3 +20,7 @@ python prepare.py /path/to/Game_Master.csv ./local_input
 預期產生 555 筆初期熱度資料、1,115 筆上榜月數資料、1,044 筆分群資料。程式另存本機 IGDB ID 對照表，供核對資料順序。輸入檔含 56 個遊戲特徵。缺值保留為 ?。
 
 主表中的 m0 為 IGDB 首發當月，m1 為下一個月。m0～m9 是是否進入 Twitch 當月前 200 名。未上榜無法得知實際觀看人數。樣本以曾上榜且完成配對的遊戲為主，不能推論所有遊戲的爆紅機率。研究結果為關聯，無法證明因果。
+
+## 補充排名
+
+[不使用 InfoGain 的 Pearson 與 Spearman 排名](supplementary/README.md)
