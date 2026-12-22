@@ -1,0 +1,15 @@
+# rq1-2｜Weka 原始截圖
+
+- [K-means 設定](kmeans-settings-01.webp)
+- [K-means 設定細節](kmeans-settings-02.webp)
+- [K=3 結果](kmeans-k3.webp)
+- [K=2 結果](kmeans-k2.webp)
+- [K=4 結果](kmeans-k4.webp)
+- [K=4 群中心與筆數](kmeans-k4-detail.webp)
+- [K=5 結果](kmeans-k5.webp)
+- [K=5 群中心與筆數](kmeans-k5-detail.webp)
+- [群號 InfoGain 排名](cluster-infogain-ranking.webp)
+- [群號 InfoGain 排名續頁](cluster-infogain-cont.webp)
+- [群號 Apriori 規則](cluster-apriori.webp)
+- [月數相關排名](correlation-ranking.webp)
+- [月數相關排名續頁](correlation-cont.webp)

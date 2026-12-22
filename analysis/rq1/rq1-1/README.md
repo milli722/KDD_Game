@@ -26,3 +26,7 @@ InfoGain 前六名如下。數值來自先前 Weka 輸出。
 | Virtual reality | 0.016177 |
 
 這些分數偏低，單一特徵對熱度組別的區分能力有限。先前 Apriori 有一條規則為 Adventure=no、MOBA=no、RPG=no、Strategy=no，156 款中 68 款為 B3of3，confidence 約 0.44。這只是特定樣本的組合，不能視為爆紅保證。B3 的實際觀看人數界線須以該次 Weka 切點核對。
+
+## 操作截圖
+
+[查看 Weka 原始截圖索引](screenshots.md)

@@ -35,3 +35,7 @@
 
 在上一層執行 `python summarize.py /path/to/Game_Master.csv ./local_output`。
 若有 Weka 匯出的分群結果，可依原始列順序整理成包含 row_no、igdb_id、Cluster 的 CSV，再以第四個參數提供檔案路徑。程式會核對列號與 ID，產生分群特徵表及 Apriori 輸入。不同次分群的群號可能互換，需核對群中心與筆數。
+
+## 操作截圖
+
+[查看 Weka 原始截圖索引](screenshots.md)
