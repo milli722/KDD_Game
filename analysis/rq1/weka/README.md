@@ -21,3 +21,7 @@ python run_weka.py /path/Game_Master.csv /path/weka.jar ./local_output
 ```
 
 若使用多個 jar，可將第二個參數設為含萬用字元的 Java classpath，例如 `/path/lib/*`。不同 Weka 版本或資料列順序可能影響結果。輸入會在 local_output/local_input 產生。
+
+## Explorer 截圖
+
+[查看 RQ1-1 發售當月排名截圖](screenshots/README.md)
