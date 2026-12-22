@@ -11,7 +11,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     features = [c for c in data if c.startswith(("genres_", "themes_", "game_modes_", "player_perspectives_"))]
     assert len(features) == 56
-    for target, filename in [("Avg_viewers_m1", "rq1-1_rankings.csv"), ("listed_months_10", "rq1-2_rankings.csv")]:
+    for target, filename in [("Avg_viewers_m0", "rq1-1_release_month_rankings.csv"), ("Avg_viewers_m1", "rq1-1_rankings.csv"), ("listed_months_10", "rq1-2_rankings.csv")]:
         rows = []
         for feature in features:
             sub = data[[feature, target]].dropna()
