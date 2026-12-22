@@ -1,0 +1,69 @@
+=== Run information ===
+
+Scheme:       weka.clusterers.SimpleKMeans -init 0 -max-candidates 100 -periodic-pruning 10000 -min-density 2.0 -t1 -1.25 -t2 -1.0 -N 5 -A "weka.core.EuclideanDistance -R first-last" -I 500 -O -num-slots 1 -S 10
+Relation:     Cluster_Input
+Instances:    1044
+Attributes:   10
+              m0
+              m1
+              m2
+              m3
+              m4
+              m5
+              m6
+              m7
+              m8
+              m9
+Test mode:    evaluate on training data
+
+
+=== Clustering model (full training set) ===
+
+
+kMeans
+======
+
+Number of iterations: 10
+Within cluster sum of squared errors: 452.2447651718594
+
+Initial starting points (random):
+
+Cluster 0: 1,1,0,0,0,0,0,0,0,0
+Cluster 1: 1,1,1,1,1,1,1,1,1,1
+Cluster 2: 1,1,1,1,0,0,0,0,0,0
+Cluster 3: 1,0,0,0,0,0,0,0,0,0
+Cluster 4: 0,1,1,1,1,1,1,1,1,1
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                         Cluster#
+Attribute    Full Data          0          1          2          3          4
+              (1044.0)    (387.0)    (102.0)     (76.0)    (412.0)     (67.0)
+=============================================================================
+m0              0.8199     0.7339     0.9118     0.8684          1     0.0149
+m1              0.5316          1     0.9314     0.9605          0          0
+m2              0.2366     0.1499      0.951     0.9474     0.0097     0.2388
+m3               0.182     0.0233     0.9706     0.9211          0     0.1791
+m4              0.1504     0.0207     0.9706     0.5132     0.0073     0.1194
+m5              0.1351     0.0233      0.951     0.3289          0     0.1493
+m6              0.1293     0.0362      0.902     0.1447     0.0049     0.2388
+m7              0.1274     0.0362     0.9314     0.0658     0.0097     0.2239
+m8              0.1264     0.0388     0.9314     0.1184     0.0073     0.1493
+m9              0.1264     0.0362     0.9118     0.1579     0.0049     0.1642
+
+
+
+
+Time taken to build model (full training data) : 0.01 seconds
+
+=== Model and evaluation on training set ===
+
+Clustered Instances
+
+0       387 ( 37%)
+1       102 ( 10%)
+2        76 (  7%)
+3       412 ( 39%)
+4        67 (  6%)
+

@@ -1,0 +1,63 @@
+=== Run information ===
+
+Scheme:       weka.clusterers.SimpleKMeans -init 0 -max-candidates 100 -periodic-pruning 10000 -min-density 2.0 -t1 -1.25 -t2 -1.0 -N 2 -A "weka.core.EuclideanDistance -R first-last" -I 500 -O -num-slots 1 -S 10
+Relation:     Cluster_Input
+Instances:    1044
+Attributes:   10
+              m0
+              m1
+              m2
+              m3
+              m4
+              m5
+              m6
+              m7
+              m8
+              m9
+Test mode:    evaluate on training data
+
+
+=== Clustering model (full training set) ===
+
+
+kMeans
+======
+
+Number of iterations: 5
+Within cluster sum of squared errors: 856.3046571323772
+
+Initial starting points (random):
+
+Cluster 0: 1,1,0,0,0,0,0,0,0,0
+Cluster 1: 1,1,1,1,1,1,1,1,1,1
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                         Cluster#
+Attribute    Full Data          0          1
+              (1044.0)    (909.0)    (135.0)
+============================================
+m0              0.8199     0.8097     0.8889
+m1              0.5316     0.4741     0.9185
+m2              0.2366     0.1331     0.9333
+m3               0.182      0.066      0.963
+m4              0.1504     0.0363     0.9185
+m5              0.1351      0.022     0.8963
+m6              0.1293     0.0374     0.7481
+m7              0.1274      0.033      0.763
+m8              0.1264     0.0341     0.7481
+m9              0.1264     0.0308     0.7704
+
+
+
+
+Time taken to build model (full training data) : 0.01 seconds
+
+=== Model and evaluation on training set ===
+
+Clustered Instances
+
+0       909 ( 87%)
+1       135 ( 13%)
+

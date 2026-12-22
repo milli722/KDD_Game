@@ -23,3 +23,9 @@
 研究範圍為 2016–2023 年首發、曾上榜且通過配對檢查的遊戲。原始榜單涵蓋 2016 年 1 月至 2024 年 9 月。
 
 [原始榜單來源](https://www.kaggle.com/datasets/rankirsh/evolution-of-top-games-on-twitch/data) · [隊友的研究設計](https://github.com/willy1236/dm-final-game-popularity/blob/main/docs/analysis.md)
+
+## RQ1 分析
+
+- [RQ1-1 初期直播熱度](analysis/rq1/rq1-1/README.md)
+- [RQ1-2 直播上榜時間](analysis/rq1/rq1-2/README.md)
+- [輸入重建與暫存分析](analysis/rq1/README.md)
