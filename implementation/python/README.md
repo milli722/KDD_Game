@@ -23,3 +23,17 @@ python build.py "D:\data\raw"
 | 第 87、88 欄都有值 | 311 列 |
 
 第 6～15 欄為 m0～m9，第 22～77 欄為 IGDB 標籤。欄號限原始主表。CSV 空值與 ARFF 問號都代表未知。Game_Key.csv 的 review_igdb_id 對主表 igdb_id，排序後仍用 ID 連接。audit 保留配對及衝突，reference 留存各來源明細。不同實驗各自從主表選欄與篩選。
+## v2：新增發售前一月資料（2026-12-23）
+
+新版在舊 287 欄之後附加第 288 欄 `m_minus_1`（上榜狀態）和第 289 欄 `Avg_viewers_m_minus_1`（實際平均觀看數）。原有欄號、1,115 列與欄位值不變。使用原版 Game_Master 資料夾，另存新資料夾，不覆寫原始檔。
+
+```cmd
+python extend_master.py "D:\\Game_Master" "D:\\Game_Master_v2"
+```
+
+輸出 Game_Master_v2.arff、Game_Master_v2.csv、Fields_v2.csv、Game_Key.csv。原版主檔資料與 audit 不在 repo 內，沿用小組本機資料包。
+
+驗收：1,115 × 289；m_minus_1 為 1/0/? 的筆數分別為 63/1040/12；前月平均觀看數有 63 筆；前後兩月均有數值 62 筆。詳見 [RQ1](../../analysis/rq1/CURRENT.md)。
+
+[擴充程式](extend_master.py) · [新版欄位字典](Fields_v2.csv) · [主檔 v2 說明](README_v2.txt)
+

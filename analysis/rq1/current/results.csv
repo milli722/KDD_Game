@@ -1,0 +1,6 @@
+method,scale,instances,evaluation,correlation_coefficient,MAE,RMSE,RAE_pct,RRSE_pct
+CorrelationAttributeEval,raw,62,all_data,0.557,,,,
+CorrelationAttributeEval,log1p,62,all_data,0.583,,,,
+ZeroR,raw,62,10_fold,-0.3746,13708.5485,20024.9946,100,100
+LinearRegression,raw,62,10_fold,0.4742,13953.5872,30423.0394,101.7875,151.9253
+RandomForest,raw,62,10_fold,0.6185,10605.4066,15544.9291,77.3635,77.6276

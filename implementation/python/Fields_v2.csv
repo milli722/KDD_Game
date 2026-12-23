@@ -1,0 +1,290 @@
+﻿Weka欄號,欄位,分組,說明,型別,缺失筆數
+1,igdb_id,識別與日期,對照用，請勿當成特徵,numeric,0
+2,release_year,識別與日期,IGDB 首發年,numeric,0
+3,release_month,識別與日期,首發月,numeric,0
+4,release_day,識別與日期,首發日,numeric,0
+5,game_type,識別與日期,作品類別，與遊戲類型 genres 不同,"{Bundle,Expanded_Game,Fork,Main_Game,Port,Remake,Remaster,Standalone_Expansion}",0
+6,m0,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+7,m1,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+8,m2,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+9,m3,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+10,m4,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+11,m5,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+12,m6,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+13,m7,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+14,m8,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+15,m9,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,0
+16,m10,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,9
+17,m11,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,25
+18,m12,Twitch 上榜,首發後第 N 月，m0 為當月。1 上榜，0 未上榜，? 未觀察,numeric,40
+19,listed_months_10,觀察窗核對,m0～m9 上榜月數，至少 1 可重現先前樣本,numeric,0
+20,observed_months_13,觀察窗核對,m0～m12 可觀察月數,numeric,0
+21,listed_months_13,觀察窗核對,m0～m12 上榜月數，觀察不完整則留空,numeric,40
+22,genres_Adventure,IGDB 特徵,genres / Adventure,"{no,yes}",2
+23,genres_Arcade,IGDB 特徵,genres / Arcade,"{no,yes}",2
+24,genres_Card_Board_Game,IGDB 特徵,genres / Card & Board Game,"{no,yes}",2
+25,genres_Fighting,IGDB 特徵,genres / Fighting,"{no,yes}",2
+26,genres_Hack_and_slash_Beat_em_up,IGDB 特徵,genres / Hack and slash/Beat 'em up,"{no,yes}",2
+27,genres_Indie,IGDB 特徵,genres / Indie,"{no,yes}",2
+28,genres_MOBA,IGDB 特徵,genres / MOBA,"{no,yes}",2
+29,genres_Music,IGDB 特徵,genres / Music,"{no,yes}",2
+30,genres_Platform,IGDB 特徵,genres / Platform,"{no,yes}",2
+31,genres_Point_and_click,IGDB 特徵,genres / Point-and-click,"{no,yes}",2
+32,genres_Puzzle,IGDB 特徵,genres / Puzzle,"{no,yes}",2
+33,genres_Quiz_Trivia,IGDB 特徵,genres / Quiz/Trivia,"{no,yes}",2
+34,genres_Racing,IGDB 特徵,genres / Racing,"{no,yes}",2
+35,genres_Real_Time_Strategy_RTS,IGDB 特徵,genres / Real Time Strategy (RTS),"{no,yes}",2
+36,genres_Role_playing_RPG,IGDB 特徵,genres / Role-playing (RPG),"{no,yes}",2
+37,genres_Shooter,IGDB 特徵,genres / Shooter,"{no,yes}",2
+38,genres_Simulator,IGDB 特徵,genres / Simulator,"{no,yes}",2
+39,genres_Sport,IGDB 特徵,genres / Sport,"{no,yes}",2
+40,genres_Strategy,IGDB 特徵,genres / Strategy,"{no,yes}",2
+41,genres_Tactical,IGDB 特徵,genres / Tactical,"{no,yes}",2
+42,genres_Turn_based_strategy_TBS,IGDB 特徵,genres / Turn-based strategy (TBS),"{no,yes}",2
+43,genres_Visual_Novel,IGDB 特徵,genres / Visual Novel,"{no,yes}",2
+44,themes_4X_explore_expand_exploit_and_exterminate,IGDB 特徵,"themes / 4X (explore, expand, exploit, and exterminate)","{no,yes}",43
+45,themes_Action,IGDB 特徵,themes / Action,"{no,yes}",43
+46,themes_Business,IGDB 特徵,themes / Business,"{no,yes}",43
+47,themes_Comedy,IGDB 特徵,themes / Comedy,"{no,yes}",43
+48,themes_Drama,IGDB 特徵,themes / Drama,"{no,yes}",43
+49,themes_Educational,IGDB 特徵,themes / Educational,"{no,yes}",43
+50,themes_Fantasy,IGDB 特徵,themes / Fantasy,"{no,yes}",43
+51,themes_Historical,IGDB 特徵,themes / Historical,"{no,yes}",43
+52,themes_Horror,IGDB 特徵,themes / Horror,"{no,yes}",43
+53,themes_Kids,IGDB 特徵,themes / Kids,"{no,yes}",43
+54,themes_Mystery,IGDB 特徵,themes / Mystery,"{no,yes}",43
+55,themes_Non_fiction,IGDB 特徵,themes / Non-fiction,"{no,yes}",43
+56,themes_Open_world,IGDB 特徵,themes / Open world,"{no,yes}",43
+57,themes_Party,IGDB 特徵,themes / Party,"{no,yes}",43
+58,themes_Romance,IGDB 特徵,themes / Romance,"{no,yes}",43
+59,themes_Sandbox,IGDB 特徵,themes / Sandbox,"{no,yes}",43
+60,themes_Science_fiction,IGDB 特徵,themes / Science fiction,"{no,yes}",43
+61,themes_Stealth,IGDB 特徵,themes / Stealth,"{no,yes}",43
+62,themes_Survival,IGDB 特徵,themes / Survival,"{no,yes}",43
+63,themes_Thriller,IGDB 特徵,themes / Thriller,"{no,yes}",43
+64,themes_Warfare,IGDB 特徵,themes / Warfare,"{no,yes}",43
+65,game_modes_Battle_Royale,IGDB 特徵,game_modes / Battle Royale,"{no,yes}",6
+66,game_modes_Co_operative,IGDB 特徵,game_modes / Co-operative,"{no,yes}",6
+67,game_modes_Massively_Multiplayer_Online_MMO,IGDB 特徵,game_modes / Massively Multiplayer Online (MMO),"{no,yes}",6
+68,game_modes_Multiplayer,IGDB 特徵,game_modes / Multiplayer,"{no,yes}",6
+69,game_modes_Single_player,IGDB 特徵,game_modes / Single player,"{no,yes}",6
+70,game_modes_Split_screen,IGDB 特徵,game_modes / Split screen,"{no,yes}",6
+71,player_perspectives_Auditory,IGDB 特徵,player_perspectives / Auditory,"{no,yes}",51
+72,player_perspectives_Bird_view_Isometric,IGDB 特徵,player_perspectives / Bird view / Isometric,"{no,yes}",51
+73,player_perspectives_First_person,IGDB 特徵,player_perspectives / First person,"{no,yes}",51
+74,player_perspectives_Side_view,IGDB 特徵,player_perspectives / Side view,"{no,yes}",51
+75,player_perspectives_Text,IGDB 特徵,player_perspectives / Text,"{no,yes}",51
+76,player_perspectives_Third_person,IGDB 特徵,player_perspectives / Third person,"{no,yes}",51
+77,player_perspectives_Virtual_Reality,IGDB 特徵,player_perspectives / Virtual Reality,"{no,yes}",51
+78,hypes,IGDB 快照,期待度或評分及筆數，無歷史截止時間,numeric,350
+79,rating,IGDB 快照,期待度或評分及筆數，無歷史截止時間,numeric,81
+80,rating_count,IGDB 快照,期待度或評分及筆數，無歷史截止時間,numeric,81
+81,aggregated_rating,IGDB 快照,期待度或評分及筆數，無歷史截止時間,numeric,289
+82,aggregated_rating_count,IGDB 快照,期待度或評分及筆數，無歷史截止時間,numeric,289
+83,total_rating,IGDB 快照,期待度或評分及筆數，無歷史截止時間,numeric,69
+84,total_rating_count,IGDB 快照,期待度或評分及筆數，無歷史截止時間,numeric,69
+85,steam_appid,Steam 對照,識別碼，請勿當成特徵,numeric,208
+86,steam_status,Steam 對照,SteamCharts 配對狀態，見說明,"{aligned,different_release_month,multiple_unresolved,no_appid,no_charts}",0
+87,full1_Avg_viewers,同月配對,Steam 首個完整月。steam 為同時在線人數，Recommendations 與 reviews 為評論，其餘為 Twitch,numeric,800
+88,full1_steam_Avg,同月配對,Steam 首個完整月。steam 為同時在線人數，Recommendations 與 reviews 為評論，其餘為 Twitch,numeric,522
+89,full1_Peak_viewers,同月配對,Steam 首個完整月。steam 為同時在線人數，Recommendations 與 reviews 為評論，其餘為 Twitch,numeric,800
+90,full1_steam_Peak,同月配對,Steam 首個完整月。steam 為同時在線人數，Recommendations 與 reviews 為評論，其餘為 Twitch,numeric,522
+91,full1_Hours_watched,同月配對,Steam 首個完整月。steam 為同時在線人數，Recommendations 與 reviews 為評論，其餘為 Twitch,numeric,800
+92,full1_Recommendations_Up,同月配對,Steam 首個完整月。steam 為同時在線人數，Recommendations 與 reviews 為評論，其餘為 Twitch,numeric,517
+93,full1_Recommendations_Down,同月配對,Steam 首個完整月。steam 為同時在線人數，Recommendations 與 reviews 為評論，其餘為 Twitch,numeric,517
+94,full1_reviews_total,同月配對,Steam 首個完整月。steam 為同時在線人數，Recommendations 與 reviews 為評論，其餘為 Twitch,numeric,517
+95,store_price,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+96,store_dlc_count,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+97,store_achievements,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+98,store_required_age,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+99,store_peak_ccu,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+100,store_positive,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+101,store_negative,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+102,store_recommendations,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+103,store_user_score,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+104,store_metacritic_score,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+105,store_score_rank,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,1115
+106,store_average_playtime_forever,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+107,store_median_playtime_forever,Steam 商店快照,原始商店數值，未確認時間點。原始 0 原樣保留,numeric,291
+108,store_windows,Steam 平台,支援該平台,{yes},291
+109,store_mac,Steam 平台,支援該平台,"{no,yes}",291
+110,store_linux,Steam 平台,支援該平台,"{no,yes}",291
+111,Rank_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+112,Rank_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+113,Rank_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+114,Rank_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+115,Rank_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+116,Rank_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+117,Rank_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+118,Rank_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+119,Rank_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+120,Rank_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+121,Rank_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+122,Rank_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+123,Rank_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+124,Avg_viewers_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+125,Avg_viewers_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+126,Avg_viewers_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+127,Avg_viewers_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+128,Avg_viewers_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+129,Avg_viewers_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+130,Avg_viewers_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+131,Avg_viewers_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+132,Avg_viewers_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+133,Avg_viewers_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+134,Avg_viewers_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+135,Avg_viewers_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+136,Avg_viewers_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+137,Peak_viewers_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+138,Peak_viewers_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+139,Peak_viewers_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+140,Peak_viewers_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+141,Peak_viewers_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+142,Peak_viewers_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+143,Peak_viewers_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+144,Peak_viewers_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+145,Peak_viewers_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+146,Peak_viewers_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+147,Peak_viewers_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+148,Peak_viewers_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+149,Peak_viewers_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+150,Hours_watched_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+151,Hours_watched_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+152,Hours_watched_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+153,Hours_watched_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+154,Hours_watched_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+155,Hours_watched_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+156,Hours_watched_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+157,Hours_watched_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+158,Hours_watched_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+159,Hours_watched_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+160,Hours_watched_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+161,Hours_watched_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+162,Hours_watched_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+163,Hours_streamed_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+164,Hours_streamed_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+165,Hours_streamed_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+166,Hours_streamed_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+167,Hours_streamed_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+168,Hours_streamed_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+169,Hours_streamed_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+170,Hours_streamed_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+171,Hours_streamed_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+172,Hours_streamed_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+173,Hours_streamed_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+174,Hours_streamed_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+175,Hours_streamed_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+176,Avg_channels_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+177,Avg_channels_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+178,Avg_channels_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+179,Avg_channels_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+180,Avg_channels_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+181,Avg_channels_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+182,Avg_channels_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+183,Avg_channels_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+184,Avg_channels_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+185,Avg_channels_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+186,Avg_channels_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+187,Avg_channels_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+188,Avg_channels_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+189,Peak_channels_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+190,Peak_channels_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+191,Peak_channels_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+192,Peak_channels_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+193,Peak_channels_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+194,Peak_channels_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+195,Peak_channels_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+196,Peak_channels_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+197,Peak_channels_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+198,Peak_channels_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+199,Peak_channels_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+200,Peak_channels_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+201,Peak_channels_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+202,Streamers_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+203,Streamers_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+204,Streamers_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+205,Streamers_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+206,Streamers_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+207,Streamers_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+208,Streamers_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+209,Streamers_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+210,Streamers_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+211,Streamers_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+212,Streamers_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+213,Streamers_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+214,Streamers_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+215,Avg_viewer_ratio_m0,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,260
+216,Avg_viewer_ratio_m1,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,560
+217,Avg_viewer_ratio_m2,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,868
+218,Avg_viewer_ratio_m3,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,925
+219,Avg_viewer_ratio_m4,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,958
+220,Avg_viewer_ratio_m5,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,974
+221,Avg_viewer_ratio_m6,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,980
+222,Avg_viewer_ratio_m7,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,982
+223,Avg_viewer_ratio_m8,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+224,Avg_viewer_ratio_m9,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,983
+225,Avg_viewer_ratio_m10,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,993
+226,Avg_viewer_ratio_m11,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,998
+227,Avg_viewer_ratio_m12,Twitch 各月,m0 為 IGDB 首發月。未上榜、超出觀察期或同月衝突均為 ?,numeric,1013
+228,steam_Avg_full1,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+229,steam_Avg_full2,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+230,steam_Avg_full3,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+231,steam_Avg_full4,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+232,steam_Avg_full5,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+233,steam_Avg_full6,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+234,steam_Avg_full7,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+235,steam_Avg_full8,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+236,steam_Avg_full9,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+237,steam_Avg_full10,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+238,steam_Avg_full11,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+239,steam_Avg_full12,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+240,steam_Peak_full1,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+241,steam_Peak_full2,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+242,steam_Peak_full3,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+243,steam_Peak_full4,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+244,steam_Peak_full5,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+245,steam_Peak_full6,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+246,steam_Peak_full7,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+247,steam_Peak_full8,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+248,steam_Peak_full9,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+249,steam_Peak_full10,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+250,steam_Peak_full11,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,522
+251,steam_Peak_full12,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,521
+252,Recommendations_Up_full1,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+253,Recommendations_Up_full2,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+254,Recommendations_Up_full3,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+255,Recommendations_Up_full4,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,518
+256,Recommendations_Up_full5,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+257,Recommendations_Up_full6,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+258,Recommendations_Up_full7,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+259,Recommendations_Up_full8,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+260,Recommendations_Up_full9,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+261,Recommendations_Up_full10,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+262,Recommendations_Up_full11,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+263,Recommendations_Up_full12,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+264,Recommendations_Down_full1,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+265,Recommendations_Down_full2,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+266,Recommendations_Down_full3,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+267,Recommendations_Down_full4,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,518
+268,Recommendations_Down_full5,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+269,Recommendations_Down_full6,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+270,Recommendations_Down_full7,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+271,Recommendations_Down_full8,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+272,Recommendations_Down_full9,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+273,Recommendations_Down_full10,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+274,Recommendations_Down_full11,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+275,Recommendations_Down_full12,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+276,reviews_total_full1,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+277,reviews_total_full2,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+278,reviews_total_full3,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+279,reviews_total_full4,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,518
+280,reviews_total_full5,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+281,reviews_total_full6,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+282,reviews_total_full7,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+283,reviews_total_full8,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+284,reviews_total_full9,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,517
+285,reviews_total_full10,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+286,reviews_total_full11,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+287,reviews_total_full12,Steam 各月,full1 為 Steam 首個完整月，只填入發售年月一致且配對明確的數值,numeric,516
+288,m_minus_1,Twitch 上榜,IGDB 首發前一個日曆月：1=進前200，0=未上榜，?=榜單不可觀察,numeric,12
+289,Avg_viewers_m_minus_1,Twitch 各月,IGDB 首發前一個日曆月的平均觀看人數，只有榜單觀測數值才填入；未上榜及未知均不補零,numeric,1052
