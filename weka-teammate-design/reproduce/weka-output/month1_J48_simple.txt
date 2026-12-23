@@ -1,0 +1,127 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.J48 -C 0.25 -M 10
+Relation:     month1_train
+Instances:    620
+Attributes:   70
+              release_month
+              game_type
+              hypes
+              genre_adventure
+              genre_arcade
+              genre_card_board_game
+              genre_fighting
+              genre_hack_and_slash_beat_em_up
+              genre_indie
+              genre_moba
+              genre_music
+              genre_platform
+              genre_point_and_click
+              genre_puzzle
+              genre_quiz_trivia
+              genre_racing
+              genre_real_time_strategy_rts
+              genre_role_playing_rpg
+              genre_shooter
+              genre_simulator
+              genre_sport
+              genre_strategy
+              genre_tactical
+              genre_turn_based_strategy_tbs
+              genre_visual_novel
+              theme_4x_explore_expand_exploit_and_exterminate
+              theme_action
+              theme_business
+              theme_comedy
+              theme_drama
+              theme_educational
+              theme_fantasy
+              theme_historical
+              theme_horror
+              theme_kids
+              theme_mystery
+              theme_non_fiction
+              theme_open_world
+              theme_party
+              theme_romance
+              theme_sandbox
+              theme_science_fiction
+              theme_stealth
+              theme_survival
+              theme_thriller
+              theme_warfare
+              mode_battle_royale
+              mode_co_operative
+              mode_massively_multiplayer_online_mmo
+              mode_multiplayer
+              mode_single_player
+              mode_split_screen
+              perspective_auditory
+              perspective_bird_view_isometric
+              perspective_first_person
+              perspective_side_view
+              perspective_text
+              perspective_third_person
+              perspective_virtual_reality
+              listed_m0
+              log_viewers_share_m0
+              channels_share_m0
+              viewer_ratio_m0
+              peak_ratio_m0
+              listed_m1
+              log_viewers_share_m1
+              channels_share_m1
+              viewer_ratio_m1
+              peak_ratio_m1
+              persistent
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+peak_ratio_m0 <= 16.279887
+|   channels_share_m1 <= 0.004008
+|   |   mode_multiplayer <= 0: no (44.0/2.93)
+|   |   mode_multiplayer > 0
+|   |   |   peak_ratio_m0 <= 8.3447: yes (14.89/4.77)
+|   |   |   peak_ratio_m0 > 8.3447: no (51.71/8.42)
+|   channels_share_m1 > 0.004008: yes (56.4/9.07)
+peak_ratio_m0 > 16.279887: no (452.99/16.19)
+
+Number of Leaves  : 	5
+
+Size of the tree : 	9
+
+
+Time taken to build model: 0.12 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.02 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         354               91.2371 %
+Incorrectly Classified Instances        34                8.7629 %
+Kappa statistic                          0.5643
+Mean absolute error                      0.1557
+Root mean squared error                  0.2798
+Relative absolute error                 71.8932 %
+Root relative squared error             89.6362 %
+Total Number of Instances              388     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.945    0.357    0.956      0.945    0.951      0.565    0.799     0.954     no
+                 0.643    0.055    0.587      0.643    0.614      0.565    0.799     0.482     yes
+Weighted Avg.    0.912    0.324    0.916      0.912    0.914      0.565    0.799     0.903     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 327  19 |   a = no
+  15  27 |   b = yes
+

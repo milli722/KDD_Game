@@ -16,6 +16,8 @@
 | 6 | `check_gui.py outputs` | 核對截圖結果和批次結果相同（34 項全部通過） |
 | 7 | `Viz.java`：`Viz inputs viz capture.ps1 <trees／cluster／features／curves>` | 產生第 6 頁的視覺化圖（`trees` 要加 `-Dsun.java2d.uiScale=1`） |
 
+第 1 個月簡化版 J48（[month1_J48_simple.txt](weka-output/month1_J48_simple.txt)）的設定是 `J48 -C 0.25 -M 10`，訓練與測試檔同 `month1`。
+
 步驟 5 的組別：`cluster`、`rules`、`month1`、`month3`、`team430`、`team388`。
 
 編譯範例：

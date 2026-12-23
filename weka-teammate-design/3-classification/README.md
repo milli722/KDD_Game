@@ -97,6 +97,24 @@ TP＝猜中熱門，FP＝誤報，FN＝漏掉，TN＝猜中不熱門。
 
 他文件中的「PR 下面積」和 Weka 的 PRC 算法略有不同，不要直接混在同一張表。
 
+### 換一種決策樹，結果差不多
+
+J48 簡化版（`minNumObj=10`）和隊友的 CART，用同一份資料、同樣 69 個特徵，都在第 1 個月結束時預測：
+
+| | J48 簡化版（Weka） | CART（隊友 Python） |
+|---|---|---|
+| 切分依據 | Gain Ratio | Gini |
+| 第一刀 | 首月最高÷平均觀看 16.3 倍 | 第 1 個月頻道占比 0.4% |
+| 也用到 | 頻道占比 0.4%、多人模式、8.3 倍 | 8.4 倍、16.5 倍 |
+| Precision | 0.587（猜 46 款，對 27 款） | 0.565（猜 46 款，對 26 款） |
+| Recall | 0.643（42 款抓到 27 款） | 0.619（42 款抓到 26 款） |
+| Accuracy | 91% | 91% |
+
+兩棵樹第一刀不同，但都選到**頻道占比**和**最高÷平均觀看**，切點也接近，表示這兩個指標不是只靠一種演算法得到的。全部猜「不會」也有 89% 的 Accuracy，所以要看 Precision 和 Recall。
+
+![J48 簡化版結果](images/month1_J48_simple.png)
+*J48 簡化版的 Weka 畫面。樹圖見[報告用視覺化圖](../6-visualize/README.md#第-1-個月)，CART 樹圖見[隊友的 decision_trees.png](https://github.com/willy1236/dm-final-game-popularity/blob/main/results/classification/decision_trees.png)*
+
 ## 小結
 
 - **發售第 1 個月就有不錯的預測力**：RandomForest 的 PRC 是 0.765，亂猜約 0.108。

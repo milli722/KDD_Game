@@ -1,0 +1,77 @@
+﻿欄位名稱,來源,說明,型態
+genre_adventure,IGDB 特徵,genres / Adventure,"{0,1}"
+genre_arcade,IGDB 特徵,genres / Arcade,"{0,1}"
+genre_card_board_game,IGDB 特徵,genres / Card & Board Game,"{0,1}"
+genre_fighting,IGDB 特徵,genres / Fighting,"{0,1}"
+genre_hack_and_slash_beat_em_up,IGDB 特徵,genres / Hack and slash/Beat 'em up,"{0,1}"
+genre_indie,IGDB 特徵,genres / Indie,"{0,1}"
+genre_moba,IGDB 特徵,genres / MOBA,"{0,1}"
+genre_music,IGDB 特徵,genres / Music,"{0,1}"
+genre_platform,IGDB 特徵,genres / Platform,"{0,1}"
+genre_point_and_click,IGDB 特徵,genres / Point-and-click,"{0,1}"
+genre_puzzle,IGDB 特徵,genres / Puzzle,"{0,1}"
+genre_quiz_trivia,IGDB 特徵,genres / Quiz/Trivia,"{0,1}"
+genre_racing,IGDB 特徵,genres / Racing,"{0,1}"
+genre_real_time_strategy_rts,IGDB 特徵,genres / Real Time Strategy (RTS),"{0,1}"
+genre_role_playing_rpg,IGDB 特徵,genres / Role-playing (RPG),"{0,1}"
+genre_shooter,IGDB 特徵,genres / Shooter,"{0,1}"
+genre_simulator,IGDB 特徵,genres / Simulator,"{0,1}"
+genre_sport,IGDB 特徵,genres / Sport,"{0,1}"
+genre_strategy,IGDB 特徵,genres / Strategy,"{0,1}"
+genre_tactical,IGDB 特徵,genres / Tactical,"{0,1}"
+genre_turn_based_strategy_tbs,IGDB 特徵,genres / Turn-based strategy (TBS),"{0,1}"
+genre_visual_novel,IGDB 特徵,genres / Visual Novel,"{0,1}"
+theme_4x_explore_expand_exploit_and_exterminate,IGDB 特徵,"themes / 4X (explore, expand, exploit, and exterminate)","{0,1}"
+theme_action,IGDB 特徵,themes / Action,"{0,1}"
+theme_business,IGDB 特徵,themes / Business,"{0,1}"
+theme_comedy,IGDB 特徵,themes / Comedy,"{0,1}"
+theme_drama,IGDB 特徵,themes / Drama,"{0,1}"
+theme_educational,IGDB 特徵,themes / Educational,"{0,1}"
+theme_fantasy,IGDB 特徵,themes / Fantasy,"{0,1}"
+theme_historical,IGDB 特徵,themes / Historical,"{0,1}"
+theme_horror,IGDB 特徵,themes / Horror,"{0,1}"
+theme_kids,IGDB 特徵,themes / Kids,"{0,1}"
+theme_mystery,IGDB 特徵,themes / Mystery,"{0,1}"
+theme_non_fiction,IGDB 特徵,themes / Non-fiction,"{0,1}"
+theme_open_world,IGDB 特徵,themes / Open world,"{0,1}"
+theme_party,IGDB 特徵,themes / Party,"{0,1}"
+theme_romance,IGDB 特徵,themes / Romance,"{0,1}"
+theme_sandbox,IGDB 特徵,themes / Sandbox,"{0,1}"
+theme_science_fiction,IGDB 特徵,themes / Science fiction,"{0,1}"
+theme_stealth,IGDB 特徵,themes / Stealth,"{0,1}"
+theme_survival,IGDB 特徵,themes / Survival,"{0,1}"
+theme_thriller,IGDB 特徵,themes / Thriller,"{0,1}"
+theme_warfare,IGDB 特徵,themes / Warfare,"{0,1}"
+mode_battle_royale,IGDB 特徵,game_modes / Battle Royale,"{0,1}"
+mode_co_operative,IGDB 特徵,game_modes / Co-operative,"{0,1}"
+mode_massively_multiplayer_online_mmo,IGDB 特徵,game_modes / Massively Multiplayer Online (MMO),"{0,1}"
+mode_multiplayer,IGDB 特徵,game_modes / Multiplayer,"{0,1}"
+mode_single_player,IGDB 特徵,game_modes / Single player,"{0,1}"
+mode_split_screen,IGDB 特徵,game_modes / Split screen,"{0,1}"
+perspective_auditory,IGDB 特徵,player_perspectives / Auditory,"{0,1}"
+perspective_bird_view_isometric,IGDB 特徵,player_perspectives / Bird view / Isometric,"{0,1}"
+perspective_first_person,IGDB 特徵,player_perspectives / First person,"{0,1}"
+perspective_side_view,IGDB 特徵,player_perspectives / Side view,"{0,1}"
+perspective_text,IGDB 特徵,player_perspectives / Text,"{0,1}"
+perspective_third_person,IGDB 特徵,player_perspectives / Third person,"{0,1}"
+perspective_virtual_reality,IGDB 特徵,player_perspectives / Virtual Reality,"{0,1}"
+listed_m0,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m1,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m2,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m3,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m4,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m5,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m6,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m7,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m8,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+listed_m9,Twitch 上榜,發售後第 N 月，m0 為當月。1 上榜，0 未上榜,numeric
+strength_m0,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m1,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m2,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m3,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m4,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m5,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m6,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m7,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m8,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric
+strength_m9,Twitch 熱度,當月第 200 名的幾倍（取對數），未上榜為 0,numeric

@@ -54,6 +54,12 @@
 | [analysis.md「熱度曲線分群」](https://github.com/willy1236/dm-final-game-popularity/blob/main/docs/analysis.md#熱度曲線分群)（Python） | 他是 466／143／42，我是 444／165／42。96.6% 的遊戲分到同一群，差 22 款，都在「短暫」和「多月」的交界 |
 | [weka_analysis.zip](https://github.com/willy1236/dm-final-game-popularity/blob/main/weka_analysis.zip) 的 K-means（Weka） | 1,381 款的群別完全相同 |
 
+### 差的 22 款是哪些
+
+![Python 和 Weka 分群對照](images/python_vs_weka.png)
+
+22 款全部是 Python 分到「短暫上榜」、Weka 分到「多月在榜」，其中 16 款上榜 4–5 個月，剛好在兩群的交界。「高占比常駐」42 款兩邊完全相同。名單見 [python_vs_weka_22_games.csv](python_vs_weka_22_games.csv)。
+
 ## 小結
 
 - **超過一半的遊戲（730／1,381，53%）在前 10 個月最多只上榜 1 個月**，能長期待在榜上的是少數。

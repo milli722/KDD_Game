@@ -19,6 +19,7 @@ flowchart LR
 
 | 步驟 | 要回答的問題 | 方法 | 一句話結果 |
 |---|---|---|---|
+| [0 資料前處理](0-preprocessing/README.md) | 資料怎麼整理？ | RemoveWithValues、特徵轉換、月份對齊 | 21,000 筆榜單整理成 1,381 款遊戲 |
 | [1 分群](1-clustering/README.md) | 熱度走勢有哪幾種？ | SimpleKMeans，EM 對照 | 53% 的遊戲前 10 個月最多上榜 1 個月，只有 3% 一直熱門 |
 | [2 關聯規則](2-association-rules/README.md) | 什麼特徵的遊戲撐得久？ | Apriori | 期待度高、多人模式較常撐得久；獨立、解謎較常只紅 1 個月 |
 | [3 分類](3-classification/README.md) | 能不能提早預測？ | J48、RandomForest、NaiveBayes | 可以，第 1 個月 ROC 0.936，第 3 個月 0.984（RandomForest） |
