@@ -24,6 +24,7 @@ flowchart LR
 | [3 分類](3-classification/README.md) | 能不能提早預測？ | J48、RandomForest、NaiveBayes | 可以，第 1 個月 ROC 0.936，第 3 個月 0.984（RandomForest） |
 | [4 特徵重要性](4-feature-ranking/README.md) | 哪些資料最有用？ | InfoGain、CfsSubset | 前 7 名都是直播數據，遊戲類型在後 |
 | [5 組員版核對](5-teammate-weka-check/README.md) | 組員的 Weka 結果對嗎？ | 同設定重跑 | 完全重現；建議測試集改用 388 款 |
+| [6 報告用視覺化圖](6-visualize/README.md) | 報告要放哪些圖、怎麼講？ | Weka 視覺化 | 決策樹、分群散布圖、特徵分布、預測對錯圖，附講法 |
 
 ## 對照隊友：哪一步對到哪裡
 

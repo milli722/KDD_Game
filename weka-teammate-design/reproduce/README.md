@@ -14,6 +14,7 @@
 | 4 | `Run.java`：`Run inputs outputs stage2` | 跑 Apriori |
 | 5 | `Shot.java`：`Shot inputs screenshots outputs/gui capture.ps1 <組別>` | 在 Weka Explorer 執行並截圖 |
 | 6 | `check_gui.py outputs` | 核對截圖結果和批次結果相同（34 項全部通過） |
+| 7 | `Viz.java`：`Viz inputs viz capture.ps1 <trees／cluster／features／curves>` | 產生第 6 頁的視覺化圖（`trees` 要加 `-Dsun.java2d.uiScale=1`） |
 
 步驟 5 的組別：`cluster`、`rules`、`month1`、`month3`、`team430`、`team388`。
 

@@ -45,7 +45,7 @@
 | 多月在榜（Cluster 2） | 165 | 9 | 66% | 熱度會降，但多數撐得住 |
 | 高占比常駐（Cluster 1） | 42 | 10 | 100% | 一直都是大熱門 |
 
-其他截圖：[K=3 執行資訊](images/kmeans_k3_top.png)、[EM 對照](images/em_k3.png)
+分群散布圖見[報告用視覺化圖](../6-visualize/README.md#2-分群散布圖三種熱度走勢)。其他截圖：[K=3 執行資訊](images/kmeans_k3_top.png)、[EM 對照](images/em_k3.png)
 
 ## 對照隊友
 
