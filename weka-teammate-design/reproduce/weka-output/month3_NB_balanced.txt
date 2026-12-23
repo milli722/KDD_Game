@@ -1,0 +1,628 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.meta.FilteredClassifier -F "weka.filters.supervised.instance.ClassBalancer -num-intervals 10" -S 1 -W weka.classifiers.bayes.NaiveBayes
+Relation:     month3_nb_train
+Instances:    620
+Attributes:   76
+              release_month
+              game_type
+              hypes
+              genre_adventure
+              genre_arcade
+              genre_card_board_game
+              genre_fighting
+              genre_hack_and_slash_beat_em_up
+              genre_indie
+              genre_moba
+              genre_music
+              genre_platform
+              genre_point_and_click
+              genre_puzzle
+              genre_quiz_trivia
+              genre_racing
+              genre_real_time_strategy_rts
+              genre_role_playing_rpg
+              genre_shooter
+              genre_simulator
+              genre_sport
+              genre_strategy
+              genre_tactical
+              genre_turn_based_strategy_tbs
+              genre_visual_novel
+              theme_4x_explore_expand_exploit_and_exterminate
+              theme_action
+              theme_business
+              theme_comedy
+              theme_drama
+              theme_educational
+              theme_fantasy
+              theme_historical
+              theme_horror
+              theme_kids
+              theme_mystery
+              theme_non_fiction
+              theme_open_world
+              theme_party
+              theme_romance
+              theme_sandbox
+              theme_science_fiction
+              theme_stealth
+              theme_survival
+              theme_thriller
+              theme_warfare
+              mode_battle_royale
+              mode_co_operative
+              mode_massively_multiplayer_online_mmo
+              mode_multiplayer
+              mode_single_player
+              mode_split_screen
+              perspective_auditory
+              perspective_bird_view_isometric
+              perspective_first_person
+              perspective_side_view
+              perspective_text
+              perspective_third_person
+              perspective_virtual_reality
+              listed_m0
+              log_viewers_share_m0
+              viewer_ratio_m0
+              peak_ratio_m0
+              listed_m1
+              log_viewers_share_m1
+              viewer_ratio_m1
+              peak_ratio_m1
+              listed_m2
+              log_viewers_share_m2
+              viewer_ratio_m2
+              peak_ratio_m2
+              listed_m3
+              log_viewers_share_m3
+              viewer_ratio_m3
+              peak_ratio_m3
+              persistent
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+FilteredClassifier using weka.classifiers.bayes.NaiveBayes  on data filtered through weka.filters.supervised.instance.ClassBalancer -num-intervals 10
+
+Filtered Header
+@relation month3_nb_train-weka.filters.supervised.instance.ClassBalancer-num-intervals10
+
+@attribute release_month {0,1,2,3,4,5,6,7,8,9,10,11}
+@attribute game_type {0,1,2,3,4,5,6,7,8}
+@attribute hypes {0,1,2,3}
+@attribute genre_adventure {0,1}
+@attribute genre_arcade {0,1}
+@attribute genre_card_board_game {0,1}
+@attribute genre_fighting {0,1}
+@attribute genre_hack_and_slash_beat_em_up {0,1}
+@attribute genre_indie {0,1}
+@attribute genre_moba {0,1}
+@attribute genre_music {0,1}
+@attribute genre_platform {0,1}
+@attribute genre_point_and_click {0,1}
+@attribute genre_puzzle {0,1}
+@attribute genre_quiz_trivia {0,1}
+@attribute genre_racing {0,1}
+@attribute genre_real_time_strategy_rts {0,1}
+@attribute genre_role_playing_rpg {0,1}
+@attribute genre_shooter {0,1}
+@attribute genre_simulator {0,1}
+@attribute genre_sport {0,1}
+@attribute genre_strategy {0,1}
+@attribute genre_tactical {0,1}
+@attribute genre_turn_based_strategy_tbs {0,1}
+@attribute genre_visual_novel {0,1}
+@attribute theme_4x_explore_expand_exploit_and_exterminate {0,1}
+@attribute theme_action {0,1}
+@attribute theme_business {0,1}
+@attribute theme_comedy {0,1}
+@attribute theme_drama {0,1}
+@attribute theme_educational {0,1}
+@attribute theme_fantasy {0,1}
+@attribute theme_historical {0,1}
+@attribute theme_horror {0,1}
+@attribute theme_kids {0,1}
+@attribute theme_mystery {0,1}
+@attribute theme_non_fiction {0,1}
+@attribute theme_open_world {0,1}
+@attribute theme_party {0,1}
+@attribute theme_romance {0,1}
+@attribute theme_sandbox {0,1}
+@attribute theme_science_fiction {0,1}
+@attribute theme_stealth {0,1}
+@attribute theme_survival {0,1}
+@attribute theme_thriller {0,1}
+@attribute theme_warfare {0,1}
+@attribute mode_battle_royale {0,1}
+@attribute mode_co_operative {0,1}
+@attribute mode_massively_multiplayer_online_mmo {0,1}
+@attribute mode_multiplayer {0,1}
+@attribute mode_single_player {0,1}
+@attribute mode_split_screen {0,1}
+@attribute perspective_auditory {0,1}
+@attribute perspective_bird_view_isometric {0,1}
+@attribute perspective_first_person {0,1}
+@attribute perspective_side_view {0,1}
+@attribute perspective_text {0,1}
+@attribute perspective_third_person {0,1}
+@attribute perspective_virtual_reality {0,1}
+@attribute listed_m0 {0,1}
+@attribute log_viewers_share_m0 {0,1,2,3}
+@attribute viewer_ratio_m0 {0,1,2,3}
+@attribute peak_ratio_m0 {0,1,2,3}
+@attribute listed_m1 {0,1}
+@attribute log_viewers_share_m1 {0,1,2,3}
+@attribute viewer_ratio_m1 {0,1,2,3}
+@attribute peak_ratio_m1 {0,1,2,3}
+@attribute listed_m2 {0,1}
+@attribute log_viewers_share_m2 {0,1,2,3}
+@attribute viewer_ratio_m2 {0,1,2,3}
+@attribute peak_ratio_m2 {0,1,2,3}
+@attribute listed_m3 {0,1}
+@attribute log_viewers_share_m3 {0,1,2,3}
+@attribute viewer_ratio_m3 {0,1,2,3}
+@attribute peak_ratio_m3 {0,1,2,3}
+@attribute persistent {no,yes}
+
+@data
+
+
+Classifier Model
+Naive Bayes Classifier
+
+                                                               Class
+Attribute                                                         no                yes
+                                                               (0.5)              (0.5)
+========================================================================================
+release_month
+  0                                                14.327102803738324 19.235294117647058
+  1                                                31.130841121495354 30.176470588235297
+  2                                                 32.28971962616825 30.176470588235297
+  3                                                 25.33644859813086  8.294117647058822
+  4                                                29.392523364486006 19.235294117647058
+  5                                                21.859813084112165 30.176470588235297
+  6                                                 17.80373831775702  8.294117647058822
+  7                                                 33.44859813084115 19.235294117647058
+  8                                                35.766355140186946 52.058823529411775
+  9                                                 37.50467289719629 30.176470588235297
+  10                                               21.859813084112165   59.3529411764706
+  11                                               21.280373831775716 15.588235294117645
+  [total]                                          321.99999999999727 321.99999999999983
+
+game_type
+  0                                                1.5794392523364484                1.0
+  1                                                3.3177570093457938  8.294117647058822
+  2                                                1.5794392523364484                1.0
+  3                                                               1.0                1.0
+  4                                                 298.8317757009321 289.11764705882354
+  5                                                               1.0                1.0
+  6                                                 4.476635514018691  8.294117647058822
+  7                                                 2.158878504672897  8.294117647058822
+  8                                                 5.056074766355139                1.0
+  [total]                                          318.99999999999727 318.99999999999983
+
+hypes
+  0                                                110.51401869158833  92.17647058823526
+  1                                                108.19626168224256 63.000000000000014
+  2                                                 94.28971962616795  157.8235294117647
+  3                                                               1.0                1.0
+  [total]                                           313.9999999999973  313.9999999999999
+
+genre_adventure
+  0                                                 123.8411214953265 216.17647058823542
+  1                                                 188.1588785046716  95.82352941176467
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_arcade
+  0                                                290.14018691588547  300.0588235294117
+  1                                                21.859813084112165 11.941176470588234
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_card_board_game
+  0                                                302.30841121495075  292.7647058823529
+  1                                                  9.69158878504673 19.235294117647058
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_fighting
+  0                                                 293.0373831775677 289.11764705882354
+  1                                                 18.96261682242992  22.88235294117647
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_hack_and_slash_beat_em_up
+  0                                                288.40186915887614  296.4117647058823
+  1                                                23.598130841121513 15.588235294117645
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_indie
+  0                                                176.57009345794276 285.47058823529414
+  1                                                135.42990654205536 26.529411764705884
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_moba
+  0                                                309.26168224298806  307.3529411764705
+  1                                                2.7383177570093453  4.647058823529411
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_music
+  0                                                 306.9439252336423  303.7058823529411
+  1                                                 5.056074766355139  8.294117647058822
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_platform
+  0                                                 283.7663551401846  292.7647058823529
+  1                                                28.233644859813108 19.235294117647058
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_point_and_click
+  0                                                 300.5700934579414  310.9999999999999
+  1                                                11.429906542056077                1.0
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_puzzle
+  0                                                268.12149532710066  300.0588235294117
+  1                                                43.878504672897236 11.941176470588234
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_quiz_trivia
+  0                                                310.42056074766094  310.9999999999999
+  1                                                1.5794392523364484                1.0
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_racing
+  0                                                296.51401869158633  310.9999999999999
+  1                                                15.485981308411223                1.0
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_real_time_strategy_rts
+  0                                                294.19626168224056  300.0588235294117
+  1                                                 17.80373831775702 11.941176470588234
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_role_playing_rpg
+  0                                                208.43925233644708 227.11764705882368
+  1                                                103.56074766355103  84.88235294117645
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_shooter
+  0                                                245.52336448597939 216.17647058823542
+  1                                                 66.47663551401872  95.82352941176467
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_simulator
+  0                                                217.71028037383016 241.70588235294136
+  1                                                 94.28971962616795  70.29411764705883
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_sport
+  0                                                 284.9252336448575 238.05882352941194
+  1                                                 27.07476635514021  73.94117647058823
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_strategy
+  0                                                 233.3551401869141 241.70588235294136
+  1                                                 78.64485981308401  70.29411764705883
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_tactical
+  0                                                 291.8785046728948 289.11764705882354
+  1                                                20.121495327102817  22.88235294117647
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_turn_based_strategy_tbs
+  0                                                 295.9345794392499 281.82352941176475
+  1                                                16.065420560747672 30.176470588235297
+  [total]                                           311.9999999999973  311.9999999999999
+
+genre_visual_novel
+  0                                                306.36448598130585  310.9999999999999
+  1                                                5.6355140186915875                1.0
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_4x_explore_expand_exploit_and_exterminate
+  0                                                 306.9439252336423  310.9999999999999
+  1                                                 5.056074766355139                1.0
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_action
+  0                                                 91.97196261682218 124.99999999999991
+  1                                                220.02803738317593 187.00000000000006
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_business
+  0                                                 297.6728971962592  296.4117647058823
+  1                                                14.327102803738324 15.588235294117645
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_comedy
+  0                                                 283.7663551401846  300.0588235294117
+  1                                                28.233644859813108 11.941176470588234
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_drama
+  0                                                 293.0373831775677  303.7058823529411
+  1                                                 18.96261682242992  8.294117647058822
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_educational
+  0                                                 308.6822429906516  310.9999999999999
+  1                                                3.3177570093457938                1.0
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_fantasy
+  0                                                224.66355140186747 208.88235294117658
+  1                                                 87.33644859813064 103.11764705882348
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_historical
+  0                                                 288.9813084112126 285.47058823529414
+  1                                                23.018691588785064 26.529411764705884
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_horror
+  0                                                268.12149532710066 281.82352941176475
+  1                                                43.878504672897236 30.176470588235297
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_kids
+  0                                                  299.990654205605  296.4117647058823
+  1                                                12.009345794392527 15.588235294117645
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_mystery
+  0                                                 285.5046728971939  307.3529411764705
+  1                                                 26.49532710280376  4.647058823529411
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_non_fiction
+  0                                                295.35514018691345  267.2352941176472
+  1                                                 16.64485981308412  44.76470588235295
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_open_world
+  0                                                 255.3738317756989  270.8823529411766
+  1                                                 56.62616822429912 41.117647058823536
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_party
+  0                                                 301.7289719626143  292.7647058823529
+  1                                                10.271028037383179 19.235294117647058
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_romance
+  0                                                 308.6822429906516  307.3529411764705
+  1                                                3.3177570093457938  4.647058823529411
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_sandbox
+  0                                                 282.6074766355117 289.11764705882354
+  1                                                29.392523364486006  22.88235294117647
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_science_fiction
+  0                                                239.72897196261496 245.35294117647078
+  1                                                 72.27102803738315  66.64705882352942
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_stealth
+  0                                                 293.0373831775677  300.0588235294117
+  1                                                 18.96261682242992 11.941176470588234
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_survival
+  0                                                260.00934579439047 274.52941176470597
+  1                                                 51.99065420560753  37.47058823529412
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_thriller
+  0                                                 297.0934579439228  310.9999999999999
+  1                                                14.906542056074773                1.0
+  [total]                                           311.9999999999973  311.9999999999999
+
+theme_warfare
+  0                                                 291.8785046728948 274.52941176470597
+  1                                                20.121495327102817  37.47058823529412
+  [total]                                           311.9999999999973  311.9999999999999
+
+mode_battle_royale
+  0                                                303.46728971962364 289.11764705882354
+  1                                                  8.53271028037383  22.88235294117647
+  [total]                                           311.9999999999973  311.9999999999999
+
+mode_co_operative
+  0                                                194.53271028037247  139.5882352941176
+  1                                                117.46728971962564 172.41176470588238
+  [total]                                           311.9999999999973  311.9999999999999
+
+mode_massively_multiplayer_online_mmo
+  0                                                 285.5046728971939 289.11764705882354
+  1                                                 26.49532710280376  22.88235294117647
+  [total]                                           311.9999999999973  311.9999999999999
+
+mode_multiplayer
+  0                                                 148.1775700934571 41.117647058823536
+  1                                                163.82242990654103  270.8823529411766
+  [total]                                           311.9999999999973  311.9999999999999
+
+mode_single_player
+  0                                                 33.44859813084115 19.235294117647058
+  1                                                 278.5514018691566  292.7647058823529
+  [total]                                           311.9999999999973  311.9999999999999
+
+mode_split_screen
+  0                                                295.35514018691345 285.47058823529414
+  1                                                 16.64485981308412 26.529411764705884
+  [total]                                           311.9999999999973  311.9999999999999
+
+perspective_auditory
+  0                                                 310.9999999999974  307.3529411764705
+  1                                                               1.0  4.647058823529411
+  [total]                                           311.9999999999973  311.9999999999999
+
+perspective_bird_view_isometric
+  0                                                235.09345794392343 219.82352941176484
+  1                                                 76.90654205607468  92.17647058823526
+  [total]                                           311.9999999999973  311.9999999999999
+
+perspective_first_person
+  0                                                 221.1869158878488 223.47058823529426
+  1                                                  90.8130841121493  88.52941176470586
+  [total]                                           311.9999999999973  311.9999999999999
+
+perspective_side_view
+  0                                                 258.8504672897176 278.17647058823536
+  1                                                53.149532710280425  33.82352941176471
+  [total]                                           311.9999999999973  311.9999999999999
+
+perspective_text
+  0                                                 301.7289719626143  296.4117647058823
+  1                                                10.271028037383179 15.588235294117645
+  [total]                                           311.9999999999973  311.9999999999999
+
+perspective_third_person
+  0                                                187.57943925233516 150.52941176470586
+  1                                                124.42056074766295 161.47058823529412
+  [total]                                           311.9999999999973  311.9999999999999
+
+perspective_virtual_reality
+  0                                                302.30841121495075  303.7058823529411
+  1                                                  9.69158878504673  8.294117647058822
+  [total]                                           311.9999999999973  311.9999999999999
+
+listed_m0
+  0                                                44.457943925233685 11.941176470588234
+  1                                                 267.5420560747642  300.0588235294117
+  [total]                                           311.9999999999973  311.9999999999999
+
+log_viewers_share_m0
+  0                                                104.14018691588747 11.941176470588234
+  1                                                 95.44859813084084 63.000000000000014
+  2                                                 69.95327102803738 227.11764705882368
+  3                                                44.457943925233685 11.941176470588234
+  [total]                                           313.9999999999973  313.9999999999999
+
+viewer_ratio_m0
+  0                                                 83.28037383177555 143.23529411764702
+  1                                                 90.23364485981286  95.82352941176467
+  2                                                 96.02803738317728 63.000000000000014
+  3                                                44.457943925233685 11.941176470588234
+  [total]                                           313.9999999999973  313.9999999999999
+
+peak_ratio_m0
+  0                                                 65.89719626168228 252.64705882352962
+  1                                                 98.34579439252305  44.76470588235295
+  2                                                105.29906542056035  4.647058823529411
+  3                                                44.457943925233685 11.941176470588234
+  [total]                                           313.9999999999973  313.9999999999999
+
+listed_m1
+  0                                                134.27102803738248  4.647058823529411
+  1                                                177.72897196261565  307.3529411764705
+  [total]                                           311.9999999999973  311.9999999999999
+
+log_viewers_share_m1
+  0                                                 74.58878504672892 11.941176470588234
+  1                                                 63.57943925233651  77.58823529411764
+  2                                                 41.56074766355144 219.82352941176484
+  3                                                134.27102803738248  4.647058823529411
+  [total]                                           313.9999999999973  313.9999999999999
+
+viewer_ratio_m1
+  0                                                 54.88785046728977 135.94117647058818
+  1                                                61.841121495327165  88.52941176470586
+  2                                                63.000000000000064  84.88235294117645
+  3                                                134.27102803738248  4.647058823529411
+  [total]                                           313.9999999999973  313.9999999999999
+
+peak_ratio_m1
+  0                                                 41.56074766355144 219.82352941176484
+  1                                                 66.47663551401872   59.3529411764706
+  2                                                  71.6915887850467 30.176470588235297
+  3                                                134.27102803738248  4.647058823529411
+  [total]                                           313.9999999999973  313.9999999999999
+
+listed_m2
+  0                                                 251.3177570093438 19.235294117647058
+  1                                                 60.68224299065427  292.7647058823529
+  [total]                                           311.9999999999973  311.9999999999999
+
+log_viewers_share_m2
+  0                                                  32.8691588785047  22.88235294117647
+  1                                                23.018691588785064  84.88235294117645
+  2                                                 6.794392523364484 187.00000000000006
+  3                                                 251.3177570093438 19.235294117647058
+  [total]                                           313.9999999999973  313.9999999999999
+
+viewer_ratio_m2
+  0                                                19.542056074766368 106.76470588235289
+  1                                                22.439252336448614  88.52941176470586
+  2                                                20.700934579439267  99.47058823529407
+  3                                                 251.3177570093438 19.235294117647058
+  [total]                                           313.9999999999973  313.9999999999999
+
+peak_ratio_m2
+  0                                                 7.953271028037381 179.70588235294122
+  1                                                23.018691588785064  84.88235294117645
+  2                                                31.710280373831804 30.176470588235297
+  3                                                 251.3177570093438 19.235294117647058
+  [total]                                           313.9999999999973  313.9999999999999
+
+listed_m3
+  0                                                 277.9719626168202  8.294117647058822
+  1                                                  34.0280373831776  303.7058823529411
+  [total]                                           311.9999999999973  311.9999999999999
+
+log_viewers_share_m3
+  0                                                21.280373831775716  44.76470588235295
+  1                                                10.850467289719628 106.76470588235289
+  2                                                 3.897196261682242 154.17647058823528
+  3                                                 277.9719626168202  8.294117647058822
+  [total]                                           313.9999999999973  313.9999999999999
+
+viewer_ratio_m3
+  0                                                12.009345794392527 103.11764705882348
+  1                                                10.271028037383179 110.41176470588229
+  2                                                13.747663551401875  92.17647058823526
+  3                                                 277.9719626168202  8.294117647058822
+  [total]                                           313.9999999999973  313.9999999999999
+
+peak_ratio_m3
+  0                                                 4.476635514018691 150.52941176470586
+  1                                                10.850467289719628 106.76470588235289
+  2                                                20.700934579439267  48.41176470588236
+  3                                                 277.9719626168202  8.294117647058822
+  [total]                                           313.9999999999973  313.9999999999999
+
+
+
+Time taken to build model: 0.02 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.02 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         359               92.5258 %
+Incorrectly Classified Instances        29                7.4742 %
+Kappa statistic                          0.6981
+Mean absolute error                      0.0757
+Root mean squared error                  0.2683
+Relative absolute error                 34.9647 %
+Root relative squared error             85.9536 %
+Total Number of Instances              388     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.919    0.024    0.997      0.919    0.956      0.727    0.988     0.999     no
+                 0.976    0.081    0.594      0.976    0.739      0.727    0.988     0.908     yes
+Weighted Avg.    0.925    0.030    0.953      0.925    0.933      0.727    0.988     0.989     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 318  28 |   a = no
+   1  41 |   b = yes
+

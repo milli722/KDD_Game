@@ -1,0 +1,89 @@
+=== Run information ===
+
+Scheme:       weka.clusterers.SimpleKMeans -init 1 -max-candidates 100 -periodic-pruning 10000 -min-density 2.0 -t1 -1.25 -t2 -1.0 -N 5 -A "weka.core.EuclideanDistance -D -R first-last" -I 500 -O -num-slots 1 -S 1
+Relation:     heat_kmeans_m0_m9
+Instances:    651
+Attributes:   20
+              listed_m0
+              listed_m1
+              listed_m2
+              listed_m3
+              listed_m4
+              listed_m5
+              listed_m6
+              listed_m7
+              listed_m8
+              listed_m9
+              strength_m0
+              strength_m1
+              strength_m2
+              strength_m3
+              strength_m4
+              strength_m5
+              strength_m6
+              strength_m7
+              strength_m8
+              strength_m9
+Test mode:    evaluate on training data
+
+
+=== Clustering model (full training set) ===
+
+
+kMeans
+======
+
+Number of iterations: 27
+Within cluster sum of squared errors: 2335.2525835213883
+
+Initial starting points (k-means++):
+
+Cluster 0: 1,1,1,0,0,0,0,0,0,0,1.367426,1.632928,0.021919,0,0,0,0,0,0,0
+Cluster 1: 1,1,1,0,0,0,0,0,0,1,3.050207,1.941137,0.708651,0,0,0,0,0,0,0.485238
+Cluster 2: 0,0,0,0,1,1,1,0,0,0,0,0,0,0,0.322083,1.697601,0.177983,0,0,0
+Cluster 3: 1,1,1,1,1,1,1,1,1,0,3.880704,1.360576,0.152137,0.44895,0.365934,0.986799,0.686503,0.390705,0.112702,0
+Cluster 4: 1,1,1,1,1,1,1,1,1,1,4.552158,5.551515,4.695355,4.163541,3.752069,3.762136,3.708483,3.266239,2.814606,3.605977
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                           Cluster#
+Attribute      Full Data          0          1          2          3          4
+                 (651.0)    (326.0)    (150.0)     (76.0)     (70.0)     (29.0)
+===============================================================================
+listed_m0         0.9032     0.8742          1     0.7632     0.9429          1
+listed_m1         0.9201     0.8804          1     0.8684     0.9571          1
+listed_m2         0.5023     0.1748     0.7133     0.8553     0.9857          1
+listed_m3         0.3963      0.092        0.4     0.9079          1          1
+listed_m4         0.3625      0.092       0.28     0.8553          1          1
+listed_m5          0.318     0.0552     0.1667     0.8816     0.9714          1
+listed_m6         0.3072     0.0706     0.1733     0.7237     0.9571          1
+listed_m7          0.298     0.0644     0.1867     0.6974        0.9          1
+listed_m8         0.3011     0.0767     0.1733     0.6316     0.9714          1
+listed_m9         0.2949     0.0706       0.18     0.6053     0.9571          1
+strength_m0       1.9025       1.07     3.0738     1.0202     3.1634     4.4725
+strength_m1       1.3765      0.628     1.7721     1.2395     2.8942     4.4392
+strength_m2       0.6784     0.0724     0.5056     0.8699     2.2401     4.1132
+strength_m3       0.5171     0.0338     0.2062     0.6665     1.8766     3.8844
+strength_m4       0.4674     0.0363     0.0992     0.6486     1.7395     3.6732
+strength_m5       0.4172     0.0274     0.0532     0.5911     1.5114     3.5838
+strength_m6       0.3991     0.0372     0.0689     0.5433      1.354     3.4929
+strength_m7       0.4092     0.0403     0.1151     0.5725     1.2875     3.5286
+strength_m8       0.3902     0.0477      0.076     0.4562     1.2507     3.6169
+strength_m9       0.3897     0.0588     0.0919     0.4213     1.2646      3.454
+
+
+
+
+Time taken to build model (full training data) : 0.01 seconds
+
+=== Model and evaluation on training set ===
+
+Clustered Instances
+
+0      326 ( 50%)
+1      150 ( 23%)
+2       76 ( 12%)
+3       70 ( 11%)
+4       29 (  4%)
+

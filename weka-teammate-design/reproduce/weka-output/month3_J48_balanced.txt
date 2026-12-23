@@ -1,0 +1,247 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.meta.FilteredClassifier -F "weka.filters.supervised.instance.ClassBalancer -num-intervals 10" -S 1 -W weka.classifiers.trees.J48 -- -C 0.25 -M 2
+Relation:     month3_train
+Instances:    620
+Attributes:   80
+              release_month
+              game_type
+              hypes
+              genre_adventure
+              genre_arcade
+              genre_card_board_game
+              genre_fighting
+              genre_hack_and_slash_beat_em_up
+              genre_indie
+              genre_moba
+              genre_music
+              genre_platform
+              genre_point_and_click
+              genre_puzzle
+              genre_quiz_trivia
+              genre_racing
+              genre_real_time_strategy_rts
+              genre_role_playing_rpg
+              genre_shooter
+              genre_simulator
+              genre_sport
+              genre_strategy
+              genre_tactical
+              genre_turn_based_strategy_tbs
+              genre_visual_novel
+              theme_4x_explore_expand_exploit_and_exterminate
+              theme_action
+              theme_business
+              theme_comedy
+              theme_drama
+              theme_educational
+              theme_fantasy
+              theme_historical
+              theme_horror
+              theme_kids
+              theme_mystery
+              theme_non_fiction
+              theme_open_world
+              theme_party
+              theme_romance
+              theme_sandbox
+              theme_science_fiction
+              theme_stealth
+              theme_survival
+              theme_thriller
+              theme_warfare
+              mode_battle_royale
+              mode_co_operative
+              mode_massively_multiplayer_online_mmo
+              mode_multiplayer
+              mode_single_player
+              mode_split_screen
+              perspective_auditory
+              perspective_bird_view_isometric
+              perspective_first_person
+              perspective_side_view
+              perspective_text
+              perspective_third_person
+              perspective_virtual_reality
+              listed_m0
+              log_viewers_share_m0
+              channels_share_m0
+              viewer_ratio_m0
+              peak_ratio_m0
+              listed_m1
+              log_viewers_share_m1
+              channels_share_m1
+              viewer_ratio_m1
+              peak_ratio_m1
+              listed_m2
+              log_viewers_share_m2
+              channels_share_m2
+              viewer_ratio_m2
+              peak_ratio_m2
+              listed_m3
+              log_viewers_share_m3
+              channels_share_m3
+              viewer_ratio_m3
+              peak_ratio_m3
+              persistent
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+FilteredClassifier using weka.classifiers.trees.J48 -C 0.25 -M 2 on data filtered through weka.filters.supervised.instance.ClassBalancer -num-intervals 10
+
+Filtered Header
+@relation month3_train-weka.filters.supervised.instance.ClassBalancer-num-intervals10
+
+@attribute release_month numeric
+@attribute game_type {Bundle,'Expanded Game',Expansion,Fork,'Main Game',Port,Remake,Remaster,'Standalone Expansion'}
+@attribute hypes numeric
+@attribute genre_adventure numeric
+@attribute genre_arcade numeric
+@attribute genre_card_board_game numeric
+@attribute genre_fighting numeric
+@attribute genre_hack_and_slash_beat_em_up numeric
+@attribute genre_indie numeric
+@attribute genre_moba numeric
+@attribute genre_music numeric
+@attribute genre_platform numeric
+@attribute genre_point_and_click numeric
+@attribute genre_puzzle numeric
+@attribute genre_quiz_trivia numeric
+@attribute genre_racing numeric
+@attribute genre_real_time_strategy_rts numeric
+@attribute genre_role_playing_rpg numeric
+@attribute genre_shooter numeric
+@attribute genre_simulator numeric
+@attribute genre_sport numeric
+@attribute genre_strategy numeric
+@attribute genre_tactical numeric
+@attribute genre_turn_based_strategy_tbs numeric
+@attribute genre_visual_novel numeric
+@attribute theme_4x_explore_expand_exploit_and_exterminate numeric
+@attribute theme_action numeric
+@attribute theme_business numeric
+@attribute theme_comedy numeric
+@attribute theme_drama numeric
+@attribute theme_educational numeric
+@attribute theme_fantasy numeric
+@attribute theme_historical numeric
+@attribute theme_horror numeric
+@attribute theme_kids numeric
+@attribute theme_mystery numeric
+@attribute theme_non_fiction numeric
+@attribute theme_open_world numeric
+@attribute theme_party numeric
+@attribute theme_romance numeric
+@attribute theme_sandbox numeric
+@attribute theme_science_fiction numeric
+@attribute theme_stealth numeric
+@attribute theme_survival numeric
+@attribute theme_thriller numeric
+@attribute theme_warfare numeric
+@attribute mode_battle_royale numeric
+@attribute mode_co_operative numeric
+@attribute mode_massively_multiplayer_online_mmo numeric
+@attribute mode_multiplayer numeric
+@attribute mode_single_player numeric
+@attribute mode_split_screen numeric
+@attribute perspective_auditory numeric
+@attribute perspective_bird_view_isometric numeric
+@attribute perspective_first_person numeric
+@attribute perspective_side_view numeric
+@attribute perspective_text numeric
+@attribute perspective_third_person numeric
+@attribute perspective_virtual_reality numeric
+@attribute listed_m0 numeric
+@attribute log_viewers_share_m0 numeric
+@attribute channels_share_m0 numeric
+@attribute viewer_ratio_m0 numeric
+@attribute peak_ratio_m0 numeric
+@attribute listed_m1 numeric
+@attribute log_viewers_share_m1 numeric
+@attribute channels_share_m1 numeric
+@attribute viewer_ratio_m1 numeric
+@attribute peak_ratio_m1 numeric
+@attribute listed_m2 numeric
+@attribute log_viewers_share_m2 numeric
+@attribute channels_share_m2 numeric
+@attribute viewer_ratio_m2 numeric
+@attribute peak_ratio_m2 numeric
+@attribute listed_m3 numeric
+@attribute log_viewers_share_m3 numeric
+@attribute channels_share_m3 numeric
+@attribute viewer_ratio_m3 numeric
+@attribute peak_ratio_m3 numeric
+@attribute persistent {no,yes}
+
+@data
+
+
+Classifier Model
+J48 pruned tree
+------------------
+
+listed_m3 <= 0
+|   theme_drama <= 0
+|   |   genre_platform <= 0: no (239.89)
+|   |   genre_platform > 0
+|   |   |   theme_horror <= 0: no (20.28)
+|   |   |   theme_horror > 0
+|   |   |   |   hypes <= 0: yes (3.65)
+|   |   |   |   hypes > 0: no (2.9)
+|   theme_drama > 0
+|   |   theme_comedy <= 0: no (12.75)
+|   |   theme_comedy > 0: yes (4.81/1.16)
+listed_m3 > 0
+|   log_viewers_share_m3 <= -3.280874
+|   |   theme_open_world <= 0
+|   |   |   perspective_side_view <= 0
+|   |   |   |   peak_ratio_m3 <= 21.287129: yes (50.31/2.9)
+|   |   |   |   peak_ratio_m3 > 21.287129
+|   |   |   |   |   genre_music <= 0: no (6.95)
+|   |   |   |   |   genre_music > 0: yes (3.65)
+|   |   |   perspective_side_view > 0: no (4.64)
+|   |   theme_open_world > 0: no (8.69)
+|   log_viewers_share_m3 > -3.280874
+|   |   genre_indie <= 0: yes (239.79/6.37)
+|   |   genre_indie > 0
+|   |   |   genre_sport <= 0
+|   |   |   |   log_viewers_share_m1 <= -1.950571: no (3.48)
+|   |   |   |   log_viewers_share_m1 > -1.950571: yes (10.94)
+|   |   |   genre_sport > 0: yes (7.29)
+
+Number of Leaves  : 	15
+
+Size of the tree : 	29
+
+
+Time taken to build model: 0.05 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.01 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         370               95.3608 %
+Incorrectly Classified Instances        18                4.6392 %
+Kappa statistic                          0.7865
+Mean absolute error                      0.0481
+Root mean squared error                  0.2089
+Relative absolute error                 22.2082 %
+Root relative squared error             66.9307 %
+Total Number of Instances              388     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.957    0.071    0.991      0.957    0.974      0.795    0.950     0.989     no
+                 0.929    0.043    0.722      0.929    0.813      0.795    0.950     0.772     yes
+Weighted Avg.    0.954    0.068    0.962      0.954    0.956      0.795    0.950     0.965     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 331  15 |   a = no
+   3  39 |   b = yes
+

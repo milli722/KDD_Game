@@ -1,0 +1,126 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomForest -P 100 -I 500 -num-slots 1 -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     month3_train
+Instances:    620
+Attributes:   80
+              release_month
+              game_type
+              hypes
+              genre_adventure
+              genre_arcade
+              genre_card_board_game
+              genre_fighting
+              genre_hack_and_slash_beat_em_up
+              genre_indie
+              genre_moba
+              genre_music
+              genre_platform
+              genre_point_and_click
+              genre_puzzle
+              genre_quiz_trivia
+              genre_racing
+              genre_real_time_strategy_rts
+              genre_role_playing_rpg
+              genre_shooter
+              genre_simulator
+              genre_sport
+              genre_strategy
+              genre_tactical
+              genre_turn_based_strategy_tbs
+              genre_visual_novel
+              theme_4x_explore_expand_exploit_and_exterminate
+              theme_action
+              theme_business
+              theme_comedy
+              theme_drama
+              theme_educational
+              theme_fantasy
+              theme_historical
+              theme_horror
+              theme_kids
+              theme_mystery
+              theme_non_fiction
+              theme_open_world
+              theme_party
+              theme_romance
+              theme_sandbox
+              theme_science_fiction
+              theme_stealth
+              theme_survival
+              theme_thriller
+              theme_warfare
+              mode_battle_royale
+              mode_co_operative
+              mode_massively_multiplayer_online_mmo
+              mode_multiplayer
+              mode_single_player
+              mode_split_screen
+              perspective_auditory
+              perspective_bird_view_isometric
+              perspective_first_person
+              perspective_side_view
+              perspective_text
+              perspective_third_person
+              perspective_virtual_reality
+              listed_m0
+              log_viewers_share_m0
+              channels_share_m0
+              viewer_ratio_m0
+              peak_ratio_m0
+              listed_m1
+              log_viewers_share_m1
+              channels_share_m1
+              viewer_ratio_m1
+              peak_ratio_m1
+              listed_m2
+              log_viewers_share_m2
+              channels_share_m2
+              viewer_ratio_m2
+              peak_ratio_m2
+              listed_m3
+              log_viewers_share_m3
+              channels_share_m3
+              viewer_ratio_m3
+              peak_ratio_m3
+              persistent
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+RandomForest
+
+Bagging with 500 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1 -do-not-check-capabilities
+
+Time taken to build model: 0.83 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.15 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         369               95.1031 %
+Incorrectly Classified Instances        19                4.8969 %
+Kappa statistic                          0.7437
+Mean absolute error                      0.0816
+Root mean squared error                  0.1795
+Relative absolute error                 37.6599 %
+Root relative squared error             57.4946 %
+Total Number of Instances              388     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.974    0.238    0.971      0.974    0.973      0.744    0.984     0.998     no
+                 0.762    0.026    0.780      0.762    0.771      0.744    0.984     0.877     yes
+Weighted Avg.    0.951    0.215    0.951      0.951    0.951      0.744    0.984     0.985     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 337   9 |   a = no
+  10  32 |   b = yes
+

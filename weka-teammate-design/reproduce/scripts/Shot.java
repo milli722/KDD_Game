@@ -1,0 +1,67 @@
+import weka.gui.*; import weka.gui.explorer.*; import weka.core.*; import weka.core.converters.*; import weka.classifiers.*;
+import javax.swing.*; import java.awt.*; import java.io.*; import java.lang.reflect.*; import java.nio.file.*; import java.util.*; import java.util.List;
+/** 開啟真正的 Weka Explorer，載入檔案、設定、按 Start，並擷取視窗。用法: Shot <inputs> <screenshots> <outputs/gui> <組別> */
+public class Shot {
+  static Explorer ex; static JFrame fr; static Path in, shots, txt; static BufferedReader pr; static PrintWriter pw; static String cur="";
+  static Object f(Object o,String n) throws Exception { for(Class<?> c=o.getClass();c!=null;c=c.getSuperclass()) try{Field x=c.getDeclaredField(n);x.setAccessible(true);return x.get(o);}catch(NoSuchFieldException e){} throw new Exception(n); }
+  static void set(Object o,String n,Object v) throws Exception { Field x=o.getClass().getDeclaredField(n);x.setAccessible(true);x.set(o,v); }
+  static void ui(Runnable r) throws Exception { SwingUtilities.invokeAndWait(r); SwingUtilities.invokeAndWait(()->{}); }
+  static void cap(String name,String title) throws Exception { Thread.sleep(350); pw.println(shots.resolve(name+".png")+"|"+title); pw.flush(); String r=pr.readLine(); if(!"OK".equals(r)) System.out.println(name+" -> "+r); }
+  static <T> T panel(Class<T> c){ for(Object p:ex.getPanels()) if(c.isInstance(p)) return c.cast(p); return null; }
+  static void tab(Component c) throws Exception { ui(()->ex.getTabbedPane().setSelectedComponent(c)); }
+  static void open(String file) throws Exception { if(cur.equals(file)) return; cur=file; ArffLoader l=new ArffLoader(); l.setFile(in.resolve(file).toFile()); PreprocessPanel p=ex.getPreprocessPanel();
+    Instances old=p.getInstances(); ui(()->p.setInstancesFromFile(l)); for(int i=0;i<200&&(p.getInstances()==null||p.getInstances()==old);i++)Thread.sleep(50); Thread.sleep(700); ui(()->{}); }
+  static void prep(String name) throws Exception { tab(ex.getPreprocessPanel()); Thread.sleep(500); cap(name,"Weka Explorer"); }
+  static String run(Object p,String name,boolean top) throws Exception { JTextArea t=(JTextArea)f(p,"m_OutText"); JButton b=(JButton)f(p,"m_StartBut"); ui(b::doClick); Thread.sleep(300);
+    for(int i=0;i<2400&&f(p,"m_RunThread")!=null;i++)Thread.sleep(50); ui(()->{}); Thread.sleep(200); String s=t.getText(); Files.writeString(txt.resolve(name+".txt"),s);
+    if(top){ scroll(t,0); ui(()->t.scrollRectToVisible(new Rectangle(0,0,1,1))); Thread.sleep(200); cap(name+"_top","Weka Explorer"); } scroll(t,s.length()); cap(name,"Weka Explorer"); return s; }
+  static void scroll(JTextArea t,int pos) throws Exception { ui(()->{t.setCaretPosition(pos); JScrollPane sp=(JScrollPane)SwingUtilities.getAncestorOfClass(JScrollPane.class,t); sp.getHorizontalScrollBar().setValue(0);}); }
+  static Object make(String spec) throws Exception { String[] o=Utils.splitOptions(spec); String n=o[0]; o[0]=""; return Utils.forName(Object.class,n,o); }
+  static void dialog(Object p,String panelField,String name) throws Exception { PropertyPanel pp=(PropertyPanel)f(p,panelField); SwingUtilities.invokeLater(pp::showPropertyDialog); Thread.sleep(1500);
+    cap(name,"weka.gui.GenericObjectEditor"); ui(()->{for(Window w:Window.getWindows()) if(w!=fr&&w.isVisible()) w.dispose();}); }
+  static void cls(String name,String train,String test,String spec,boolean top,boolean tree,boolean roc) throws Exception { open(train); ClassifierPanel p=panel(ClassifierPanel.class); tab(p);
+    ArffLoader l=new ArffLoader(); l.setFile(in.resolve(test).toFile()); int ci=ex.getPreprocessPanel().getInstances().numAttributes()-1; set(p,"m_TestLoader",l); set(p,"m_TestClassIndex",ci);
+    Object c=make(spec); ui(()->{ try{ ((GenericObjectEditor)f(p,"m_ClassifierEditor")).setValue(c); ((JRadioButton)f(p,"m_TestSplitBut")).doClick(); }catch(Exception e){throw new RuntimeException(e);} });
+    run(p,name,top);
+    if(tree){ Classifier k=(Classifier)c; Instances d=new Instances(ex.getPreprocessPanel().getInstances()); d.setClassIndex(ci); k.buildClassifier(d); Method m=ClassifierPanel.class.getDeclaredMethod("visualizeTree",String.class,String.class); m.setAccessible(true);
+      String g=((Drawable)k).graph(); ui(()->{try{m.invoke(p,g,"trees.J48");}catch(Exception e){throw new RuntimeException(e);}}); 
+      for(Window w:Window.getWindows()) if(w!=fr&&w.isVisible()) { ui(()->{w.setLocation(0,0);w.setSize(1270,780);w.validate();}); Thread.sleep(500);
+        Component tv=((JFrame)w).getContentPane().getComponent(0); for(String q:new String[]{"changeFontSize","fitTree"}) for(Method z:tv.getClass().getDeclaredMethods()) if(z.getName().equals(q)){ z.setAccessible(true); ui(()->{try{ if(z.getParameterCount()==0) z.invoke(tv); else z.invoke(tv,8); tv.repaint(); }catch(Exception e){System.out.println(e);}}); Thread.sleep(1500);} }
+      for(Window w:Window.getWindows()) if(w!=fr&&w.isVisible()&&w instanceof Frame) { cap(name+"_tree",((Frame)w).getTitle()); ui(w::dispose);} }
+    if(roc){ Classifier k=(Classifier)c; Instances d=new Instances(ex.getPreprocessPanel().getInstances()); d.setClassIndex(ci); k.buildClassifier(d); Instances te=new ConverterUtils.DataSource(in.resolve(test).toString()).getDataSet(); te.setClassIndex(ci);
+      Evaluation e=new Evaluation(d); e.evaluateModel(k,te); weka.classifiers.evaluation.ThresholdCurve tc=new weka.classifiers.evaluation.ThresholdCurve(); Instances cv=tc.getCurve(e.predictions(),1);
+      weka.gui.visualize.ThresholdVisualizePanel v=new weka.gui.visualize.ThresholdVisualizePanel(); v.setROCString("(Area under ROC = "+Utils.doubleToString(weka.classifiers.evaluation.ThresholdCurve.getROCArea(cv),4)+")"); v.setName(cv.relationName());
+      weka.gui.visualize.PlotData2D pd=new weka.gui.visualize.PlotData2D(cv); pd.setPlotName(cv.relationName()); pd.addInstanceNumberAttribute(); boolean[] cp=new boolean[cv.numInstances()]; for(int i=1;i<cp.length;i++)cp[i]=true; pd.setConnectPoints(cp); v.addPlot(pd);
+      JFrame w=new JFrame("Weka Classifier Visualize: ThresholdCurve. (Class value yes)"); w.setFocusableWindowState(false); ui(()->{w.add(v);w.setSize(900,700);w.setVisible(true);}); Thread.sleep(600); cap(name+"_ROC","Weka Classifier Visualize"); ui(w::dispose); } }
+  static void clu(String name,String file,String spec,boolean top,boolean dlg) throws Exception { open(file); ClustererPanel p=panel(ClustererPanel.class); tab(p); Object c=make(spec); ui(()->{try{((GenericObjectEditor)f(p,"m_ClustererEditor")).setValue(c);}catch(Exception e){throw new RuntimeException(e);}}); if(dlg)dialog(p,"m_CLPanel",name+"_settings"); run(p,name,top); }
+  static void asc(String name,String file,String spec,boolean dlg) throws Exception { open(file); AssociationsPanel p=panel(AssociationsPanel.class); tab(p); Object c=make(spec); ui(()->{try{((GenericObjectEditor)f(p,"m_AssociatorEditor")).setValue(c);}catch(Exception e){throw new RuntimeException(e);}}); if(dlg)dialog(p,"m_CEPanel",name+"_settings"); run(p,name,true);
+    JTextArea t=(JTextArea)f(p,"m_OutText"); int i=t.getText().indexOf("Best rules found"); scroll(t,t.getText().length()); scroll(t,Math.max(0,i-1)); ui(()->{ try{ Rectangle r=t.modelToView2D(Math.max(0,i)).getBounds(); r.height=600; t.scrollRectToVisible(r);}catch(Exception e){} }); cap(name,"Weka Explorer"); }
+  static void att(String name,String file,String ev,String se) throws Exception { open(file); weka.gui.explorer.AttributeSelectionPanel p=panel(weka.gui.explorer.AttributeSelectionPanel.class); tab(p); Object a=make(ev),b=make(se); ui(()->{try{((GenericObjectEditor)f(p,"m_AttributeEvaluatorEditor")).setValue(a);((GenericObjectEditor)f(p,"m_AttributeSearchEditor")).setValue(b);((JRadioButton)f(p,"m_TrainBut")).doClick();}catch(Exception e){throw new RuntimeException(e);}});
+    run(p,name,false); JTextArea t=(JTextArea)f(p,"m_OutText"); int i=t.getText().indexOf("Search Method"); if(name.contains("infogain")){ ui(()->{try{ Rectangle r=t.modelToView2D(i).getBounds(); r.height=640; t.scrollRectToVisible(r);}catch(Exception e){}}); cap(name,"Weka Explorer"); } }
+  static final String J="weka.classifiers.trees.J48 -C 0.25 -M 2", NB="weka.classifiers.bayes.NaiveBayes", CB="weka.filters.supervised.instance.ClassBalancer -num-intervals 10", IB="weka.classifiers.lazy.IBk -K 1 -W 0 -A \"weka.core.neighboursearch.LinearNNSearch -A \\\"weka.core.EuclideanDistance -R first-last\\\"\"";
+  static String rf(int n){return "weka.classifiers.trees.RandomForest -P 100 -I "+n+" -num-slots 1 -K 0 -M 1.0 -V 0.001 -S 1";}
+  static String bal(String filter,String spec){ int i=spec.indexOf(' '); return "weka.classifiers.meta.FilteredClassifier -F \""+filter.replace("\\","\\\\").replace("\"","\\\"")+"\" -S 1 -W "+(i<0?spec:spec.substring(0,i)+" --"+spec.substring(i)); }
+  static void month(String m) throws Exception { String a=m+"_train.arff",b=m+"_test.arff",na=m+"_nb_train.arff",nb=m+"_nb_test.arff"; open(a); prep(m+"_0_preprocess");
+    cls(m+"_J48",a,b,J,true,true,false); cls(m+"_J48_balanced",a,b,bal(CB,J),false,false,false); cls(m+"_RF",a,b,rf(500),true,false,true); cls(m+"_RF_balanced",a,b,bal(CB,rf(500)),false,false,false); att(m+"_infogain",a,"weka.attributeSelection.InfoGainAttributeEval","weka.attributeSelection.Ranker -T -1.7976931348623157E308 -N -1");
+    cls(m+"_NB",na,nb,NB,true,false,false); cls(m+"_NB_balanced",na,nb,bal(CB,NB),false,false,false); }
+  static void team(String n) throws Exception { String a="team_train.arff",b="team_test"+n+".arff",p="team"+n+"_"; open(a); if(n.equals("430")) prep("team_0_preprocess");
+    cls(p+"J48",a,b,J,false,n.equals("430"),false); cls(p+"RF",a,b,rf(100),false,false,false); cls(p+"NB",a,b,NB,false,false,false); cls(p+"IBk",a,b,IB,false,false,false); cls(p+"RF_ClassBalancer",a,b,bal(CB,rf(100)),false,false,true);
+    cls(p+"RF_SpreadSubsample",a,b,bal("weka.filters.supervised.instance.SpreadSubsample -M 1.0 -X 0.0 -S 1",rf(100)),false,false,false);
+    cls(p+"RF_CfsSubset",a,b,bal("weka.filters.supervised.attribute.AttributeSelection -E \"weka.attributeSelection.CfsSubsetEval -P 1 -E 1\" -S \"weka.attributeSelection.BestFirst -D 1 -N 5\"",rf(100)),false,false,false);
+    if(n.equals("430")){ att("team_infogain",a,"weka.attributeSelection.InfoGainAttributeEval","weka.attributeSelection.Ranker -T -1.7976931348623157E308 -N -1"); att("team_cfs",a,"weka.attributeSelection.CfsSubsetEval -P 1 -E 1","weka.attributeSelection.BestFirst -D 1 -N 5"); } }
+  public static void main(String[] v) throws Exception { in=Path.of(v[0]).toAbsolutePath(); shots=Path.of(v[1]).toAbsolutePath(); txt=Path.of(v[2]).toAbsolutePath(); Files.createDirectories(shots); Files.createDirectories(txt);
+    try {
+    weka.gui.LookAndFeel.setLookAndFeel(); ui(()->{ ex=new Explorer(); fr=new JFrame("Weka Explorer"); fr.setAutoRequestFocus(false); fr.getContentPane().setLayout(new BorderLayout()); fr.getContentPane().add(ex); fr.setSize(1180,900); fr.setLocation(40,20); fr.setVisible(true); fr.toBack(); });
+    Process ps=new ProcessBuilder("powershell","-NoProfile","-ExecutionPolicy","Bypass","-File",v[3],"-TargetPid",""+ProcessHandle.current().pid()).redirectError(ProcessBuilder.Redirect.INHERIT).start(); pr=ps.inputReader(); pw=new PrintWriter(ps.getOutputStream()); pr.readLine();
+    switch(v[4]){ case "month1": month("month1"); break; case "month3": month("month3"); break; case "team430": team("430"); break; case "team388": team("388"); break;
+      case "tree1": case "tree3": { String m="month"+v[4].charAt(4); cls(m+"_J48",m+"_train.arff",m+"_test.arff",J,true,true,false); break; }
+      case "treeT": cls("team430_J48","team_train.arff","team_test430.arff",J,false,true,false); break;
+      case "rfnb1": case "rfnb3": { String m="month"+v[4].charAt(4); cls(m+"_RF",m+"_train.arff",m+"_test.arff",rf(500),true,false,false); cls(m+"_NB",m+"_nb_train.arff",m+"_nb_test.arff",NB,true,false,false); break; }
+      case "attr3": att("month3_infogain","month3_train.arff","weka.attributeSelection.InfoGainAttributeEval","weka.attributeSelection.Ranker -T -1.7976931348623157E308 -N -1"); break;
+      case "attrT": att("team_infogain","team_train.arff","weka.attributeSelection.InfoGainAttributeEval","weka.attributeSelection.Ranker -T -1.7976931348623157E308 -N -1"); break;
+      case "cfsT": att("team_cfs","team_train.arff","weka.attributeSelection.CfsSubsetEval -P 1 -E 1","weka.attributeSelection.BestFirst -D 1 -N 5"); break;
+      case "nb3": cls("month3_NB","month3_nb_train.arff","month3_nb_test.arff",NB,true,false,false); cls("month3_NB_balanced","month3_nb_train.arff","month3_nb_test.arff",bal(CB,NB),false,false,false); break;
+      case "cluster": open("kmeans_m0_m9.arff"); prep("kmeans_0_preprocess"); for(int k=2;k<=5;k++) clu("kmeans_k"+k,"kmeans_m0_m9.arff","weka.clusterers.SimpleKMeans -init 1 -N "+k+" -A \"weka.core.EuclideanDistance -D -R first-last\" -I 500 -O -num-slots 1 -S 1",k==3,k==3); clu("em_k3","kmeans_m0_m9.arff","weka.clusterers.EM -I 100 -N 3 -M 1.0E-6 -S 1",false,false); break;
+      case "rules": for(String h:new String[]{"zero","missing"}){ open("apriori_"+h+".arff"); if(h.equals("zero"))prep("apriori_0_preprocess"); for(String s:new String[]{"0.05","0.02"}) asc("apriori_"+h+"_"+s.substring(2)+"pct","apriori_"+h+".arff","weka.associations.Apriori -N 10000 -T 0 -C 0.05 -D 0.01 -U 1.0 -M "+s+" -S -1.0 -A -c -1",h.equals("zero")&&s.equals("0.05")); } }
+    pw.close(); System.out.println("done "+v[4]); } catch(Throwable t){ t.printStackTrace(); System.exit(1);} System.exit(0); }
+}

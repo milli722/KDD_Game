@@ -1,0 +1,120 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.lazy.IBk -K 1 -W 0 -A "weka.core.neighboursearch.LinearNNSearch -A \"weka.core.EuclideanDistance -R first-last\""
+Relation:     twitch_train
+Instances:    620
+Attributes:   76
+              game_type
+              hypes
+              genre_adventure
+              genre_arcade
+              genre_card_board_game
+              genre_fighting
+              genre_hack_and_slash_beat_em_up
+              genre_indie
+              genre_moba
+              genre_music
+              genre_platform
+              genre_point_and_click
+              genre_puzzle
+              genre_quiz_trivia
+              genre_racing
+              genre_real_time_strategy_rts
+              genre_role_playing_rpg
+              genre_shooter
+              genre_simulator
+              genre_sport
+              genre_strategy
+              genre_tactical
+              genre_turn_based_strategy_tbs
+              genre_visual_novel
+              theme_4x_explore_expand_exploit_and_exterminate
+              theme_action
+              theme_business
+              theme_comedy
+              theme_drama
+              theme_educational
+              theme_fantasy
+              theme_historical
+              theme_horror
+              theme_kids
+              theme_mystery
+              theme_non_fiction
+              theme_open_world
+              theme_party
+              theme_romance
+              theme_sandbox
+              theme_science_fiction
+              theme_stealth
+              theme_survival
+              theme_thriller
+              theme_warfare
+              mode_battle_royale
+              mode_co_operative
+              mode_massively_multiplayer_online_mmo
+              mode_multiplayer
+              mode_single_player
+              mode_split_screen
+              perspective_auditory
+              perspective_bird_view_isometric
+              perspective_first_person
+              perspective_side_view
+              perspective_text
+              perspective_third_person
+              perspective_virtual_reality
+              steam_required_age
+              steam_windows
+              steam_mac
+              steam_linux
+              early_m0_Avg_viewers_share
+              early_m0_Avg_channels_share
+              early_m0_Avg_viewer_ratio
+              early_m0_Streamers
+              early_m0_Peak_viewers
+              early_m0_rank200_viewers_share
+              early_m1_Avg_viewers_share
+              early_m1_Avg_channels_share
+              early_m1_Avg_viewer_ratio
+              early_m1_Streamers
+              early_m1_Peak_viewers
+              early_m1_rank200_viewers_share
+              early_m0_m1_hits
+              persistent_top200
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+IB1 instance-based classifier
+using 1 nearest neighbour(s) for classification
+
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.11 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         302               77.8351 %
+Incorrectly Classified Instances        86               22.1649 %
+Kappa statistic                          0.1906
+Mean absolute error                      0.2225
+Root mean squared error                  0.47  
+Relative absolute error                102.755  %
+Root relative squared error            150.5873 %
+Total Number of Instances              388     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.818    0.548    0.925      0.818    0.868      0.206    0.635     0.919     no
+                 0.452    0.182    0.232      0.452    0.306      0.206    0.635     0.164     yes
+Weighted Avg.    0.778    0.508    0.850      0.778    0.807      0.206    0.635     0.837     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 283  63 |   a = no
+  23  19 |   b = yes
+

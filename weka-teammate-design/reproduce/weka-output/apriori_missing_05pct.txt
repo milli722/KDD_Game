@@ -1,0 +1,439 @@
+=== Run information ===
+
+Scheme:       weka.associations.Apriori -N 10000 -T 0 -C 0.05 -D 0.01 -U 1.0 -M 0.05 -S -1.0 -A -c -1
+Relation:     heat_apriori_hypes_missing
+Instances:    1381
+Attributes:   58
+              genre_adventure
+              genre_arcade
+              genre_card_board_game
+              genre_fighting
+              genre_hack_and_slash_beat_em_up
+              genre_indie
+              genre_moba
+              genre_music
+              genre_platform
+              genre_point_and_click
+              genre_puzzle
+              genre_quiz_trivia
+              genre_racing
+              genre_real_time_strategy_rts
+              genre_role_playing_rpg
+              genre_shooter
+              genre_simulator
+              genre_sport
+              genre_strategy
+              genre_tactical
+              genre_turn_based_strategy_tbs
+              genre_visual_novel
+              theme_4x_explore_expand_exploit_and_exterminate
+              theme_action
+              theme_business
+              theme_comedy
+              theme_drama
+              theme_educational
+              theme_fantasy
+              theme_historical
+              theme_horror
+              theme_kids
+              theme_mystery
+              theme_non_fiction
+              theme_open_world
+              theme_party
+              theme_romance
+              theme_sandbox
+              theme_science_fiction
+              theme_stealth
+              theme_survival
+              theme_thriller
+              theme_warfare
+              mode_battle_royale
+              mode_co_operative
+              mode_massively_multiplayer_online_mmo
+              mode_multiplayer
+              mode_single_player
+              mode_split_screen
+              perspective_auditory
+              perspective_bird_view_isometric
+              perspective_first_person
+              perspective_side_view
+              perspective_text
+              perspective_third_person
+              perspective_virtual_reality
+              hypes_level
+              heat_group
+=== Associator model (full training set) ===
+
+
+Apriori
+=======
+
+Minimum support: 0.05 (69 instances)
+Minimum metric <confidence>: 0.05
+Number of cycles performed: 95
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 50
+
+Size of set of large itemsets L(2): 141
+
+Size of set of large itemsets L(3): 121
+
+Size of set of large itemsets L(4): 35
+
+Size of set of large itemsets L(5): 3
+
+Best rules found:
+
+    1. genre_adventure=yes genre_puzzle=yes mode_single_player=yes 118 ==> heat_group=one_month 73    conf:(0.62)
+    2. genre_indie=yes mode_single_player=yes hypes_level=medium 120 ==> heat_group=one_month 74    conf:(0.62)
+    3. genre_adventure=yes genre_indie=yes perspective_first_person=yes 134 ==> heat_group=one_month 82    conf:(0.61)
+    4. genre_adventure=yes genre_puzzle=yes 121 ==> heat_group=one_month 74    conf:(0.61)
+    5. genre_indie=yes hypes_level=medium 129 ==> heat_group=one_month 78    conf:(0.6)
+    6. genre_adventure=yes genre_indie=yes mode_single_player=yes perspective_first_person=yes 126 ==> heat_group=one_month 76    conf:(0.6)
+    7. genre_adventure=yes genre_indie=yes 339 ==> heat_group=one_month 203    conf:(0.6)
+    8. genre_indie=yes theme_horror=yes mode_single_player=yes 119 ==> heat_group=one_month 71    conf:(0.6)
+    9. genre_indie=yes theme_action=yes perspective_first_person=yes 146 ==> heat_group=one_month 87    conf:(0.6)
+   10. genre_adventure=yes theme_action=yes hypes_level=medium 148 ==> heat_group=one_month 88    conf:(0.59)
+   11. genre_adventure=yes genre_indie=yes mode_single_player=yes 327 ==> heat_group=one_month 194    conf:(0.59)
+   12. genre_indie=yes theme_action=yes mode_single_player=yes perspective_first_person=yes 120 ==> heat_group=one_month 71    conf:(0.59)
+   13. genre_adventure=yes theme_action=yes mode_single_player=yes hypes_level=medium 144 ==> heat_group=one_month 85    conf:(0.59)
+   14. genre_indie=yes hypes_level=low 129 ==> heat_group=one_month 76    conf:(0.59)
+   15. genre_indie=yes theme_horror=yes 128 ==> heat_group=one_month 75    conf:(0.59)
+   16. genre_adventure=yes genre_indie=yes theme_action=yes 251 ==> heat_group=one_month 147    conf:(0.59)
+   17. genre_indie=yes perspective_first_person=yes 209 ==> heat_group=one_month 122    conf:(0.58)
+   18. genre_indie=yes mode_single_player=yes perspective_first_person=yes 181 ==> heat_group=one_month 105    conf:(0.58)
+   19. genre_puzzle=yes mode_single_player=yes 145 ==> heat_group=one_month 84    conf:(0.58)
+   20. genre_adventure=yes genre_indie=yes theme_action=yes mode_single_player=yes 242 ==> heat_group=one_month 140    conf:(0.58)
+   21. genre_indie=yes mode_single_player=yes 479 ==> heat_group=one_month 276    conf:(0.58)
+   22. genre_indie=yes theme_action=yes mode_single_player=yes 319 ==> heat_group=one_month 182    conf:(0.57)
+   23. genre_role_playing_rpg=yes genre_strategy=yes 128 ==> heat_group=one_month 73    conf:(0.57)
+   24. genre_indie=yes 534 ==> heat_group=one_month 303    conf:(0.57)
+   25. genre_indie=yes genre_strategy=yes 149 ==> heat_group=one_month 84    conf:(0.56)
+   26. genre_indie=yes theme_action=yes 362 ==> heat_group=one_month 204    conf:(0.56)
+   27. genre_puzzle=yes 151 ==> heat_group=one_month 85    conf:(0.56)
+   28. genre_adventure=yes hypes_level=medium 185 ==> heat_group=one_month 104    conf:(0.56)
+   29. genre_indie=yes genre_strategy=yes mode_single_player=yes 125 ==> heat_group=one_month 70    conf:(0.56)
+   30. genre_adventure=yes mode_single_player=yes hypes_level=medium 181 ==> heat_group=one_month 101    conf:(0.56)
+   31. genre_adventure=yes genre_simulator=yes 151 ==> heat_group=one_month 84    conf:(0.56)
+   32. genre_adventure=yes mode_single_player=yes hypes_level=low 145 ==> heat_group=one_month 80    conf:(0.55)
+   33. genre_indie=yes genre_role_playing_rpg=yes 167 ==> heat_group=one_month 92    conf:(0.55)
+   34. genre_adventure=yes genre_simulator=yes mode_single_player=yes 146 ==> heat_group=one_month 80    conf:(0.55)
+   35. genre_indie=yes genre_role_playing_rpg=yes mode_single_player=yes 156 ==> heat_group=one_month 85    conf:(0.54)
+   36. genre_indie=yes genre_simulator=yes 199 ==> heat_group=one_month 108    conf:(0.54)
+   37. genre_indie=yes genre_simulator=yes mode_single_player=yes 190 ==> heat_group=one_month 103    conf:(0.54)
+   38. genre_adventure=yes genre_indie=yes genre_role_playing_rpg=yes 133 ==> heat_group=one_month 72    conf:(0.54)
+   39. genre_adventure=yes hypes_level=low 157 ==> heat_group=one_month 84    conf:(0.54)
+   40. theme_action=yes hypes_level=medium 236 ==> heat_group=one_month 126    conf:(0.53)
+   41. theme_action=yes mode_single_player=yes hypes_level=medium 217 ==> heat_group=one_month 115    conf:(0.53)
+   42. genre_adventure=yes theme_horror=yes mode_single_player=yes 153 ==> heat_group=one_month 81    conf:(0.53)
+   43. theme_action=yes mode_single_player=yes hypes_level=low 169 ==> heat_group=one_month 89    conf:(0.53)
+   44. hypes_level=medium 319 ==> heat_group=one_month 167    conf:(0.52)
+   45. mode_single_player=yes hypes_level=medium 298 ==> heat_group=one_month 156    conf:(0.52)
+   46. genre_adventure=yes theme_horror=yes 157 ==> heat_group=one_month 82    conf:(0.52)
+   47. genre_adventure=yes perspective_first_person=yes 234 ==> heat_group=one_month 120    conf:(0.51)
+   48. theme_action=yes hypes_level=low 205 ==> heat_group=one_month 105    conf:(0.51)
+   49. genre_adventure=yes theme_action=yes perspective_first_person=yes 182 ==> heat_group=one_month 93    conf:(0.51)
+   50. genre_indie=yes theme_action=yes mode_multiplayer=yes 182 ==> heat_group=one_month 93    conf:(0.51)
+   51. genre_role_playing_rpg=yes mode_single_player=yes perspective_bird_view_isometric=yes 145 ==> heat_group=one_month 74    conf:(0.51)
+   52. genre_role_playing_rpg=yes perspective_bird_view_isometric=yes 155 ==> heat_group=one_month 79    conf:(0.51)
+   53. genre_indie=yes theme_action=yes mode_multiplayer=yes mode_single_player=yes 142 ==> heat_group=one_month 72    conf:(0.51)
+   54. genre_adventure=yes mode_single_player=yes perspective_first_person=yes 218 ==> heat_group=one_month 110    conf:(0.5)
+   55. genre_strategy=yes theme_action=yes mode_single_player=yes 141 ==> heat_group=one_month 71    conf:(0.5)
+   56. genre_adventure=yes theme_action=yes mode_single_player=yes perspective_first_person=yes 168 ==> heat_group=one_month 84    conf:(0.5)
+   57. theme_action=yes theme_horror=yes 160 ==> heat_group=one_month 80    conf:(0.5)
+   58. theme_action=yes theme_horror=yes mode_single_player=yes 146 ==> heat_group=one_month 73    conf:(0.5)
+   59. genre_indie=yes theme_action=yes mode_co_operative=yes mode_multiplayer=yes 144 ==> heat_group=one_month 72    conf:(0.5)
+   60. genre_indie=yes theme_action=yes mode_co_operative=yes 145 ==> heat_group=one_month 72    conf:(0.5)
+   61. theme_horror=yes 210 ==> heat_group=one_month 104    conf:(0.5)
+   62. genre_adventure=yes mode_single_player=yes 715 ==> heat_group=one_month 354    conf:(0.5)
+   63. theme_horror=yes mode_single_player=yes 196 ==> heat_group=one_month 97    conf:(0.49)
+   64. genre_adventure=yes 757 ==> heat_group=one_month 374    conf:(0.49)
+   65. genre_simulator=yes genre_strategy=yes mode_single_player=yes 152 ==> heat_group=one_month 75    conf:(0.49)
+   66. genre_strategy=yes mode_single_player=yes 282 ==> heat_group=one_month 139    conf:(0.49)
+   67. genre_adventure=yes theme_science_fiction=yes 167 ==> heat_group=one_month 82    conf:(0.49)
+   68. genre_simulator=yes genre_strategy=yes 161 ==> heat_group=one_month 79    conf:(0.49)
+   69. genre_adventure=yes theme_science_fiction=yes mode_single_player=yes 161 ==> heat_group=one_month 79    conf:(0.49)
+   70. genre_strategy=yes theme_action=yes 182 ==> heat_group=one_month 89    conf:(0.49)
+   71. mode_single_player=yes hypes_level=low 258 ==> heat_group=one_month 126    conf:(0.49)
+   72. genre_strategy=yes 334 ==> heat_group=one_month 162    conf:(0.49)
+   73. genre_strategy=yes mode_single_player=yes perspective_bird_view_isometric=yes 161 ==> heat_group=one_month 78    conf:(0.48)
+   74. theme_science_fiction=yes mode_single_player=yes 239 ==> heat_group=one_month 115    conf:(0.48)
+   75. perspective_side_view=yes 185 ==> heat_group=one_month 89    conf:(0.48)
+   76. genre_indie=yes mode_multiplayer=yes 231 ==> heat_group=one_month 111    conf:(0.48)
+   77. mode_single_player=yes perspective_side_view=yes 179 ==> heat_group=one_month 86    conf:(0.48)
+   78. genre_indie=yes mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 150 ==> heat_group=one_month 72    conf:(0.48)
+   79. genre_simulator=yes theme_action=yes 194 ==> heat_group=one_month 93    conf:(0.48)
+   80. hypes_level=low 309 ==> heat_group=one_month 148    conf:(0.48)
+   81. genre_indie=yes mode_co_operative=yes mode_single_player=yes 151 ==> heat_group=one_month 72    conf:(0.48)
+   82. genre_adventure=yes theme_action=yes mode_single_player=yes 571 ==> heat_group=one_month 272    conf:(0.48)
+   83. genre_adventure=yes theme_action=yes 605 ==> heat_group=one_month 288    conf:(0.48)
+   84. theme_science_fiction=yes 265 ==> heat_group=one_month 126    conf:(0.48)
+   85. theme_action=yes perspective_first_person=yes 305 ==> heat_group=one_month 145    conf:(0.48)
+   86. genre_simulator=yes theme_action=yes mode_single_player=yes 181 ==> heat_group=one_month 86    conf:(0.48)
+   87. genre_indie=yes mode_multiplayer=yes mode_single_player=yes 179 ==> heat_group=one_month 85    conf:(0.47)
+   88. theme_action=yes mode_single_player=yes perspective_first_person=yes 248 ==> heat_group=one_month 117    conf:(0.47)
+   89. genre_strategy=yes perspective_bird_view_isometric=yes 181 ==> heat_group=one_month 85    conf:(0.47)
+   90. genre_indie=yes mode_co_operative=yes mode_multiplayer=yes 179 ==> heat_group=one_month 84    conf:(0.47)
+   91. perspective_first_person=yes 408 ==> heat_group=one_month 191    conf:(0.47)
+   92. mode_single_player=yes perspective_bird_view_isometric=yes 297 ==> heat_group=one_month 139    conf:(0.47)
+   93. mode_single_player=yes perspective_first_person=yes 347 ==> heat_group=one_month 162    conf:(0.47)
+   94. genre_indie=yes mode_co_operative=yes 180 ==> heat_group=one_month 84    conf:(0.47)
+   95. perspective_bird_view_isometric=yes 323 ==> heat_group=one_month 149    conf:(0.46)
+   96. theme_action=yes perspective_bird_view_isometric=yes 167 ==> heat_group=one_month 77    conf:(0.46)
+   97. genre_simulator=yes 384 ==> heat_group=one_month 177    conf:(0.46)
+   98. genre_simulator=yes mode_single_player=yes 365 ==> heat_group=one_month 167    conf:(0.46)
+   99. mode_single_player=yes 1214 ==> heat_group=one_month 553    conf:(0.46)
+  100. theme_action=yes theme_science_fiction=yes 213 ==> heat_group=one_month 97    conf:(0.46)
+  101. theme_action=yes theme_science_fiction=yes mode_single_player=yes 190 ==> heat_group=one_month 86    conf:(0.45)
+  102. genre_role_playing_rpg=yes 468 ==> heat_group=one_month 211    conf:(0.45)
+  103. genre_adventure=yes theme_action=yes mode_co_operative=yes mode_multiplayer=yes 238 ==> heat_group=one_month 107    conf:(0.45)
+  104. genre_adventure=yes theme_action=yes mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 216 ==> heat_group=one_month 97    conf:(0.45)
+  105. theme_action=yes mode_single_player=yes 842 ==> heat_group=one_month 378    conf:(0.45)
+  106. genre_role_playing_rpg=yes mode_single_player=yes 419 ==> heat_group=one_month 188    conf:(0.45)
+  107. theme_action=yes 970 ==> heat_group=one_month 434    conf:(0.45)
+  108. genre_adventure=yes genre_role_playing_rpg=yes 364 ==> heat_group=one_month 162    conf:(0.45)
+  109. theme_action=yes theme_survival=yes 182 ==> heat_group=one_month 81    conf:(0.45)
+  110. genre_adventure=yes theme_action=yes mode_co_operative=yes 245 ==> heat_group=one_month 109    conf:(0.44)
+  111. genre_adventure=yes theme_action=yes mode_co_operative=yes mode_single_player=yes 223 ==> heat_group=one_month 99    conf:(0.44)
+  112. genre_adventure=yes genre_role_playing_rpg=yes mode_single_player=yes 339 ==> heat_group=one_month 150    conf:(0.44)
+  113. genre_adventure=yes mode_co_operative=yes mode_multiplayer=yes 272 ==> heat_group=one_month 120    conf:(0.44)
+  114. genre_role_playing_rpg=yes theme_fantasy=yes mode_single_player=yes 238 ==> heat_group=one_month 105    conf:(0.44)
+  115. mode_multiplayer=yes hypes_level=medium 166 ==> heat_group=one_month 73    conf:(0.44)
+  116. genre_adventure=yes mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 248 ==> heat_group=one_month 109    conf:(0.44)
+  117. genre_adventure=yes genre_shooter=yes 173 ==> heat_group=one_month 76    conf:(0.44)
+  118. theme_survival=yes mode_single_player=yes 185 ==> heat_group=one_month 81    conf:(0.44)
+  119. genre_shooter=yes perspective_first_person=yes 181 ==> heat_group=one_month 79    conf:(0.44)
+  120. theme_survival=yes 220 ==> heat_group=one_month 96    conf:(0.44)
+  121. genre_adventure=yes mode_co_operative=yes 280 ==> heat_group=one_month 122    conf:(0.44)
+  122. genre_adventure=yes theme_action=yes theme_fantasy=yes 225 ==> heat_group=one_month 98    conf:(0.44)
+  123. genre_shooter=yes theme_action=yes perspective_first_person=yes 177 ==> heat_group=one_month 77    conf:(0.44)
+  124. genre_adventure=yes genre_role_playing_rpg=yes theme_fantasy=yes 200 ==> heat_group=one_month 87    conf:(0.43)
+  125. genre_adventure=yes theme_fantasy=yes 276 ==> heat_group=one_month 120    conf:(0.43)
+  126. mode_multiplayer=yes hypes_level=low 196 ==> heat_group=short_lived 85    conf:(0.43)
+  127. genre_adventure=yes mode_co_operative=yes mode_single_player=yes 256 ==> heat_group=one_month 111    conf:(0.43)
+  128. genre_adventure=yes mode_multiplayer=yes perspective_third_person=yes 173 ==> heat_group=short_lived 75    conf:(0.43)
+  129. genre_adventure=yes theme_fantasy=yes mode_single_player=yes 263 ==> heat_group=one_month 114    conf:(0.43)
+  130. genre_adventure=yes theme_action=yes mode_multiplayer=yes 284 ==> heat_group=one_month 123    conf:(0.43)
+  131. genre_role_playing_rpg=yes theme_action=yes 351 ==> heat_group=one_month 152    conf:(0.43)
+  132. genre_adventure=yes genre_shooter=yes theme_action=yes 171 ==> heat_group=one_month 74    conf:(0.43)
+  133. genre_adventure=yes theme_action=yes theme_fantasy=yes mode_single_player=yes 215 ==> heat_group=one_month 93    conf:(0.43)
+  134. genre_role_playing_rpg=yes theme_fantasy=yes 259 ==> heat_group=one_month 112    conf:(0.43)
+  135. genre_adventure=yes genre_role_playing_rpg=yes theme_fantasy=yes mode_single_player=yes 190 ==> heat_group=one_month 82    conf:(0.43)
+  136. genre_role_playing_rpg=yes theme_action=yes theme_fantasy=yes mode_single_player=yes 172 ==> heat_group=one_month 74    conf:(0.43)
+  137. theme_fantasy=yes mode_single_player=yes 355 ==> heat_group=one_month 152    conf:(0.43)
+  138. genre_role_playing_rpg=yes theme_action=yes theme_fantasy=yes 187 ==> heat_group=one_month 80    conf:(0.43)
+  139. genre_adventure=yes theme_action=yes mode_multiplayer=yes mode_single_player=yes 251 ==> heat_group=one_month 107    conf:(0.43)
+  140. genre_adventure=yes genre_role_playing_rpg=yes theme_action=yes 291 ==> heat_group=one_month 124    conf:(0.43)
+  141. genre_adventure=yes mode_multiplayer=yes 329 ==> heat_group=one_month 140    conf:(0.43)
+  142. genre_adventure=yes theme_action=yes hypes_level=high 212 ==> heat_group=short_lived 90    conf:(0.42)
+  143. genre_role_playing_rpg=yes theme_action=yes mode_single_player=yes 314 ==> heat_group=one_month 133    conf:(0.42)
+  144. genre_adventure=yes hypes_level=high 235 ==> heat_group=short_lived 99    conf:(0.42)
+  145. genre_adventure=yes genre_role_playing_rpg=yes theme_action=yes mode_single_player=yes 271 ==> heat_group=one_month 114    conf:(0.42)
+  146. genre_shooter=yes theme_action=yes 294 ==> heat_group=one_month 123    conf:(0.42)
+  147. genre_shooter=yes 299 ==> heat_group=one_month 125    conf:(0.42)
+  148. theme_action=yes theme_fantasy=yes mode_single_player=yes 268 ==> heat_group=one_month 112    conf:(0.42)
+  149. genre_adventure=yes mode_multiplayer=yes mode_single_player=yes 292 ==> heat_group=one_month 122    conf:(0.42)
+  150. genre_adventure=yes theme_action=yes mode_single_player=yes hypes_level=high 204 ==> heat_group=short_lived 85    conf:(0.42)
+  151. theme_fantasy=yes 393 ==> heat_group=one_month 163    conf:(0.41)
+  152. genre_adventure=yes mode_single_player=yes hypes_level=high 227 ==> heat_group=short_lived 94    conf:(0.41)
+  153. genre_strategy=yes mode_multiplayer=yes 203 ==> heat_group=one_month 84    conf:(0.41)
+  154. theme_action=yes mode_multiplayer=yes perspective_first_person=yes 194 ==> heat_group=one_month 80    conf:(0.41)
+  155. genre_adventure=yes theme_action=yes mode_single_player=yes perspective_third_person=yes 301 ==> heat_group=one_month 124    conf:(0.41)
+  156. genre_adventure=yes theme_action=yes perspective_third_person=yes 321 ==> heat_group=one_month 132    conf:(0.41)
+  157. genre_shooter=yes mode_single_player=yes 229 ==> heat_group=one_month 94    conf:(0.41)
+  158. perspective_third_person=yes hypes_level=high 183 ==> heat_group=short_lived 75    conf:(0.41)
+  159. genre_shooter=yes theme_action=yes mode_single_player=yes 227 ==> heat_group=one_month 93    conf:(0.41)
+  160. genre_adventure=yes perspective_third_person=yes 359 ==> heat_group=one_month 147    conf:(0.41)
+  161. theme_action=yes mode_single_player=yes perspective_third_person=yes 407 ==> heat_group=one_month 166    conf:(0.41)
+  162. genre_adventure=yes genre_role_playing_rpg=yes mode_multiplayer=yes 179 ==> heat_group=one_month 73    conf:(0.41)
+  163. genre_adventure=yes mode_single_player=yes perspective_third_person=yes 336 ==> heat_group=one_month 137    conf:(0.41)
+  164. theme_action=yes mode_multiplayer=yes perspective_third_person=yes 287 ==> heat_group=short_lived 117    conf:(0.41)
+  165. theme_action=yes theme_fantasy=yes 292 ==> heat_group=one_month 119    conf:(0.41)
+  166. theme_action=yes mode_co_operative=yes mode_multiplayer=yes perspective_third_person=yes 209 ==> heat_group=short_lived 85    conf:(0.41)
+  167. theme_action=yes mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 360 ==> heat_group=one_month 146    conf:(0.41)
+  168. theme_action=yes perspective_third_person=yes 472 ==> heat_group=one_month 191    conf:(0.4)
+  169. mode_single_player=yes perspective_third_person=yes hypes_level=high 173 ==> heat_group=short_lived 70    conf:(0.4)
+  170. theme_action=yes mode_multiplayer=yes 586 ==> heat_group=one_month 237    conf:(0.4)
+  171. genre_shooter=yes mode_multiplayer=yes 203 ==> heat_group=one_month 82    conf:(0.4)
+  172. theme_action=yes mode_co_operative=yes mode_single_player=yes 369 ==> heat_group=one_month 149    conf:(0.4)
+  173. theme_action=yes mode_multiplayer=yes mode_single_player=yes perspective_third_person=yes 228 ==> heat_group=short_lived 92    conf:(0.4)
+  174. genre_shooter=yes theme_action=yes mode_multiplayer=yes 199 ==> heat_group=one_month 80    conf:(0.4)
+  175. theme_action=yes mode_co_operative=yes perspective_third_person=yes 214 ==> heat_group=short_lived 86    conf:(0.4)
+  176. theme_action=yes mode_co_operative=yes 435 ==> heat_group=one_month 174    conf:(0.4)
+  177. theme_action=yes mode_co_operative=yes mode_multiplayer=yes 425 ==> heat_group=one_month 170    conf:(0.4)
+  178. hypes_level=high 318 ==> heat_group=short_lived 127    conf:(0.4)
+  179. mode_single_player=yes hypes_level=high 303 ==> heat_group=short_lived 121    conf:(0.4)
+  180. theme_action=yes hypes_level=high 271 ==> heat_group=short_lived 108    conf:(0.4)
+  181. theme_action=yes mode_single_player=yes hypes_level=high 256 ==> heat_group=short_lived 102    conf:(0.4)
+  182. theme_action=yes mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes perspective_third_person=yes 176 ==> heat_group=short_lived 70    conf:(0.4)
+  183. mode_multiplayer=yes perspective_third_person=yes 371 ==> heat_group=short_lived 147    conf:(0.4)
+  184. theme_action=yes mode_multiplayer=yes mode_single_player=yes 466 ==> heat_group=one_month 184    conf:(0.39)
+  185. mode_multiplayer=yes mode_single_player=yes perspective_third_person=yes 304 ==> heat_group=short_lived 120    conf:(0.39)
+  186. theme_action=yes mode_co_operative=yes mode_single_player=yes perspective_third_person=yes 180 ==> heat_group=short_lived 71    conf:(0.39)
+  187. genre_role_playing_rpg=yes theme_action=yes mode_multiplayer=yes 196 ==> heat_group=one_month 77    conf:(0.39)
+  188. mode_co_operative=yes mode_multiplayer=yes perspective_third_person=yes 260 ==> heat_group=short_lived 102    conf:(0.39)
+  189. theme_fantasy=yes perspective_third_person=yes 184 ==> heat_group=one_month 72    conf:(0.39)
+  190. mode_multiplayer=yes perspective_bird_view_isometric=yes 205 ==> heat_group=one_month 80    conf:(0.39)
+  191. mode_single_player=yes perspective_third_person=yes 508 ==> heat_group=one_month 198    conf:(0.39)
+  192. genre_role_playing_rpg=yes mode_co_operative=yes mode_multiplayer=yes 185 ==> heat_group=one_month 72    conf:(0.39)
+  193. mode_multiplayer=yes mode_single_player=yes perspective_bird_view_isometric=yes 180 ==> heat_group=one_month 70    conf:(0.39)
+  194. genre_role_playing_rpg=yes theme_action=yes mode_multiplayer=yes 196 ==> heat_group=short_lived 76    conf:(0.39)
+  195. mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 462 ==> heat_group=one_month 179    conf:(0.39)
+  196. mode_co_operative=yes perspective_third_person=yes 266 ==> heat_group=short_lived 103    conf:(0.39)
+  197. genre_adventure=yes perspective_third_person=yes 359 ==> heat_group=short_lived 139    conf:(0.39)
+  198. genre_adventure=yes mode_multiplayer=yes mode_single_player=yes 292 ==> heat_group=short_lived 113    conf:(0.39)
+  199. genre_adventure=yes mode_single_player=yes perspective_third_person=yes 336 ==> heat_group=short_lived 130    conf:(0.39)
+  200. mode_co_operative=yes mode_single_player=yes 473 ==> heat_group=one_month 183    conf:(0.39)
+  201. perspective_third_person=yes 582 ==> heat_group=one_month 225    conf:(0.39)
+  202. mode_multiplayer=yes perspective_first_person=yes 233 ==> heat_group=one_month 90    conf:(0.39)
+  203. genre_role_playing_rpg=yes mode_co_operative=yes 190 ==> heat_group=one_month 73    conf:(0.38)
+  204. mode_co_operative=yes 550 ==> heat_group=one_month 211    conf:(0.38)
+  205. genre_adventure=yes theme_action=yes perspective_third_person=yes 321 ==> heat_group=short_lived 123    conf:(0.38)
+  206. genre_adventure=yes mode_multiplayer=yes 329 ==> heat_group=short_lived 126    conf:(0.38)
+  207. mode_co_operative=yes mode_multiplayer=yes 538 ==> heat_group=one_month 206    conf:(0.38)
+  208. theme_open_world=yes 220 ==> heat_group=one_month 84    conf:(0.38)
+  209. genre_role_playing_rpg=yes mode_multiplayer=yes 241 ==> heat_group=one_month 92    conf:(0.38)
+  210. mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes perspective_third_person=yes 223 ==> heat_group=short_lived 85    conf:(0.38)
+  211. genre_adventure=yes mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 248 ==> heat_group=short_lived 94    conf:(0.38)
+  212. genre_adventure=yes theme_action=yes mode_single_player=yes perspective_third_person=yes 301 ==> heat_group=short_lived 114    conf:(0.38)
+  213. genre_adventure=yes theme_action=yes mode_multiplayer=yes mode_single_player=yes 251 ==> heat_group=short_lived 95    conf:(0.38)
+  214. theme_open_world=yes mode_single_player=yes 201 ==> heat_group=one_month 76    conf:(0.38)
+  215. mode_multiplayer=yes hypes_level=low 196 ==> heat_group=one_month 74    conf:(0.38)
+  216. mode_co_operative=yes mode_single_player=yes perspective_third_person=yes 228 ==> heat_group=short_lived 86    conf:(0.38)
+  217. theme_action=yes perspective_third_person=yes 472 ==> heat_group=short_lived 178    conf:(0.38)
+  218. mode_multiplayer=yes 794 ==> heat_group=one_month 298    conf:(0.38)
+  219. genre_adventure=yes mode_co_operative=yes mode_multiplayer=yes 272 ==> heat_group=short_lived 102    conf:(0.38)
+  220. genre_adventure=yes mode_co_operative=yes mode_single_player=yes 256 ==> heat_group=short_lived 96    conf:(0.38)
+  221. genre_adventure=yes theme_action=yes mode_multiplayer=yes 284 ==> heat_group=short_lived 106    conf:(0.37)
+  222. genre_role_playing_rpg=yes perspective_third_person=yes 231 ==> heat_group=one_month 86    conf:(0.37)
+  223. genre_adventure=yes mode_co_operative=yes 280 ==> heat_group=short_lived 104    conf:(0.37)
+  224. theme_action=yes hypes_level=low 205 ==> heat_group=short_lived 76    conf:(0.37)
+  225. genre_role_playing_rpg=yes mode_multiplayer=yes mode_single_player=yes 200 ==> heat_group=short_lived 74    conf:(0.37)
+  226. perspective_third_person=yes 582 ==> heat_group=short_lived 215    conf:(0.37)
+  227. theme_action=yes mode_multiplayer=yes perspective_third_person=yes 287 ==> heat_group=one_month 106    conf:(0.37)
+  228. theme_action=yes mode_single_player=yes perspective_third_person=yes 407 ==> heat_group=short_lived 150    conf:(0.37)
+  229. genre_role_playing_rpg=yes mode_co_operative=yes 190 ==> heat_group=short_lived 70    conf:(0.37)
+  230. theme_survival=yes 220 ==> heat_group=short_lived 81    conf:(0.37)
+  231. mode_multiplayer=yes mode_single_player=yes 647 ==> heat_group=one_month 238    conf:(0.37)
+  232. genre_role_playing_rpg=yes mode_single_player=yes perspective_third_person=yes 202 ==> heat_group=one_month 74    conf:(0.37)
+  233. genre_adventure=yes genre_role_playing_rpg=yes perspective_third_person=yes 194 ==> heat_group=short_lived 71    conf:(0.37)
+  234. genre_adventure=yes theme_action=yes mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 216 ==> heat_group=short_lived 79    conf:(0.37)
+  235. genre_role_playing_rpg=yes theme_action=yes perspective_third_person=yes 200 ==> heat_group=one_month 73    conf:(0.36)
+  236. mode_single_player=yes perspective_third_person=yes 508 ==> heat_group=short_lived 185    conf:(0.36)
+  237. theme_action=yes mode_multiplayer=yes mode_single_player=yes perspective_third_person=yes 228 ==> heat_group=one_month 83    conf:(0.36)
+  238. genre_adventure=yes theme_action=yes mode_co_operative=yes mode_single_player=yes 223 ==> heat_group=short_lived 81    conf:(0.36)
+  239. hypes_level=low 309 ==> heat_group=short_lived 112    conf:(0.36)
+  240. genre_adventure=yes theme_action=yes mode_co_operative=yes mode_multiplayer=yes 238 ==> heat_group=short_lived 86    conf:(0.36)
+  241. genre_role_playing_rpg=yes mode_multiplayer=yes 241 ==> heat_group=short_lived 87    conf:(0.36)
+  242. genre_adventure=yes genre_role_playing_rpg=yes perspective_third_person=yes 194 ==> heat_group=one_month 70    conf:(0.36)
+  243. genre_role_playing_rpg=yes mode_multiplayer=yes mode_single_player=yes 200 ==> heat_group=one_month 72    conf:(0.36)
+  244. genre_role_playing_rpg=yes theme_action=yes perspective_third_person=yes 200 ==> heat_group=short_lived 72    conf:(0.36)
+  245. genre_simulator=yes mode_multiplayer=yes 217 ==> heat_group=one_month 78    conf:(0.36)
+  246. genre_adventure=yes theme_action=yes mode_co_operative=yes 245 ==> heat_group=short_lived 88    conf:(0.36)
+  247. mode_co_operative=yes mode_multiplayer=yes 538 ==> heat_group=short_lived 193    conf:(0.36)
+  248. theme_action=yes mode_multiplayer=yes mode_single_player=yes 466 ==> heat_group=short_lived 167    conf:(0.36)
+  249. genre_role_playing_rpg=yes mode_single_player=yes perspective_third_person=yes 202 ==> heat_group=short_lived 72    conf:(0.36)
+  250. theme_action=yes mode_co_operative=yes mode_multiplayer=yes 425 ==> heat_group=short_lived 151    conf:(0.36)
+  251. genre_role_playing_rpg=yes perspective_third_person=yes 231 ==> heat_group=short_lived 82    conf:(0.35)
+  252. theme_action=yes mode_single_player=yes hypes_level=medium 217 ==> heat_group=short_lived 77    conf:(0.35)
+  253. mode_co_operative=yes 550 ==> heat_group=short_lived 195    conf:(0.35)
+  254. genre_adventure=yes genre_role_playing_rpg=yes theme_action=yes mode_single_player=yes 271 ==> heat_group=short_lived 96    conf:(0.35)
+  255. genre_adventure=yes genre_role_playing_rpg=yes theme_action=yes 291 ==> heat_group=short_lived 103    conf:(0.35)
+  256. mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 462 ==> heat_group=short_lived 163    conf:(0.35)
+  257. theme_action=yes mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes 360 ==> heat_group=short_lived 127    conf:(0.35)
+  258. theme_action=yes mode_co_operative=yes 435 ==> heat_group=short_lived 153    conf:(0.35)
+  259. theme_action=yes mode_co_operative=yes perspective_third_person=yes 214 ==> heat_group=one_month 75    conf:(0.35)
+  260. genre_role_playing_rpg=yes theme_action=yes 351 ==> heat_group=short_lived 123    conf:(0.35)
+  261. genre_adventure=yes theme_action=yes 605 ==> heat_group=short_lived 212    conf:(0.35)
+  262. genre_role_playing_rpg=yes theme_action=yes mode_single_player=yes 314 ==> heat_group=short_lived 110    conf:(0.35)
+  263. genre_adventure=yes theme_action=yes mode_single_player=yes 571 ==> heat_group=short_lived 200    conf:(0.35)
+  264. genre_simulator=yes mode_multiplayer=yes 217 ==> heat_group=short_lived 76    conf:(0.35)
+  265. theme_open_world=yes 220 ==> heat_group=short_lived 77    conf:(0.35)
+  266. genre_simulator=yes mode_multiplayer=yes mode_single_player=yes 200 ==> heat_group=short_lived 70    conf:(0.35)
+  267. theme_action=yes mode_co_operative=yes mode_single_player=yes 369 ==> heat_group=short_lived 129    conf:(0.35)
+  268. mode_multiplayer=yes mode_single_player=yes 647 ==> heat_group=short_lived 226    conf:(0.35)
+  269. theme_action=yes mode_co_operative=yes mode_multiplayer=yes perspective_third_person=yes 209 ==> heat_group=one_month 73    conf:(0.35)
+  270. mode_co_operative=yes mode_single_player=yes 473 ==> heat_group=short_lived 165    conf:(0.35)
+  271. mode_single_player=yes hypes_level=low 258 ==> heat_group=short_lived 90    conf:(0.35)
+  272. genre_adventure=yes mode_single_player=yes perspective_first_person=yes 218 ==> heat_group=short_lived 76    conf:(0.35)
+  273. theme_open_world=yes mode_single_player=yes 201 ==> heat_group=short_lived 70    conf:(0.35)
+  274. theme_action=yes mode_multiplayer=yes 586 ==> heat_group=short_lived 203    conf:(0.35)
+  275. mode_single_player=yes hypes_level=medium 298 ==> heat_group=short_lived 103    conf:(0.35)
+  276. theme_action=yes hypes_level=medium 236 ==> heat_group=short_lived 81    conf:(0.34)
+  277. theme_action=yes theme_fantasy=yes 292 ==> heat_group=short_lived 100    conf:(0.34)
+  278. genre_adventure=yes theme_fantasy=yes mode_single_player=yes 263 ==> heat_group=short_lived 90    conf:(0.34)
+  279. theme_action=yes mode_single_player=yes 842 ==> heat_group=short_lived 288    conf:(0.34)
+  280. genre_adventure=yes perspective_first_person=yes 234 ==> heat_group=short_lived 80    conf:(0.34)
+  281. mode_multiplayer=yes 794 ==> heat_group=short_lived 271    conf:(0.34)
+  282. genre_adventure=yes theme_fantasy=yes 276 ==> heat_group=short_lived 94    conf:(0.34)
+  283. mode_multiplayer=yes perspective_third_person=yes 371 ==> heat_group=one_month 126    conf:(0.34)
+  284. genre_adventure=yes theme_action=yes theme_fantasy=yes mode_single_player=yes 215 ==> heat_group=short_lived 73    conf:(0.34)
+  285. hypes_level=medium 319 ==> heat_group=short_lived 108    conf:(0.34)
+  286. genre_adventure=yes 757 ==> heat_group=short_lived 256    conf:(0.34)
+  287. genre_adventure=yes theme_action=yes theme_fantasy=yes 225 ==> heat_group=short_lived 76    conf:(0.34)
+  288. genre_indie=yes mode_multiplayer=yes 231 ==> heat_group=short_lived 78    conf:(0.34)
+  289. theme_action=yes 970 ==> heat_group=short_lived 327    conf:(0.34)
+  290. genre_adventure=yes mode_single_player=yes 715 ==> heat_group=short_lived 241    conf:(0.34)
+  291. theme_action=yes theme_fantasy=yes mode_single_player=yes 268 ==> heat_group=short_lived 90    conf:(0.34)
+  292. genre_adventure=yes genre_role_playing_rpg=yes 364 ==> heat_group=short_lived 122    conf:(0.34)
+  293. theme_fantasy=yes mode_multiplayer=yes 212 ==> heat_group=one_month 71    conf:(0.33)
+  294. mode_multiplayer=yes perspective_first_person=yes 233 ==> heat_group=short_lived 78    conf:(0.33)
+  295. genre_adventure=yes genre_role_playing_rpg=yes mode_single_player=yes 339 ==> heat_group=short_lived 113    conf:(0.33)
+  296. mode_multiplayer=yes mode_single_player=yes perspective_third_person=yes 304 ==> heat_group=one_month 101    conf:(0.33)
+  297. mode_co_operative=yes mode_multiplayer=yes mode_single_player=yes perspective_third_person=yes 223 ==> heat_group=one_month 74    conf:(0.33)
+  298. mode_co_operative=yes perspective_third_person=yes 266 ==> heat_group=one_month 88    conf:(0.33)
+  299. mode_co_operative=yes mode_multiplayer=yes perspective_third_person=yes 260 ==> heat_group=one_month 86    conf:(0.33)
+  300. theme_science_fiction=yes mode_single_player=yes 239 ==> heat_group=short_lived 79    conf:(0.33)
+  301. mode_co_operative=yes mode_single_player=yes perspective_third_person=yes 228 ==> heat_group=one_month 75    conf:(0.33)
+  302. theme_action=yes theme_science_fiction=yes 213 ==> heat_group=short_lived 70    conf:(0.33)
+  303. mode_single_player=yes perspective_first_person=yes 347 ==> heat_group=short_lived 114    conf:(0.33)
+  304. genre_shooter=yes mode_single_player=yes 229 ==> heat_group=short_lived 75    conf:(0.33)
+  305. genre_simulator=yes mode_single_player=yes 365 ==> heat_group=short_lived 119    conf:(0.33)
+  306. genre_adventure=yes mode_single_player=yes hypes_level=high 227 ==> heat_group=one_month 74    conf:(0.33)
+  307. genre_shooter=yes theme_action=yes mode_single_player=yes 227 ==> heat_group=short_lived 74    conf:(0.33)
+  308. genre_simulator=yes 384 ==> heat_group=short_lived 125    conf:(0.33)
+  309. genre_adventure=yes hypes_level=high 235 ==> heat_group=one_month 76    conf:(0.32)
+  310. theme_action=yes mode_single_player=yes perspective_first_person=yes 248 ==> heat_group=short_lived 80    conf:(0.32)
+  311. mode_single_player=yes 1214 ==> heat_group=short_lived 390    conf:(0.32)
+  312. genre_shooter=yes 299 ==> heat_group=short_lived 96    conf:(0.32)
+  313. theme_science_fiction=yes 265 ==> heat_group=short_lived 85    conf:(0.32)
+  314. genre_role_playing_rpg=yes 468 ==> heat_group=short_lived 150    conf:(0.32)
+  315. genre_role_playing_rpg=yes mode_single_player=yes 419 ==> heat_group=short_lived 133    conf:(0.32)
+  316. genre_role_playing_rpg=yes theme_fantasy=yes 259 ==> heat_group=short_lived 82    conf:(0.32)
+  317. genre_shooter=yes theme_action=yes 294 ==> heat_group=short_lived 93    conf:(0.32)
+  318. perspective_first_person=yes 408 ==> heat_group=short_lived 129    conf:(0.32)
+  319. theme_fantasy=yes 393 ==> heat_group=short_lived 124    conf:(0.32)
+  320. genre_role_playing_rpg=yes theme_fantasy=yes mode_single_player=yes 238 ==> heat_group=short_lived 74    conf:(0.31)
+  321. theme_fantasy=yes mode_single_player=yes 355 ==> heat_group=short_lived 110    conf:(0.31)
+  322. genre_adventure=yes genre_indie=yes theme_action=yes mode_single_player=yes 242 ==> heat_group=short_lived 74    conf:(0.31)
+  323. genre_indie=yes theme_action=yes mode_single_player=yes 319 ==> heat_group=short_lived 97    conf:(0.3)
+  324. genre_indie=yes theme_action=yes 362 ==> heat_group=short_lived 110    conf:(0.3)
+  325. mode_single_player=yes hypes_level=high 303 ==> heat_group=one_month 92    conf:(0.3)
+  326. genre_adventure=yes genre_indie=yes theme_action=yes 251 ==> heat_group=short_lived 76    conf:(0.3)
+  327. hypes_level=high 318 ==> heat_group=one_month 96    conf:(0.3)
+  328. theme_action=yes perspective_first_person=yes 305 ==> heat_group=short_lived 92    conf:(0.3)
+  329. theme_action=yes mode_single_player=yes hypes_level=high 256 ==> heat_group=one_month 75    conf:(0.29)
+  330. theme_action=yes hypes_level=high 271 ==> heat_group=one_month 79    conf:(0.29)
+  331. genre_indie=yes 534 ==> heat_group=short_lived 154    conf:(0.29)
+  332. genre_adventure=yes genre_indie=yes mode_single_player=yes 327 ==> heat_group=short_lived 93    conf:(0.28)
+  333. genre_indie=yes mode_single_player=yes 479 ==> heat_group=short_lived 136    conf:(0.28)
+  334. genre_adventure=yes genre_indie=yes 339 ==> heat_group=short_lived 96    conf:(0.28)
+  335. mode_single_player=yes perspective_bird_view_isometric=yes 297 ==> heat_group=short_lived 83    conf:(0.28)
+  336. perspective_bird_view_isometric=yes 323 ==> heat_group=short_lived 90    conf:(0.28)
+  337. genre_strategy=yes 334 ==> heat_group=short_lived 92    conf:(0.28)
+  338. genre_strategy=yes mode_single_player=yes 282 ==> heat_group=short_lived 76    conf:(0.27)
+  339. hypes_level=high 318 ==> heat_group=multi_month 72    conf:(0.23)
+  340. mode_multiplayer=yes mode_single_player=yes 647 ==> heat_group=multi_month 106    conf:(0.16)
+  341. mode_multiplayer=yes 794 ==> heat_group=multi_month 123    conf:(0.15)
+  342. mode_single_player=yes perspective_third_person=yes 508 ==> heat_group=multi_month 77    conf:(0.15)
+  343. perspective_third_person=yes 582 ==> heat_group=multi_month 86    conf:(0.15)
+  344. mode_co_operative=yes 550 ==> heat_group=multi_month 80    conf:(0.15)
+  345. mode_co_operative=yes mode_multiplayer=yes 538 ==> heat_group=multi_month 76    conf:(0.14)
+  346. theme_action=yes mode_multiplayer=yes 586 ==> heat_group=multi_month 75    conf:(0.13)
+  347. mode_single_player=yes 1214 ==> heat_group=multi_month 146    conf:(0.12)
+  348. theme_action=yes mode_single_player=yes 842 ==> heat_group=multi_month 97    conf:(0.12)
+  349. theme_action=yes 970 ==> heat_group=multi_month 111    conf:(0.11)
+  350. mode_single_player=yes 1214 ==> heat_group=no_month_0_to_9 88    conf:(0.07)
+

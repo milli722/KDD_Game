@@ -1,0 +1,147 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.J48 -C 0.25 -M 2
+Relation:     month3_train
+Instances:    620
+Attributes:   80
+              release_month
+              game_type
+              hypes
+              genre_adventure
+              genre_arcade
+              genre_card_board_game
+              genre_fighting
+              genre_hack_and_slash_beat_em_up
+              genre_indie
+              genre_moba
+              genre_music
+              genre_platform
+              genre_point_and_click
+              genre_puzzle
+              genre_quiz_trivia
+              genre_racing
+              genre_real_time_strategy_rts
+              genre_role_playing_rpg
+              genre_shooter
+              genre_simulator
+              genre_sport
+              genre_strategy
+              genre_tactical
+              genre_turn_based_strategy_tbs
+              genre_visual_novel
+              theme_4x_explore_expand_exploit_and_exterminate
+              theme_action
+              theme_business
+              theme_comedy
+              theme_drama
+              theme_educational
+              theme_fantasy
+              theme_historical
+              theme_horror
+              theme_kids
+              theme_mystery
+              theme_non_fiction
+              theme_open_world
+              theme_party
+              theme_romance
+              theme_sandbox
+              theme_science_fiction
+              theme_stealth
+              theme_survival
+              theme_thriller
+              theme_warfare
+              mode_battle_royale
+              mode_co_operative
+              mode_massively_multiplayer_online_mmo
+              mode_multiplayer
+              mode_single_player
+              mode_split_screen
+              perspective_auditory
+              perspective_bird_view_isometric
+              perspective_first_person
+              perspective_side_view
+              perspective_text
+              perspective_third_person
+              perspective_virtual_reality
+              listed_m0
+              log_viewers_share_m0
+              channels_share_m0
+              viewer_ratio_m0
+              peak_ratio_m0
+              listed_m1
+              log_viewers_share_m1
+              channels_share_m1
+              viewer_ratio_m1
+              peak_ratio_m1
+              listed_m2
+              log_viewers_share_m2
+              channels_share_m2
+              viewer_ratio_m2
+              peak_ratio_m2
+              listed_m3
+              log_viewers_share_m3
+              channels_share_m3
+              viewer_ratio_m3
+              peak_ratio_m3
+              persistent
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+listed_m3 <= 0: no (480.0/2.0)
+listed_m3 > 0
+|   peak_ratio_m3 <= 14.991641
+|   |   theme_open_world <= 0: yes (59.0/4.0)
+|   |   theme_open_world > 0
+|   |   |   log_viewers_share_m3 <= -2.961348: no (6.0)
+|   |   |   log_viewers_share_m3 > -2.961348: yes (7.0)
+|   peak_ratio_m3 > 14.991641
+|   |   mode_single_player <= 0: no (6.0)
+|   |   mode_single_player > 0
+|   |   |   theme_kids <= 0
+|   |   |   |   mode_co_operative <= 0: no (35.0/5.0)
+|   |   |   |   mode_co_operative > 0
+|   |   |   |   |   log_viewers_share_m3 <= -3.183978
+|   |   |   |   |   |   mode_massively_multiplayer_online_mmo <= 0: no (12.0/1.0)
+|   |   |   |   |   |   mode_massively_multiplayer_online_mmo > 0: yes (2.0)
+|   |   |   |   |   log_viewers_share_m3 > -3.183978: yes (10.0)
+|   |   |   theme_kids > 0: yes (3.0)
+
+Number of Leaves  : 	10
+
+Size of the tree : 	19
+
+
+Time taken to build model: 0.19 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.03 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         366               94.3299 %
+Incorrectly Classified Instances        22                5.6701 %
+Kappa statistic                          0.7123
+Mean absolute error                      0.0655
+Root mean squared error                  0.2301
+Relative absolute error                 30.2325 %
+Root relative squared error             73.7028 %
+Total Number of Instances              388     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.965    0.238    0.971      0.965    0.968      0.713    0.817     0.966     no
+                 0.762    0.035    0.727      0.762    0.744      0.713    0.817     0.606     yes
+Weighted Avg.    0.943    0.216    0.945      0.943    0.944      0.713    0.817     0.927     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 334  12 |   a = no
+  10  32 |   b = yes
+

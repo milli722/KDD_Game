@@ -1,0 +1,542 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.NaiveBayes 
+Relation:     month3_nb_train
+Instances:    620
+Attributes:   76
+              release_month
+              game_type
+              hypes
+              genre_adventure
+              genre_arcade
+              genre_card_board_game
+              genre_fighting
+              genre_hack_and_slash_beat_em_up
+              genre_indie
+              genre_moba
+              genre_music
+              genre_platform
+              genre_point_and_click
+              genre_puzzle
+              genre_quiz_trivia
+              genre_racing
+              genre_real_time_strategy_rts
+              genre_role_playing_rpg
+              genre_shooter
+              genre_simulator
+              genre_sport
+              genre_strategy
+              genre_tactical
+              genre_turn_based_strategy_tbs
+              genre_visual_novel
+              theme_4x_explore_expand_exploit_and_exterminate
+              theme_action
+              theme_business
+              theme_comedy
+              theme_drama
+              theme_educational
+              theme_fantasy
+              theme_historical
+              theme_horror
+              theme_kids
+              theme_mystery
+              theme_non_fiction
+              theme_open_world
+              theme_party
+              theme_romance
+              theme_sandbox
+              theme_science_fiction
+              theme_stealth
+              theme_survival
+              theme_thriller
+              theme_warfare
+              mode_battle_royale
+              mode_co_operative
+              mode_massively_multiplayer_online_mmo
+              mode_multiplayer
+              mode_single_player
+              mode_split_screen
+              perspective_auditory
+              perspective_bird_view_isometric
+              perspective_first_person
+              perspective_side_view
+              perspective_text
+              perspective_third_person
+              perspective_virtual_reality
+              listed_m0
+              log_viewers_share_m0
+              viewer_ratio_m0
+              peak_ratio_m0
+              listed_m1
+              log_viewers_share_m1
+              viewer_ratio_m1
+              peak_ratio_m1
+              listed_m2
+              log_viewers_share_m2
+              viewer_ratio_m2
+              peak_ratio_m2
+              listed_m3
+              log_viewers_share_m3
+              viewer_ratio_m3
+              peak_ratio_m3
+              persistent
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                                                   Class
+Attribute                                             no    yes
+                                                  (0.86) (0.14)
+================================================================
+release_month
+  0                                                  24.0    6.0
+  1                                                  53.0    9.0
+  2                                                  55.0    9.0
+  3                                                  43.0    3.0
+  4                                                  50.0    6.0
+  5                                                  37.0    9.0
+  6                                                  30.0    3.0
+  7                                                  57.0    6.0
+  8                                                  61.0   15.0
+  9                                                  64.0    9.0
+  10                                                 37.0   17.0
+  11                                                 36.0    5.0
+  [total]                                           547.0   97.0
+
+game_type
+  0                                                   2.0    1.0
+  1                                                   5.0    3.0
+  2                                                   2.0    1.0
+  3                                                   1.0    1.0
+  4                                                 515.0   80.0
+  5                                                   1.0    1.0
+  6                                                   7.0    3.0
+  7                                                   3.0    3.0
+  8                                                   8.0    1.0
+  [total]                                           544.0   94.0
+
+hypes
+  0                                                 190.0   26.0
+  1                                                 186.0   18.0
+  2                                                 162.0   44.0
+  3                                                   1.0    1.0
+  [total]                                           539.0   89.0
+
+genre_adventure
+  0                                                 213.0   60.0
+  1                                                 324.0   27.0
+  [total]                                           537.0   87.0
+
+genre_arcade
+  0                                                 500.0   83.0
+  1                                                  37.0    4.0
+  [total]                                           537.0   87.0
+
+genre_card_board_game
+  0                                                 521.0   81.0
+  1                                                  16.0    6.0
+  [total]                                           537.0   87.0
+
+genre_fighting
+  0                                                 505.0   80.0
+  1                                                  32.0    7.0
+  [total]                                           537.0   87.0
+
+genre_hack_and_slash_beat_em_up
+  0                                                 497.0   82.0
+  1                                                  40.0    5.0
+  [total]                                           537.0   87.0
+
+genre_indie
+  0                                                 304.0   79.0
+  1                                                 233.0    8.0
+  [total]                                           537.0   87.0
+
+genre_moba
+  0                                                 533.0   85.0
+  1                                                   4.0    2.0
+  [total]                                           537.0   87.0
+
+genre_music
+  0                                                 529.0   84.0
+  1                                                   8.0    3.0
+  [total]                                           537.0   87.0
+
+genre_platform
+  0                                                 489.0   81.0
+  1                                                  48.0    6.0
+  [total]                                           537.0   87.0
+
+genre_point_and_click
+  0                                                 518.0   86.0
+  1                                                  19.0    1.0
+  [total]                                           537.0   87.0
+
+genre_puzzle
+  0                                                 462.0   83.0
+  1                                                  75.0    4.0
+  [total]                                           537.0   87.0
+
+genre_quiz_trivia
+  0                                                 535.0   86.0
+  1                                                   2.0    1.0
+  [total]                                           537.0   87.0
+
+genre_racing
+  0                                                 511.0   86.0
+  1                                                  26.0    1.0
+  [total]                                           537.0   87.0
+
+genre_real_time_strategy_rts
+  0                                                 507.0   83.0
+  1                                                  30.0    4.0
+  [total]                                           537.0   87.0
+
+genre_role_playing_rpg
+  0                                                 359.0   63.0
+  1                                                 178.0   24.0
+  [total]                                           537.0   87.0
+
+genre_shooter
+  0                                                 423.0   60.0
+  1                                                 114.0   27.0
+  [total]                                           537.0   87.0
+
+genre_simulator
+  0                                                 375.0   67.0
+  1                                                 162.0   20.0
+  [total]                                           537.0   87.0
+
+genre_sport
+  0                                                 491.0   66.0
+  1                                                  46.0   21.0
+  [total]                                           537.0   87.0
+
+genre_strategy
+  0                                                 402.0   67.0
+  1                                                 135.0   20.0
+  [total]                                           537.0   87.0
+
+genre_tactical
+  0                                                 503.0   80.0
+  1                                                  34.0    7.0
+  [total]                                           537.0   87.0
+
+genre_turn_based_strategy_tbs
+  0                                                 510.0   78.0
+  1                                                  27.0    9.0
+  [total]                                           537.0   87.0
+
+genre_visual_novel
+  0                                                 528.0   86.0
+  1                                                   9.0    1.0
+  [total]                                           537.0   87.0
+
+theme_4x_explore_expand_exploit_and_exterminate
+  0                                                 529.0   86.0
+  1                                                   8.0    1.0
+  [total]                                           537.0   87.0
+
+theme_action
+  0                                                 158.0   35.0
+  1                                                 379.0   52.0
+  [total]                                           537.0   87.0
+
+theme_business
+  0                                                 513.0   82.0
+  1                                                  24.0    5.0
+  [total]                                           537.0   87.0
+
+theme_comedy
+  0                                                 489.0   83.0
+  1                                                  48.0    4.0
+  [total]                                           537.0   87.0
+
+theme_drama
+  0                                                 505.0   84.0
+  1                                                  32.0    3.0
+  [total]                                           537.0   87.0
+
+theme_educational
+  0                                                 532.0   86.0
+  1                                                   5.0    1.0
+  [total]                                           537.0   87.0
+
+theme_fantasy
+  0                                                 387.0   58.0
+  1                                                 150.0   29.0
+  [total]                                           537.0   87.0
+
+theme_historical
+  0                                                 498.0   79.0
+  1                                                  39.0    8.0
+  [total]                                           537.0   87.0
+
+theme_horror
+  0                                                 462.0   78.0
+  1                                                  75.0    9.0
+  [total]                                           537.0   87.0
+
+theme_kids
+  0                                                 517.0   82.0
+  1                                                  20.0    5.0
+  [total]                                           537.0   87.0
+
+theme_mystery
+  0                                                 492.0   85.0
+  1                                                  45.0    2.0
+  [total]                                           537.0   87.0
+
+theme_non_fiction
+  0                                                 509.0   74.0
+  1                                                  28.0   13.0
+  [total]                                           537.0   87.0
+
+theme_open_world
+  0                                                 440.0   75.0
+  1                                                  97.0   12.0
+  [total]                                           537.0   87.0
+
+theme_party
+  0                                                 520.0   81.0
+  1                                                  17.0    6.0
+  [total]                                           537.0   87.0
+
+theme_romance
+  0                                                 532.0   85.0
+  1                                                   5.0    2.0
+  [total]                                           537.0   87.0
+
+theme_sandbox
+  0                                                 487.0   80.0
+  1                                                  50.0    7.0
+  [total]                                           537.0   87.0
+
+theme_science_fiction
+  0                                                 413.0   68.0
+  1                                                 124.0   19.0
+  [total]                                           537.0   87.0
+
+theme_stealth
+  0                                                 505.0   83.0
+  1                                                  32.0    4.0
+  [total]                                           537.0   87.0
+
+theme_survival
+  0                                                 448.0   76.0
+  1                                                  89.0   11.0
+  [total]                                           537.0   87.0
+
+theme_thriller
+  0                                                 512.0   86.0
+  1                                                  25.0    1.0
+  [total]                                           537.0   87.0
+
+theme_warfare
+  0                                                 503.0   76.0
+  1                                                  34.0   11.0
+  [total]                                           537.0   87.0
+
+mode_battle_royale
+  0                                                 523.0   80.0
+  1                                                  14.0    7.0
+  [total]                                           537.0   87.0
+
+mode_co_operative
+  0                                                 335.0   39.0
+  1                                                 202.0   48.0
+  [total]                                           537.0   87.0
+
+mode_massively_multiplayer_online_mmo
+  0                                                 492.0   80.0
+  1                                                  45.0    7.0
+  [total]                                           537.0   87.0
+
+mode_multiplayer
+  0                                                 255.0   12.0
+  1                                                 282.0   75.0
+  [total]                                           537.0   87.0
+
+mode_single_player
+  0                                                  57.0    6.0
+  1                                                 480.0   81.0
+  [total]                                           537.0   87.0
+
+mode_split_screen
+  0                                                 509.0   79.0
+  1                                                  28.0    8.0
+  [total]                                           537.0   87.0
+
+perspective_auditory
+  0                                                 536.0   85.0
+  1                                                   1.0    2.0
+  [total]                                           537.0   87.0
+
+perspective_bird_view_isometric
+  0                                                 405.0   61.0
+  1                                                 132.0   26.0
+  [total]                                           537.0   87.0
+
+perspective_first_person
+  0                                                 381.0   62.0
+  1                                                 156.0   25.0
+  [total]                                           537.0   87.0
+
+perspective_side_view
+  0                                                 446.0   77.0
+  1                                                  91.0   10.0
+  [total]                                           537.0   87.0
+
+perspective_text
+  0                                                 520.0   82.0
+  1                                                  17.0    5.0
+  [total]                                           537.0   87.0
+
+perspective_third_person
+  0                                                 323.0   42.0
+  1                                                 214.0   45.0
+  [total]                                           537.0   87.0
+
+perspective_virtual_reality
+  0                                                 521.0   84.0
+  1                                                  16.0    3.0
+  [total]                                           537.0   87.0
+
+listed_m0
+  0                                                  76.0    4.0
+  1                                                 461.0   83.0
+  [total]                                           537.0   87.0
+
+log_viewers_share_m0
+  0                                                 179.0    4.0
+  1                                                 164.0   18.0
+  2                                                 120.0   63.0
+  3                                                  76.0    4.0
+  [total]                                           539.0   89.0
+
+viewer_ratio_m0
+  0                                                 143.0   40.0
+  1                                                 155.0   27.0
+  2                                                 165.0   18.0
+  3                                                  76.0    4.0
+  [total]                                           539.0   89.0
+
+peak_ratio_m0
+  0                                                 113.0   70.0
+  1                                                 169.0   13.0
+  2                                                 181.0    2.0
+  3                                                  76.0    4.0
+  [total]                                           539.0   89.0
+
+listed_m1
+  0                                                 231.0    2.0
+  1                                                 306.0   85.0
+  [total]                                           537.0   87.0
+
+log_viewers_share_m1
+  0                                                 128.0    4.0
+  1                                                 109.0   22.0
+  2                                                  71.0   61.0
+  3                                                 231.0    2.0
+  [total]                                           539.0   89.0
+
+viewer_ratio_m1
+  0                                                  94.0   38.0
+  1                                                 106.0   25.0
+  2                                                 108.0   24.0
+  3                                                 231.0    2.0
+  [total]                                           539.0   89.0
+
+peak_ratio_m1
+  0                                                  71.0   61.0
+  1                                                 114.0   17.0
+  2                                                 123.0    9.0
+  3                                                 231.0    2.0
+  [total]                                           539.0   89.0
+
+listed_m2
+  0                                                 433.0    6.0
+  1                                                 104.0   81.0
+  [total]                                           537.0   87.0
+
+log_viewers_share_m2
+  0                                                  56.0    7.0
+  1                                                  39.0   24.0
+  2                                                  11.0   52.0
+  3                                                 433.0    6.0
+  [total]                                           539.0   89.0
+
+viewer_ratio_m2
+  0                                                  33.0   30.0
+  1                                                  38.0   25.0
+  2                                                  35.0   28.0
+  3                                                 433.0    6.0
+  [total]                                           539.0   89.0
+
+peak_ratio_m2
+  0                                                  13.0   50.0
+  1                                                  39.0   24.0
+  2                                                  54.0    9.0
+  3                                                 433.0    6.0
+  [total]                                           539.0   89.0
+
+listed_m3
+  0                                                 479.0    3.0
+  1                                                  58.0   84.0
+  [total]                                           537.0   87.0
+
+log_viewers_share_m3
+  0                                                  36.0   13.0
+  1                                                  18.0   30.0
+  2                                                   6.0   43.0
+  3                                                 479.0    3.0
+  [total]                                           539.0   89.0
+
+viewer_ratio_m3
+  0                                                  20.0   29.0
+  1                                                  17.0   31.0
+  2                                                  23.0   26.0
+  3                                                 479.0    3.0
+  [total]                                           539.0   89.0
+
+peak_ratio_m3
+  0                                                   7.0   42.0
+  1                                                  18.0   30.0
+  2                                                  35.0   14.0
+  3                                                 479.0    3.0
+  [total]                                           539.0   89.0
+
+
+
+Time taken to build model: 0.01 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.01 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         360               92.7835 %
+Incorrectly Classified Instances        28                7.2165 %
+Kappa statistic                          0.7061
+Mean absolute error                      0.0722
+Root mean squared error                  0.2632
+Relative absolute error                 33.3438 %
+Root relative squared error             84.3168 %
+Total Number of Instances              388     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.922    0.024    0.997      0.922    0.958      0.734    0.988     0.999     no
+                 0.976    0.078    0.603      0.976    0.745      0.734    0.988     0.907     yes
+Weighted Avg.    0.928    0.030    0.954      0.928    0.935      0.734    0.988     0.989     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 319  27 |   a = no
+   1  41 |   b = yes
+

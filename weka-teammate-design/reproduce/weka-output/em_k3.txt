@@ -1,0 +1,138 @@
+=== Run information ===
+
+Scheme:       weka.clusterers.EM -I 100 -N 3 -X 10 -max -1 -ll-cv 1.0E-6 -ll-iter 1.0E-6 -M 1.0E-6 -K 10 -num-slots 1 -S 1
+Relation:     heat_kmeans_m0_m9
+Instances:    651
+Attributes:   20
+              listed_m0
+              listed_m1
+              listed_m2
+              listed_m3
+              listed_m4
+              listed_m5
+              listed_m6
+              listed_m7
+              listed_m8
+              listed_m9
+              strength_m0
+              strength_m1
+              strength_m2
+              strength_m3
+              strength_m4
+              strength_m5
+              strength_m6
+              strength_m7
+              strength_m8
+              strength_m9
+Test mode:    evaluate on training data
+
+
+=== Clustering model (full training set) ===
+
+
+EM
+==
+
+Number of clusters: 3
+Number of iterations performed: 4
+
+
+              Cluster
+Attribute           0       1       2
+                (0.2)  (0.49)  (0.31)
+======================================
+listed_m0
+  mean          0.9245  0.9436  0.8255
+  std. dev.     0.2642  0.2308  0.3795
+
+listed_m1
+  mean          0.9559  0.9276  0.8847
+  std. dev.     0.2053  0.2592  0.3194
+
+listed_m2
+  mean          0.9623  0.1383   0.774
+  std. dev.     0.1906  0.3452  0.4182
+
+listed_m3
+  mean               1       0  0.6243
+  std. dev.     0.0007       0  0.4843
+
+listed_m4
+  mean               1  0.0251  0.4753
+  std. dev.          0  0.1563  0.4994
+
+listed_m5
+  mean          0.9848  0.0048  0.3731
+  std. dev.     0.1223  0.0689  0.4836
+
+listed_m6
+  mean          0.9579  0.0441  0.2939
+  std. dev.     0.2009  0.2054  0.4555
+
+listed_m7
+  mean          0.9408  0.0539  0.2599
+  std. dev.      0.236  0.2258  0.4386
+
+listed_m8
+  mean          0.9923  0.0821  0.1913
+  std. dev.     0.0873  0.2745  0.3933
+
+listed_m9
+  mean          0.9642  0.0661  0.2151
+  std. dev.     0.1857  0.2485  0.4109
+
+strength_m0
+  mean          2.9738  1.4436  1.9212
+  std. dev.     1.5565  0.9901  1.4262
+
+strength_m1
+  mean          2.7737   0.743   1.456
+  std. dev.     1.4564  0.5936  1.0028
+
+strength_m2
+  mean          2.2923  0.0227  0.6502
+  std. dev.     1.2781  0.0762  0.5883
+
+strength_m3
+  mean          2.0372       0  0.3317
+  std. dev.       1.24  0.9896  0.4164
+
+strength_m4
+  mean          1.9388  0.0015  0.2332
+  std. dev.     1.2117  0.0121    0.37
+
+strength_m5
+  mean          1.8045  0.0003   0.161
+  std. dev.      1.221  0.0048   0.336
+
+strength_m6
+  mean          1.7179  0.0158  0.1351
+  std. dev.     1.1953  0.0906   0.306
+
+strength_m7
+  mean          1.6699  0.0564  0.1353
+  std. dev.     1.2713  0.3247  0.3234
+
+strength_m8
+  mean           1.655  0.0715  0.0599
+  std. dev.     1.2909   0.341     0.2
+
+strength_m9
+  mean           1.594  0.0655  0.1077
+  std. dev.     1.2741  0.3146  0.2985
+
+
+
+Time taken to build model (full training data) : 0.1 seconds
+
+=== Model and evaluation on training set ===
+
+Clustered Instances
+
+0      140 ( 22%)
+1      319 ( 49%)
+2      192 ( 29%)
+
+
+Log likelihood: 6.57566
+
