@@ -1,0 +1,13 @@
+model,settings,folds,correlation,MAE,RMSE
+LinearRegression,default,5,0.1614,5331.0502,11385.3422
+LinearRegression,default,10,0.1506,5280.2772,11387.4098
+LinearRegression,default,20,0.1413,5314.7749,11413.4268
+M5P,M=4,5,0.1847,4943.203,11380.6468
+M5P,M=4,10,0.2166,4759.2906,11184.5918
+M5P,M=4,20,0.1667,4792.2177,11498.9444
+RandomForest,100 trees; unlimited depth,5,0.3309,4543.5573,10823.3782
+RandomForest,100 trees; unlimited depth,10,0.3310,4478.5694,10801.9008
+RandomForest,100 trees; unlimited depth,20,0.3468,4421.8609,10703.8508
+RandomForest,100 trees; maxDepth=5,5,0.2729,4670.9777,10906.8431
+RandomForest,100 trees; maxDepth=5,10,0.2342,4669.6744,10997.3976
+RandomForest,100 trees; maxDepth=5,20,0.2289,4698.1067,10996.1939

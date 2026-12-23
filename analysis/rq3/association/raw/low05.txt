@@ -1,0 +1,132 @@
+=== Run information ===
+
+Scheme:       weka.associations.FPGrowth -P 2 -I 3 -N 100 -T 1 -C 1.2 -D 0.05 -U 1.0 -M 0.05 -S -rules Avg_viewers_m0
+Relation:     RQ1_1_Release_Month_Numeric-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-R57-precision6-unset-class-temporarily-weka.filters.unsupervised.attribute.MergeManyValues-Clast-Lnot_low-R2-3-weka.filters.unsupervised.attribute.SwapValues-Clast-Ffirst-Slast
+Instances:    855
+Attributes:   57
+              genres_Adventure
+              genres_Arcade
+              genres_Card_Board_Game
+              genres_Fighting
+              genres_Hack_and_slash_Beat_em_up
+              genres_Indie
+              genres_MOBA
+              genres_Music
+              genres_Platform
+              genres_Point_and_click
+              genres_Puzzle
+              genres_Quiz_Trivia
+              genres_Racing
+              genres_Real_Time_Strategy_RTS
+              genres_Role_playing_RPG
+              genres_Shooter
+              genres_Simulator
+              genres_Sport
+              genres_Strategy
+              genres_Tactical
+              genres_Turn_based_strategy_TBS
+              genres_Visual_Novel
+              themes_4X_explore_expand_exploit_and_exterminate
+              themes_Action
+              themes_Business
+              themes_Comedy
+              themes_Drama
+              themes_Educational
+              themes_Fantasy
+              themes_Historical
+              themes_Horror
+              themes_Kids
+              themes_Mystery
+              themes_Non_fiction
+              themes_Open_world
+              themes_Party
+              themes_Romance
+              themes_Sandbox
+              themes_Science_fiction
+              themes_Stealth
+              themes_Survival
+              themes_Thriller
+              themes_Warfare
+              game_modes_Battle_Royale
+              game_modes_Co_operative
+              game_modes_Massively_Multiplayer_Online_MMO
+              game_modes_Multiplayer
+              game_modes_Single_player
+              game_modes_Split_screen
+              player_perspectives_Auditory
+              player_perspectives_Bird_view_Isometric
+              player_perspectives_First_person
+              player_perspectives_Side_view
+              player_perspectives_Text
+              player_perspectives_Third_person
+              player_perspectives_Virtual_Reality
+              Avg_viewers_m0
+=== Associator model (full training set) ===
+
+FPGrowth found 62 rules
+
+Showing only rules that contain: Avg_viewers_m0
+
+ 1. [genres_Adventure=yes, Avg_viewers_m0='(-inf-977]']: 170 ==> [genres_Puzzle=yes]: 46   conf:(0.27) <lift:(2.2)> lev:(0.03) conv:(1.19) 
+ 2. [genres_Puzzle=yes]: 105 ==> [genres_Adventure=yes, Avg_viewers_m0='(-inf-977]']: 46   conf:(0.44) <lift:(2.2)> lev:(0.03) conv:(1.4) 
+ 3. [Avg_viewers_m0='(-inf-977]', genres_Role_playing_RPG=yes]: 78 ==> [themes_Fantasy=yes]: 44   conf:(0.56) <lift:(2.02)> lev:(0.03) conv:(1.61) 
+ 4. [themes_Fantasy=yes]: 239 ==> [Avg_viewers_m0='(-inf-977]', genres_Role_playing_RPG=yes]: 44   conf:(0.18) <lift:(2.02)> lev:(0.03) conv:(1.11) 
+ 5. [genres_Role_playing_RPG=yes]: 277 ==> [Avg_viewers_m0='(-inf-977]', themes_Fantasy=yes]: 44   conf:(0.16) <lift:(1.97)> lev:(0.03) conv:(1.09) 
+ 6. [Avg_viewers_m0='(-inf-977]', themes_Fantasy=yes]: 69 ==> [genres_Role_playing_RPG=yes]: 44   conf:(0.64) <lift:(1.97)> lev:(0.03) conv:(1.79) 
+ 7. [game_modes_Multiplayer=yes]: 463 ==> [game_modes_Co_operative=yes, Avg_viewers_m0='(-inf-977]']: 103   conf:(0.22) <lift:(1.83)> lev:(0.05) conv:(1.13) 
+ 8. [game_modes_Co_operative=yes, Avg_viewers_m0='(-inf-977]']: 104 ==> [game_modes_Multiplayer=yes]: 103   conf:(0.99) <lift:(1.83)> lev:(0.05) conv:(23.84) 
+ 9. [game_modes_Co_operative=yes]: 338 ==> [game_modes_Multiplayer=yes, Avg_viewers_m0='(-inf-977]']: 103   conf:(0.3) <lift:(1.74)> lev:(0.05) conv:(1.18) 
+10. [game_modes_Multiplayer=yes, Avg_viewers_m0='(-inf-977]']: 150 ==> [game_modes_Co_operative=yes]: 103   conf:(0.69) <lift:(1.74)> lev:(0.05) conv:(1.89) 
+11. [genres_Indie=yes]: 296 ==> [genres_Adventure=yes, Avg_viewers_m0='(-inf-977]']: 102   conf:(0.34) <lift:(1.73)> lev:(0.05) conv:(1.22) 
+12. [genres_Adventure=yes, Avg_viewers_m0='(-inf-977]']: 170 ==> [genres_Indie=yes]: 102   conf:(0.6) <lift:(1.73)> lev:(0.05) conv:(1.61) 
+13. [genres_Indie=yes]: 296 ==> [Avg_viewers_m0='(-inf-977]', player_perspectives_First_person=yes]: 48   conf:(0.16) <lift:(1.67)> lev:(0.02) conv:(1.07) 
+14. [Avg_viewers_m0='(-inf-977]', player_perspectives_First_person=yes]: 83 ==> [genres_Indie=yes]: 48   conf:(0.58) <lift:(1.67)> lev:(0.02) conv:(1.51) 
+15. [game_modes_Single_player=yes, Avg_viewers_m0='(-inf-977]']: 256 ==> [genres_Puzzle=yes]: 50   conf:(0.2) <lift:(1.59)> lev:(0.02) conv:(1.08) 
+16. [genres_Puzzle=yes]: 105 ==> [game_modes_Single_player=yes, Avg_viewers_m0='(-inf-977]']: 50   conf:(0.48) <lift:(1.59)> lev:(0.02) conv:(1.31) 
+17. [genres_Indie=yes]: 296 ==> [Avg_viewers_m0='(-inf-977]', genres_Simulator=yes]: 43   conf:(0.15) <lift:(1.55)> lev:(0.02) conv:(1.06) 
+18. [Avg_viewers_m0='(-inf-977]', genres_Simulator=yes]: 80 ==> [genres_Indie=yes]: 43   conf:(0.54) <lift:(1.55)> lev:(0.02) conv:(1.38) 
+19. [Avg_viewers_m0='(-inf-977]']: 285 ==> [genres_Adventure=yes, genres_Puzzle=yes]: 46   conf:(0.16) <lift:(1.5)> lev:(0.02) conv:(1.06) 
+20. [genres_Adventure=yes, genres_Puzzle=yes]: 92 ==> [Avg_viewers_m0='(-inf-977]']: 46   conf:(0.5) <lift:(1.5)> lev:(0.02) conv:(1.3) 
+21. [genres_Adventure=yes]: 505 ==> [Avg_viewers_m0='(-inf-977]', genres_Puzzle=yes]: 46   conf:(0.09) <lift:(1.5)> lev:(0.02) conv:(1.03) 
+22. [Avg_viewers_m0='(-inf-977]', genres_Puzzle=yes]: 52 ==> [genres_Adventure=yes]: 46   conf:(0.88) <lift:(1.5)> lev:(0.02) conv:(3.04) 
+23. [game_modes_Single_player=yes, Avg_viewers_m0='(-inf-977]']: 256 ==> [player_perspectives_Side_view=yes]: 54   conf:(0.21) <lift:(1.49)> lev:(0.02) conv:(1.08) 
+24. [player_perspectives_Side_view=yes]: 121 ==> [game_modes_Single_player=yes, Avg_viewers_m0='(-inf-977]']: 54   conf:(0.45) <lift:(1.49)> lev:(0.02) conv:(1.25) 
+25. [Avg_viewers_m0='(-inf-977]']: 285 ==> [genres_Puzzle=yes]: 52   conf:(0.18) <lift:(1.49)> lev:(0.02) conv:(1.07) 
+26. [genres_Puzzle=yes]: 105 ==> [Avg_viewers_m0='(-inf-977]']: 52   conf:(0.5) <lift:(1.49)> lev:(0.02) conv:(1.3) 
+27. [Avg_viewers_m0='(-inf-977]']: 285 ==> [game_modes_Single_player=yes, genres_Puzzle=yes]: 50   conf:(0.18) <lift:(1.49)> lev:(0.02) conv:(1.06) 
+28. [game_modes_Single_player=yes, genres_Puzzle=yes]: 101 ==> [Avg_viewers_m0='(-inf-977]']: 50   conf:(0.5) <lift:(1.49)> lev:(0.02) conv:(1.29) 
+29. [genres_Adventure=yes, genres_Indie=yes]: 208 ==> [Avg_viewers_m0='(-inf-977]']: 102   conf:(0.49) <lift:(1.47)> lev:(0.04) conv:(1.3) 
+30. [Avg_viewers_m0='(-inf-977]']: 285 ==> [genres_Adventure=yes, genres_Indie=yes]: 102   conf:(0.36) <lift:(1.47)> lev:(0.04) conv:(1.17) 
+31. [genres_Indie=yes]: 296 ==> [game_modes_Single_player=yes, Avg_viewers_m0='(-inf-977]']: 126   conf:(0.43) <lift:(1.42)> lev:(0.04) conv:(1.21) 
+32. [game_modes_Single_player=yes, Avg_viewers_m0='(-inf-977]']: 256 ==> [genres_Indie=yes]: 126   conf:(0.49) <lift:(1.42)> lev:(0.04) conv:(1.28) 
+33. [themes_Action=yes]: 615 ==> [Avg_viewers_m0='(-inf-977]', genres_Shooter=yes]: 45   conf:(0.07) <lift:(1.39)> lev:(0.01) conv:(1.02) 
+34. [Avg_viewers_m0='(-inf-977]', genres_Shooter=yes]: 45 ==> [themes_Action=yes]: 45   conf:(1) <lift:(1.39)> lev:(0.01) conv:(12.63) 
+35. [genres_Indie=yes]: 296 ==> [Avg_viewers_m0='(-inf-977]']: 137   conf:(0.46) <lift:(1.39)> lev:(0.04) conv:(1.23) 
+36. [Avg_viewers_m0='(-inf-977]']: 285 ==> [genres_Indie=yes]: 137   conf:(0.48) <lift:(1.39)> lev:(0.04) conv:(1.25) 
+37. [game_modes_Single_player=yes, genres_Indie=yes]: 274 ==> [Avg_viewers_m0='(-inf-977]']: 126   conf:(0.46) <lift:(1.38)> lev:(0.04) conv:(1.23) 
+38. [Avg_viewers_m0='(-inf-977]']: 285 ==> [game_modes_Single_player=yes, genres_Indie=yes]: 126   conf:(0.44) <lift:(1.38)> lev:(0.04) conv:(1.21) 
+39. [Avg_viewers_m0='(-inf-977]']: 285 ==> [player_perspectives_Side_view=yes]: 55   conf:(0.19) <lift:(1.36)> lev:(0.02) conv:(1.06) 
+40. [player_perspectives_Side_view=yes]: 121 ==> [Avg_viewers_m0='(-inf-977]']: 55   conf:(0.45) <lift:(1.36)> lev:(0.02) conv:(1.2) 
+41. [Avg_viewers_m0='(-inf-977]']: 285 ==> [game_modes_Single_player=yes, player_perspectives_Side_view=yes]: 54   conf:(0.19) <lift:(1.36)> lev:(0.02) conv:(1.06) 
+42. [game_modes_Single_player=yes, player_perspectives_Side_view=yes]: 119 ==> [Avg_viewers_m0='(-inf-977]']: 54   conf:(0.45) <lift:(1.36)> lev:(0.02) conv:(1.2) 
+43. [game_modes_Multiplayer=yes, genres_Indie=yes]: 104 ==> [Avg_viewers_m0='(-inf-977]']: 47   conf:(0.45) <lift:(1.36)> lev:(0.01) conv:(1.2) 
+44. [Avg_viewers_m0='(-inf-977]']: 285 ==> [game_modes_Multiplayer=yes, genres_Indie=yes]: 47   conf:(0.16) <lift:(1.36)> lev:(0.01) conv:(1.05) 
+45. [genres_Indie=yes]: 296 ==> [themes_Action=yes, Avg_viewers_m0='(-inf-977]']: 86   conf:(0.29) <lift:(1.32)> lev:(0.02) conv:(1.09) 
+46. [themes_Action=yes, Avg_viewers_m0='(-inf-977]']: 188 ==> [genres_Indie=yes]: 86   conf:(0.46) <lift:(1.32)> lev:(0.02) conv:(1.19) 
+47. [themes_Action=yes, genres_Indie=yes]: 200 ==> [Avg_viewers_m0='(-inf-977]']: 86   conf:(0.43) <lift:(1.29)> lev:(0.02) conv:(1.16) 
+48. [Avg_viewers_m0='(-inf-977]']: 285 ==> [themes_Action=yes, genres_Indie=yes]: 86   conf:(0.3) <lift:(1.29)> lev:(0.02) conv:(1.09) 
+49. [Avg_viewers_m0='(-inf-977]']: 285 ==> [genres_Indie=yes, genres_Simulator=yes]: 43   conf:(0.15) <lift:(1.28)> lev:(0.01) conv:(1.03) 
+50. [genres_Indie=yes, genres_Simulator=yes]: 101 ==> [Avg_viewers_m0='(-inf-977]']: 43   conf:(0.43) <lift:(1.28)> lev:(0.01) conv:(1.14) 
+51. [genres_Adventure=yes]: 505 ==> [Avg_viewers_m0='(-inf-977]', themes_Fantasy=yes]: 52   conf:(0.1) <lift:(1.28)> lev:(0.01) conv:(1.02) 
+52. [Avg_viewers_m0='(-inf-977]', themes_Fantasy=yes]: 69 ==> [genres_Adventure=yes]: 52   conf:(0.75) <lift:(1.28)> lev:(0.01) conv:(1.57) 
+53. [genres_Adventure=yes]: 505 ==> [genres_Indie=yes, Avg_viewers_m0='(-inf-977]']: 102   conf:(0.2) <lift:(1.26)> lev:(0.02) conv:(1.05) 
+54. [genres_Indie=yes, Avg_viewers_m0='(-inf-977]']: 137 ==> [genres_Adventure=yes]: 102   conf:(0.74) <lift:(1.26)> lev:(0.02) conv:(1.56) 
+55. [Avg_viewers_m0='(-inf-977]']: 285 ==> [genres_Indie=yes, player_perspectives_First_person=yes]: 48   conf:(0.17) <lift:(1.24)> lev:(0.01) conv:(1.04) 
+56. [genres_Indie=yes, player_perspectives_First_person=yes]: 116 ==> [Avg_viewers_m0='(-inf-977]']: 48   conf:(0.41) <lift:(1.24)> lev:(0.01) conv:(1.12) 
+57. [genres_Adventure=yes]: 505 ==> [Avg_viewers_m0='(-inf-977]', genres_Role_playing_RPG=yes]: 57   conf:(0.11) <lift:(1.24)> lev:(0.01) conv:(1.02) 
+58. [Avg_viewers_m0='(-inf-977]', genres_Role_playing_RPG=yes]: 78 ==> [genres_Adventure=yes]: 57   conf:(0.73) <lift:(1.24)> lev:(0.01) conv:(1.45) 
+59. [genres_Indie=yes, Avg_viewers_m0='(-inf-977]']: 137 ==> [player_perspectives_First_person=yes]: 48   conf:(0.35) <lift:(1.23)> lev:(0.01) conv:(1.09) 
+60. [player_perspectives_First_person=yes]: 243 ==> [genres_Indie=yes, Avg_viewers_m0='(-inf-977]']: 48   conf:(0.2) <lift:(1.23)> lev:(0.01) conv:(1.04) 
+61. [genres_Indie=yes, Avg_viewers_m0='(-inf-977]']: 137 ==> [genres_Simulator=yes]: 43   conf:(0.31) <lift:(1.21)> lev:(0.01) conv:(1.07) 
+62. [genres_Simulator=yes]: 222 ==> [genres_Indie=yes, Avg_viewers_m0='(-inf-977]']: 43   conf:(0.19) <lift:(1.21)> lev:(0.01) conv:(1.04) 
+

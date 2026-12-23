@@ -1,0 +1,18 @@
+model,settings,folds,correct,total,accuracy_pct,weighted_F1,source
+ZeroR,default,10,280,855,32.75,,word-image2.png
+J48,C=0.25 M=2,5,391,855,45.73,0.457,word-image3.png
+J48,C=0.25 M=2,10,378,855,44.21,0.442,word-image4.png
+J48,C=0.25 M=2,20,386,855,45.15,0.451,word-image5.png
+RandomForest,100 trees,5,399,855,46.67,0.465,word-image6.png
+RandomForest,100 trees,10,398,855,46.55,0.464,word-image7.png
+RandomForest,100 trees,20,393,855,45.96,0.458,word-image8.png
+NaiveBayes,default,5,381,855,44.56,0.436,word-image9.png
+NaiveBayes,default,10,388,855,45.38,0.443,word-image10.png
+NaiveBayes,default,20,380,855,44.44,0.434,word-image11.png
+J48,C=0.1 M=2,10,393,855,45.96,0.458,word-image12.png
+J48,C=0.5 M=2,10,369,855,43.16,0.432,word-image13.png
+RandomForest,200 trees,10,406,855,47.49,0.474,word-image14.png
+RandomForest,300 trees,10,409,855,47.84,0.477,word-image15.png
+J48,C=0.25 M=10,10,390,855,45.61,0.456,082012
+J48,C=0.25 M=20,10,374,855,43.74,0.434,001948
+J48,C=0.25 M=30,10,372,855,43.51,0.428,002029

@@ -1,0 +1,47 @@
+weka_rule,antecedent,consequent,antecedent_count,joint_count,support,confidence,lift
+27,"genres_Adventure=yes, themes_Stealth=yes",Avg_viewers_m0='(2738-inf)',47,33,0.03859649122807018,0.7021276595744681,2.1063829787234045
+36,"game_modes_Single_player=yes, themes_Stealth=yes",Avg_viewers_m0='(2738-inf)',53,33,0.03859649122807018,0.6226415094339622,1.8679245283018868
+43,"themes_Action=yes, themes_Stealth=yes",Avg_viewers_m0='(2738-inf)',57,35,0.04093567251461988,0.6140350877192983,1.842105263157895
+50,themes_Stealth=yes,Avg_viewers_m0='(2738-inf)',58,35,0.04093567251461988,0.603448275862069,1.8103448275862069
+56,"genres_Role_playing_RPG=yes, genres_Shooter=yes",Avg_viewers_m0='(2738-inf)',45,27,0.031578947368421054,0.6,1.8
+74,"genres_Shooter=yes, themes_Survival=yes",Avg_viewers_m0='(2738-inf)',50,27,0.031578947368421054,0.54,1.62
+80,"genres_Role_playing_RPG=yes, themes_Open_world=yes",Avg_viewers_m0='(2738-inf)',75,40,0.04678362573099415,0.5333333333333333,1.6
+84,"player_perspectives_Third_person=yes, themes_Open_world=yes",Avg_viewers_m0='(2738-inf)',95,50,0.05847953216374269,0.5263157894736842,1.5789473684210527
+85,"player_perspectives_Third_person=yes, genres_Shooter=yes",Avg_viewers_m0='(2738-inf)',83,43,0.050292397660818715,0.5180722891566265,1.5542168674698795
+88,"player_perspectives_Third_person=yes, genres_Role_playing_RPG=yes",Avg_viewers_m0='(2738-inf)',138,71,0.08304093567251462,0.5144927536231884,1.5434782608695652
+92,"themes_Action=yes, themes_Open_world=yes",Avg_viewers_m0='(2738-inf)',115,58,0.06783625730994151,0.5043478260869565,1.5130434782608695
+104,"game_modes_Single_player=yes, themes_Open_world=yes",Avg_viewers_m0='(2738-inf)',128,63,0.07368421052631578,0.4921875,1.4765625
+105,"player_perspectives_Third_person=yes, themes_Survival=yes",Avg_viewers_m0='(2738-inf)',61,30,0.03508771929824561,0.4918032786885246,1.4754098360655739
+108,"game_modes_Co_operative=yes, themes_Survival=yes",Avg_viewers_m0='(2738-inf)',55,27,0.031578947368421054,0.4909090909090909,1.4727272727272729
+112,"player_perspectives_Third_person=yes, player_perspectives_First_person=yes",Avg_viewers_m0='(2738-inf)',64,31,0.03625730994152047,0.484375,1.453125
+116,"genres_Adventure=yes, genres_Shooter=yes",Avg_viewers_m0='(2738-inf)',121,58,0.06783625730994151,0.4793388429752066,1.43801652892562
+117,"genres_Adventure=yes, themes_Open_world=yes",Avg_viewers_m0='(2738-inf)',115,55,0.06432748538011696,0.4782608695652174,1.4347826086956523
+126,"player_perspectives_First_person=yes, genres_Shooter=yes",Avg_viewers_m0='(2738-inf)',103,49,0.05730994152046784,0.47572815533980584,1.4271844660194175
+128,themes_Open_world=yes,Avg_viewers_m0='(2738-inf)',137,65,0.07602339181286549,0.4744525547445255,1.4233576642335766
+132,"themes_Horror=yes, themes_Survival=yes",Avg_viewers_m0='(2738-inf)',57,27,0.031578947368421054,0.47368421052631576,1.4210526315789473
+134,"game_modes_Co_operative=yes, genres_Shooter=yes",Avg_viewers_m0='(2738-inf)',94,44,0.05146198830409357,0.46808510638297873,1.4042553191489362
+143,"genres_Adventure=yes, player_perspectives_Third_person=yes",Avg_viewers_m0='(2738-inf)',244,113,0.13216374269005848,0.46311475409836067,1.389344262295082
+149,"player_perspectives_Third_person=yes, game_modes_Co_operative=yes",Avg_viewers_m0='(2738-inf)',173,80,0.0935672514619883,0.4624277456647399,1.3872832369942196
+156,"game_modes_Single_player=yes, genres_Shooter=yes",Avg_viewers_m0='(2738-inf)',153,70,0.08187134502923976,0.45751633986928103,1.3725490196078431
+160,"genres_Shooter=yes, themes_Science_fiction=yes",Avg_viewers_m0='(2738-inf)',79,36,0.042105263157894736,0.45569620253164556,1.3670886075949367
+164,"game_modes_Co_operative=yes, themes_Open_world=yes",Avg_viewers_m0='(2738-inf)',62,28,0.03274853801169591,0.45161290322580644,1.3548387096774195
+168,"player_perspectives_Third_person=yes, themes_Science_fiction=yes",Avg_viewers_m0='(2738-inf)',89,40,0.04678362573099415,0.449438202247191,1.348314606741573
+170,"game_modes_Single_player=yes, themes_Non_fiction=yes",Avg_viewers_m0='(2738-inf)',58,26,0.0304093567251462,0.4482758620689655,1.3448275862068966
+174,"game_modes_Co_operative=yes, player_perspectives_First_person=yes",Avg_viewers_m0='(2738-inf)',99,44,0.05146198830409357,0.4444444444444444,1.3333333333333333
+175,player_perspectives_Third_person=yes,Avg_viewers_m0='(2738-inf)',382,169,0.1976608187134503,0.4424083769633508,1.3272251308900525
+178,genres_Shooter=yes,Avg_viewers_m0='(2738-inf)',181,80,0.0935672514619883,0.4419889502762431,1.3259668508287292
+179,"player_perspectives_Third_person=yes, genres_Sport=yes",Avg_viewers_m0='(2738-inf)',68,30,0.03508771929824561,0.4411764705882353,1.3235294117647058
+181,"game_modes_Multiplayer=yes, player_perspectives_Third_person=yes",Avg_viewers_m0='(2738-inf)',229,101,0.11812865497076024,0.4410480349344978,1.3231441048034935
+183,"game_modes_Single_player=yes, player_perspectives_Third_person=yes",Avg_viewers_m0='(2738-inf)',347,153,0.17894736842105263,0.4409221902017291,1.3227665706051874
+186,themes_Non_fiction=yes,Avg_viewers_m0='(2738-inf)',59,26,0.0304093567251462,0.4406779661016949,1.3220338983050848
+187,"themes_Action=yes, player_perspectives_Third_person=yes",Avg_viewers_m0='(2738-inf)',309,136,0.15906432748538013,0.4401294498381877,1.3203883495145632
+190,"themes_Action=yes, genres_Shooter=yes",Avg_viewers_m0='(2738-inf)',180,79,0.09239766081871345,0.4388888888888889,1.3166666666666667
+191,"game_modes_Multiplayer=yes, genres_Shooter=yes",Avg_viewers_m0='(2738-inf)',114,50,0.05847953216374269,0.43859649122807015,1.3157894736842106
+199,"game_modes_Multiplayer=yes, player_perspectives_First_person=yes",Avg_viewers_m0='(2738-inf)',122,53,0.06198830409356725,0.4344262295081967,1.3032786885245902
+208,"game_modes_Multiplayer=yes, themes_Survival=yes",Avg_viewers_m0='(2738-inf)',65,28,0.03274853801169591,0.4307692307692308,1.2923076923076924
+232,"game_modes_Multiplayer=yes, genres_Role_playing_RPG=yes",Avg_viewers_m0='(2738-inf)',126,52,0.0608187134502924,0.4126984126984127,1.2380952380952381
+240,"game_modes_Co_operative=yes, genres_Role_playing_RPG=yes",Avg_viewers_m0='(2738-inf)',106,43,0.050292397660818715,0.4056603773584906,1.2169811320754718
+242,"themes_Action=yes, genres_Role_playing_RPG=yes",Avg_viewers_m0='(2738-inf)',217,88,0.10292397660818714,0.4055299539170507,1.2165898617511521
+244,"player_perspectives_Third_person=yes, themes_Fantasy=yes",Avg_viewers_m0='(2738-inf)',114,46,0.05380116959064327,0.40350877192982454,1.2105263157894737
+251,"genres_Adventure=yes, genres_Role_playing_RPG=yes",Avg_viewers_m0='(2738-inf)',225,90,0.10526315789473684,0.4,1.2000000000000002
+253,"game_modes_Multiplayer=yes, themes_Open_world=yes",Avg_viewers_m0='(2738-inf)',70,28,0.03274853801169591,0.4,1.2000000000000002
