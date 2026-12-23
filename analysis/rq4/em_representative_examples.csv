@@ -1,0 +1,13 @@
+cluster,label,rank,game,distance_to_fitted_log_mean
+0,後續成長型,1,Epic Seven,0.645601
+0,後續成長型,2,FIFA 19,0.767981
+0,後續成長型,3,FIFA 17,0.967430
+1,緩慢衰退型,1,NBA 2K19,0.744214
+1,緩慢衰退型,2,Madden NFL 23,0.773353
+1,緩慢衰退型,3,Madden NFL 24,0.784240
+2,快速衰退型,1,Super Smash Bros. Ultimate,0.667044
+2,快速衰退型,2,F1 22,0.705359
+2,快速衰退型,3,Yu-Gi-Oh! Master Duel,0.718188
+3,劇烈衰退型,1,Splatoon 3,0.780551
+3,劇烈衰退型,2,Call of Duty: Vanguard,1.168468
+3,劇烈衰退型,3,Pokémon Legends: Arceus,1.388926

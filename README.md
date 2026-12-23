@@ -11,9 +11,9 @@
 | [RQ1：發售前後熱度變化](analysis/rq1/CURRENT.md) | 發售前的熱度與發售當月的熱度是否有關？ | 相關分析、迴歸分析、上榜交叉統計 | 已完成（62 筆數值配對、1,103 筆上榜分析） |
 | [RQ2：發售後熱度走向](analysis/rq2/README.md) | 發售初期的熱度是否與後續熱度及衰退程度有關？ | 相關分析、迴歸分析、熱度衰退率與上榜交叉統計 | 已完成（91 筆完整配對、855 筆上榜分析；衰退相關性已另行核對） |
 | [RQ3：熱門遊戲特徵](analysis/rq3/README.md) | 哪些遊戲類型、主題、模式及特徵組合容易出現在熱門遊戲中？ | 關聯規則分析；分類、迴歸及特徵排序作輔助 | 主要實驗已跑 |
-| [RQ4：熱度走向分群](analysis/rq4/README.md) | 遊戲發售後有哪些不同的熱度發展模式？ | 分群分析 | 已有上榜型態分群，待補觀看熱度走向 |
+| [RQ4：熱度走向分群](analysis/rq4/README.md) | 遊戲發售後有哪些不同的熱度發展模式？ | 分群分析 | 已完成（68 款完整觀看軌跡，K-means K=2–5、EM 四群） |
 
-➡ [完成與待辦清單](analysis/PROGRESS.md) · [RQ1 原始截圖、結果與參數](analysis/rq1/CURRENT.md) · [RQ2 原始截圖、結果與參數](analysis/rq2/README.md) · [RQ3 原始截圖、結果與參數](analysis/rq3/README.md)
+➡ [完成與待辦清單](analysis/PROGRESS.md) · [RQ1 原始截圖、結果與參數](analysis/rq1/CURRENT.md) · [RQ2 原始截圖、結果與參數](analysis/rq2/README.md) · [RQ3 原始截圖、結果與參數](analysis/rq3/README.md) · [RQ4 原始截圖、群中心及特徵分析](analysis/rq4/README.md)
 
 ### 前處理及資料重建
 
