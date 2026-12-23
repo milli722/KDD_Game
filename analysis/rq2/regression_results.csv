@@ -1,0 +1,4 @@
+model,folds,n,features,target,correlation,mae,rmse,rae_pct,rrse_pct,source
+ZeroR,10,91,Avg_viewers_m0,Avg_viewers_m6,-0.4025,6060.9985,10035.429,100,100,screenshots/08_zeror_10fold.webp
+LinearRegression,10,91,Avg_viewers_m0,Avg_viewers_m6,0.5449,4686.4635,8765.5401,77.3216,87.3459,screenshots/09_linear_regression_10fold.webp
+RandomForest,10,91,Avg_viewers_m0,Avg_viewers_m6,0.6418,4919.666,8359.4455,81.1692,83.2993,screenshots/07_random_forest_10fold.webp
